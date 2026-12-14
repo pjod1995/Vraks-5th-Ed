@@ -264,8 +264,7 @@
                   <selectionEntryGroups>
                     <selectionEntryGroup name="Loadout" id="3ade-15a8-591a-2f4b" hidden="false">
                       <constraints>
-                        <constraint id="acf8-e616-04aa-4571" field="selections" scope="self" shared="true" type="min" value="2"/>
-                        <constraint id="6805-2524-8495-b4f7" field="selections" scope="self" shared="true" type="max" value="2"/>
+                        <constraint id="6805-2524-8495-b4f7" field="selections" scope="self" shared="true" type="max" value="1"/>
                       </constraints>
                       <selectionEntries>
                         <selectionEntry name="Bolt Pistol" id="ef1b-5ac0-cff3-b6c2" defaultAmount="1" hidden="false" import="true" type="upgrade">
@@ -308,8 +307,7 @@
                 </selectionEntry>
                 <selectionEntry name="Space Marine Sergeant" id="ae3b-2e06-3b12-6588" defaultAmount="1" hidden="false" import="true" type="model">
                   <constraints>
-                    <constraint id="c7ae-f723-2b0c-4386" field="selections" scope="parent" shared="true" type="min" value="1"/>
-                    <constraint id="b843-3abe-a312-dfd2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="b843-3abe-a312-dfd2" field="selections" scope="self" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
                     <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="26"/>
