@@ -211,20 +211,6 @@
                         <infoLink name="Teleport Homer" id="97a9-5fc9-40ab-85d7" hidden="false" targetId="fc92-a2a9-16c0-5a2f" type="profile"/>
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry name="Uprgrade to Apothecary" id="938b-05c1-4c92-2972" hidden="false" import="true" type="upgrade">
-                      <categoryLinks>
-                        <categoryLink name="Troops" id="56bd-9e51-9265-2810" hidden="false" primary="false" targetId="default-category"/>
-                      </categoryLinks>
-                      <constraints>
-                        <constraint id="96db-8336-5c39-9820" field="selections" scope="parent" shared="true" type="max" value="1"/>
-                      </constraints>
-                      <costs>
-                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
-                      </costs>
-                      <infoLinks>
-                        <infoLink name="Apothecary" id="048a-f013-7f80-065b" hidden="false" targetId="064f-eab3-051f-7885" type="selectionEntry"/>
-                      </infoLinks>
-                    </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
               </selectionEntryGroups>
@@ -379,6 +365,226 @@
               </selectionEntryGroups>
             </selectionEntry>
           </selectionEntries>
+          <selectionEntryGroups>
+            <selectionEntryGroup name="Squad Leader" id="29b3-ecd2-7fea-2736" hidden="false">
+              <constraints>
+                <constraint id="e635-2cf3-a788-570c" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntries>
+                <selectionEntry name="Red Scorpions Apothecary" id="716d-f6ee-ffc4-cb77" defaultAmount="1" hidden="false" import="true" type="model">
+                  <constraints>
+                    <constraint id="8dc6-17b9-9d34-56e8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="3e0e-310b-b7a7-7ad9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="51"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Space Marine Sergeant" id="512f-bbe6-e718-dbad" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                      <characteristics>
+                        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
+                        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                      </characteristics>
+                    </profile>
+                    <profile name="Narthecium" id="b558-aee2-e11c-6032" hidden="false" typeId="456a-26d9-cb27-bd5c" typeName="Wargear">
+                      <characteristics>
+                        <characteristic name="Description" typeId="9e5e-2cfd-7c93-749a">As long as the Apothecary is alive, all models in his squad have the feel no pain universal special rule.</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <selectionEntryGroups>
+                    <selectionEntryGroup name="Loadout" id="3ade-15a8-591a-2f4b" hidden="false">
+                      <constraints>
+                        <constraint id="acf8-e616-04aa-4571" field="selections" scope="self" shared="true" type="min" value="2"/>
+                        <constraint id="6805-2524-8495-b4f7" field="selections" scope="self" shared="true" type="max" value="2"/>
+                      </constraints>
+                      <selectionEntries>
+                        <selectionEntry name="Bolt Pistol" id="ef1b-5ac0-cff3-b6c2" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="16a3-5bdd-b12b-6eb4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <infoLinks>
+                            <infoLink name="Bolt Pistol" id="0061-bf65-add5-7cf1" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                    <selectionEntryGroup name="Upgrades" id="7942-68de-66ad-11fb" hidden="false">
+                      <selectionEntries>
+                        <selectionEntry name="Melta bombs" id="b43f-08fc-2d4d-18a9" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="c519-8a49-2c5a-d233" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Melta Bomb" id="67c4-500a-4387-cc9c" hidden="false" targetId="62b3-f972-0f32-e8d8" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Teleport Homer" id="cb7a-7710-5cd9-effd" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="c2f8-cb3c-5e91-4341" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Teleport Homer" id="f430-0772-24c7-ecfd" hidden="false" targetId="fc92-a2a9-16c0-5a2f" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
+                </selectionEntry>
+                <selectionEntry name="Space Marine Sergeant" id="ae3b-2e06-3b12-6588" defaultAmount="1" hidden="false" import="true" type="model">
+                  <constraints>
+                    <constraint id="c7ae-f723-2b0c-4386" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="b843-3abe-a312-dfd2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="26"/>
+                  </costs>
+                  <profiles>
+                    <profile name="Space Marine Sergeant" id="14ac-5089-879b-a2f6" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                      <characteristics>
+                        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
+                        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <selectionEntryGroups>
+                    <selectionEntryGroup name="Loadout" id="6d5a-0118-8e72-1648" hidden="false">
+                      <constraints>
+                        <constraint id="8b47-a895-707a-0cf8" field="selections" scope="self" shared="true" type="min" value="2"/>
+                        <constraint id="a2b0-d835-dd66-cbcb" field="selections" scope="self" shared="true" type="max" value="2"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink name="Combi-weapon" id="7788-c5bd-bd40-60d4" hidden="false" import="true" targetId="d720-24d4-d7f1-df20" type="selectionEntry">
+                          <constraints>
+                            <constraint id="8d24-6af9-c0c7-e560" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                          </costs>
+                        </entryLink>
+                      </entryLinks>
+                      <selectionEntries>
+                        <selectionEntry name="Boltgun" id="86af-fe69-b812-9cc7" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="1634-2ca4-55e7-e911" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <infoLinks>
+                            <infoLink name="Boltgun" id="6248-f4bc-6e64-5411" hidden="false" targetId="a682-d8a1-a764-7cf0" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Bolt Pistol" id="edb7-0c54-63c3-fb2a" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="9ad8-984f-e2dc-4157" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <infoLinks>
+                            <infoLink name="Bolt Pistol" id="e880-59fa-7458-da45" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Chainsword" id="3af6-a8d2-6ae3-a8d1" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="147a-f1a5-55a4-9035" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <infoLinks>
+                            <infoLink name="Close-Combat Weapon" id="b379-25d0-e703-5794" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Storm Bolter" id="fb24-218a-2e94-d5a6" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="e27c-36f4-a907-2590" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Storm Bolter" id="b001-50ad-9baa-5104" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Plasma Pistol" id="1bb5-643c-a576-b96c" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="6125-0a35-e677-5ac1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Plasma Pistol" id="9cf6-851d-7fba-e4ec" hidden="false" targetId="b62f-861c-897a-2966" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Power Weapon" id="cf62-15d5-7b8b-1c25" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="b7b0-1578-f452-4443" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Power Weapon" id="3e39-7b53-0184-f1d1" hidden="false" targetId="31dd-6647-d267-e3c2" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Power Fist" id="61c4-2804-4f5e-cd53" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="86bf-0352-4e6a-683f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Power Fist" id="d84f-3aa6-1ac0-a8c4" hidden="false" targetId="cc61-3ec6-0369-8cd8" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                    <selectionEntryGroup name="Upgrades" id="8515-a09a-9f25-d1bf" hidden="false">
+                      <selectionEntries>
+                        <selectionEntry name="Melta bombs" id="0506-eff5-e365-85ed" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="a202-2098-0e20-7465" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Melta Bomb" id="c5fc-018f-e402-9cde" hidden="false" targetId="62b3-f972-0f32-e8d8" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry name="Teleport Homer" id="bee4-472a-0548-9a11" hidden="false" import="true" type="upgrade">
+                          <constraints>
+                            <constraint id="1ecb-41ea-c11e-a032" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                          </constraints>
+                          <costs>
+                            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                          </costs>
+                          <infoLinks>
+                            <infoLink name="Teleport Homer" id="f987-43dc-3c8b-9b8b" hidden="false" targetId="fc92-a2a9-16c0-5a2f" type="profile"/>
+                          </infoLinks>
+                        </selectionEntry>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
         </selectionEntryGroup>
         <selectionEntryGroup name="Dedicated Transport" id="6aa6-b5f5-211f-68cb" hidden="false">
           <constraints>
