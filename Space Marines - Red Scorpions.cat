@@ -3,6 +3,11 @@
   <catalogueLinks>
     <catalogueLink name="Space Marines" id="1aff-d89e-ddaf-612e" importRootEntries="true" targetId="470f-53ad-7c60-5bcd" type="catalogue"/>
   </catalogueLinks>
+  <entryLinks>
+    <entryLink name="Red Scorpion Tactical Squad" id="1102-7424-a79d-7f47" hidden="false" import="true" targetId="51f6-7aae-ea39-34a8" type="selectionEntry"/>
+    <entryLink name="Siege Dreadnought" id="2079-5cc7-e423-f747" hidden="false" import="true" targetId="cce5-c8c9-6e96-ab16" type="selectionEntry"/>
+    <entryLink name="Chaplain Dreadnought" id="2b64-6ac6-a10d-f30f" hidden="false" import="true" targetId="47a8-1958-de87-194b" type="selectionEntry"/>
+  </entryLinks>
   <publications>
     <publication name="Imperial Armour Vol 6 The Siege of Vraks part 2" id="7853-f9f3-b9f0-624a" hidden="false"/>
   </publications>
