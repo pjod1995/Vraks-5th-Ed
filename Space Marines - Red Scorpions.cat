@@ -22,7 +22,7 @@
   <sharedSelectionEntries>
     <selectionEntry name="Red Scorpion Tactical Squad" id="51f6-7aae-ea39-34a8" hidden="false" import="true" page="123" publicationId="7853-f9f3-b9f0-624a" type="unit">
       <categoryLinks>
-        <categoryLink name="Troops" id="78a2-3853-df22-b420" hidden="false" primary="false" targetId="default-category"/>
+        <categoryLink name="Troops" id="78a2-3853-df22-b420" hidden="false" primary="true" targetId="default-category"/>
         <categoryLink name="Forgeworld" id="f49b-84f3-b979-551b" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
       </categoryLinks>
       <costs>
@@ -407,7 +407,7 @@
     </selectionEntry>
     <selectionEntry name="Chaplain Dreadnought" id="47a8-1958-de87-194b" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="HQ" id="d599-03f2-686a-8da0" hidden="false" primary="false" targetId="ac8d-efba-1884-d3ad"/>
+        <categoryLink name="HQ" id="d599-03f2-686a-8da0" hidden="false" primary="true" targetId="ac8d-efba-1884-d3ad"/>
         <categoryLink name="Forgeworld" id="1450-21dc-0468-22b1" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
       </categoryLinks>
       <costs>
@@ -635,7 +635,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
     </selectionEntry>
     <selectionEntry name="Siege Dreadnought" id="cce5-c8c9-6e96-ab16" hidden="false" import="true" type="unit">
       <categoryLinks>
-        <categoryLink name="Elites" id="1766-4cfb-30b9-1ed6" hidden="false" primary="false" targetId="978c-e18f-8aeb-f4c1"/>
+        <categoryLink name="Elites" id="1766-4cfb-30b9-1ed6" hidden="false" primary="true" targetId="978c-e18f-8aeb-f4c1"/>
         <categoryLink name="Forgeworld" id="8aaf-0c04-7a6a-6b3f" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
       </categoryLinks>
       <costs>
