@@ -7,11 +7,8 @@
     <publication name="Imperial Armour Vol 6 The Siege of Vraks part 2" id="7853-f9f3-b9f0-624a" hidden="false"/>
   </publications>
   <sharedRules>
-    <rule name="Chapter Tactics (Red Scorpions)" id="be79-2abe-0b77-4605" hidden="false" noindex="false" page="">
+    <rule name="Chapter Tactics (Red Scorpions)" id="be79-2abe-0b77-4605" hidden="false" noindex="false">
       <description>Any Tactical Squad May upgrade its sergeant to an Apothecary for +25pts. No Red Scorpion Units May use the Scout or Infiltrator Special Rules</description>
-    </rule>
-    <rule name="Assault Drill w/ In-Built Heavy Flamer" id="2bca-59af-f768-185e" hidden="false">
-      <description>The Assault Drill acts like an normal dreadnought close combat weapon. if it is used to attack a bunker or building then roll 2D6 for penetration and add the dice together. If the dreadnought Penetrates a Bunker/Pillbox/Building, it may Immediately make a heavy flamer attack against anyone inside. (Models inside a bunker are hit automatically)</description>
     </rule>
     <rule name="Wrecker" id="91a0-9466-208d-fad8" hidden="false">
       <description>In City Fight Games, The Siege Dreadnought Counts as Having the Wrecker Stratagem</description>
@@ -19,6 +16,10 @@
   </sharedRules>
   <sharedSelectionEntries>
     <selectionEntry name="Red Scorpion Tactical Squad" id="51f6-7aae-ea39-34a8" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Troops" id="78a2-3853-df22-b420" hidden="false" primary="false" targetId="default-category"/>
+        <categoryLink name="Forgeworld" id="f49b-84f3-b979-551b" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
+      </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="90"/>
       </costs>
@@ -400,6 +401,10 @@
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Chaplain Dreadnought" id="47a8-1958-de87-194b" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="HQ" id="d599-03f2-686a-8da0" hidden="false" primary="false" targetId="ac8d-efba-1884-d3ad"/>
+        <categoryLink name="Forgeworld" id="1450-21dc-0468-22b1" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
+      </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="175"/>
       </costs>
@@ -624,6 +629,10 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       </selectionEntryGroups>
     </selectionEntry>
     <selectionEntry name="Siege Dreadnought" id="cce5-c8c9-6e96-ab16" hidden="false" import="true" type="unit">
+      <categoryLinks>
+        <categoryLink name="Elites" id="1766-4cfb-30b9-1ed6" hidden="false" primary="false" targetId="978c-e18f-8aeb-f4c1"/>
+        <categoryLink name="Forgeworld" id="8aaf-0c04-7a6a-6b3f" hidden="false" primary="false" targetId="1d90-693c-460a-0301"/>
+      </categoryLinks>
       <costs>
         <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="175"/>
       </costs>
