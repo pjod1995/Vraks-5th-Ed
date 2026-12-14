@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Space Marines - Red Scorpions" id="c9da-0c41-5b31-94d2" authorName="Parker ODonnell" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Space Marines" id="1aff-d89e-ddaf-612e" importRootEntries="true" targetId="470f-53ad-7c60-5bcd" type="catalogue"/>
+  </catalogueLinks>
+  <publications>
+    <publication name="Imperial Armour Vol 6 The Siege of Vraks part 2" id="7853-f9f3-b9f0-624a" hidden="false"/>
+  </publications>
+  <sharedRules>
+    <rule name="Chapter Tactics (Red Scorpions)" id="be79-2abe-0b77-4605" hidden="false" noindex="false" page="">
+      <description>Any Tactical Squad May upgrade its sergeant to an Apothecary for +25pts. No Red Scorpion Units May use the Scout or Infiltrator Special Rules</description>
+    </rule>
+    <rule name="Assault Drill w/ In-Built Heavy Flamer" id="2bca-59af-f768-185e" hidden="false">
+      <description>The Assault Drill acts like an normal dreadnought close combat weapon. if it is used to attack a bunker or building then roll 2D6 for penetration and add the dice together. If the dreadnought Penetrates a Bunker/Pillbox/Building, it may Immediately make a heavy flamer attack against anyone inside. (Models inside a bunker are hit automatically)</description>
+    </rule>
+    <rule name="Wrecker" id="91a0-9466-208d-fad8" hidden="false">
+      <description>In City Fight Games, The Siege Dreadnought Counts as Having the Wrecker Stratagem</description>
+    </rule>
+  </sharedRules>
+  <sharedSelectionEntries>
+    <selectionEntry name="Red Scorpion Tactical Squad" id="51f6-7aae-ea39-34a8" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="90"/>
+      </costs>
+      <infoLinks>
+        <infoLink name="Frag Grenades" id="42be-d893-e157-3e2f" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile"/>
+        <infoLink name="Krak Grenades" id="1987-283b-6c11-ca71" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile"/>
+        <infoLink name="And They Shall Know No Fear" id="3d98-636c-e5de-ff71" hidden="false" targetId="73f8-658e-9da5-beba" type="rule"/>
+        <infoLink name="Combat Tactics" id="01e5-eb27-a0d4-0789" hidden="false" targetId="63e6-2a1c-88a5-4120" type="rule"/>
+        <infoLink name="Combat Squads" id="39e1-1a31-f10f-ae12" hidden="false" targetId="9b83-9c79-fe48-a8b5" type="rule"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Squad" id="3acd-09a9-7585-f4b4" collective="false" hidden="false">
+          <constraints>
+            <constraint id="4271-3f37-3fd7-e16e" field="selections" scope="self" shared="true" type="min" value="5"/>
+            <constraint id="0499-8b77-0fe2-295c" field="selections" scope="self" shared="true" type="max" value="10"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="any" field="selections" includeChildSelections="false" scope="self" shared="true" type="atLeast" value="9"/>
+              </conditions>
+              <modifiers>
+                <modifier affects="self.entries.forces.recursive.494f-3ed0-4bdd-1df3" field="hidden" scope="0180-a652-58ea-adec" type="set" value="false"/>
+                <modifier affects="self.entries.forces.recursive.b0c1-23ec-0126-95d2" field="hidden" scope="0180-a652-58ea-adec" type="set" value="false"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+          <selectionEntries>
+            <selectionEntry name="Space Marine" id="e3f6-ed5c-12c9-a5c2" collective="false" defaultAmount="4" hidden="false" import="true" type="model">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Boltgun" id="2525-c878-7c98-eea6" hidden="false" targetId="a682-d8a1-a764-7cf0" type="profile"/>
+                <infoLink name="Bolt Pistol" id="b1a9-190b-5e72-a0ea" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Space Marine" id="fa65-778a-158d-5253" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">8</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Space Marine Sergeant" id="53a5-eba5-312b-ece3" defaultAmount="1" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="a414-21bf-45f3-65ce" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                <constraint id="2929-f225-b5b2-764f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="26"/>
+              </costs>
+              <profiles>
+                <profile name="Space Marine Sergeant" id="8229-895f-508b-1bba" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Loadout" id="dd75-f172-5201-b2c5" hidden="false">
+                  <constraints>
+                    <constraint id="7132-5ac7-8d17-751a" field="selections" scope="self" shared="true" type="min" value="2"/>
+                    <constraint id="a241-11c1-45c1-6420" field="selections" scope="self" shared="true" type="max" value="2"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink name="Combi-weapon" id="e6df-c1d7-0577-86e8" hidden="false" import="true" targetId="d720-24d4-d7f1-df20" type="selectionEntry">
+                      <constraints>
+                        <constraint id="79d0-32a0-f27f-a141" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                  <selectionEntries>
+                    <selectionEntry name="Boltgun" id="7148-2b42-765d-a2fa" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="b90f-99b8-7d5e-bcbd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Boltgun" id="c40f-542a-3c82-f79e" hidden="false" targetId="a682-d8a1-a764-7cf0" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Bolt Pistol" id="c868-42c2-6c9d-4426" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="c7f5-a34d-048a-8c6e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Bolt Pistol" id="6f5d-871f-9752-e995" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Chainsword" id="c702-e3b0-916f-0599" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="9956-7f91-3295-430d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Close-Combat Weapon" id="f7f6-4ca8-0b96-3a2f" hidden="false" targetId="662b-09f1-bd5b-b334" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Storm Bolter" id="c361-3fad-c63c-e869" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="305e-d9af-fbd4-16b3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Storm Bolter" id="c9ab-1c68-583e-4ced" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Plasma Pistol" id="6dd4-1ecd-c255-0e78" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="fe99-1c43-2424-77d5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Plasma Pistol" id="2a27-594d-ef9c-dfa7" hidden="false" targetId="b62f-861c-897a-2966" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Power Weapon" id="ece5-4348-f77a-0192" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="704e-33b1-6fd2-df7f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Power Weapon" id="5943-4d56-d445-5bef" hidden="false" targetId="31dd-6647-d267-e3c2" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Power Fist" id="3ade-c5f8-9f37-89c7" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="4abc-cf9e-7650-4ba1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Power Fist" id="bb6e-bc2a-7ada-01c1" hidden="false" targetId="cc61-3ec6-0369-8cd8" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup name="Upgrades" id="2148-e92b-ebe0-4156" hidden="false">
+                  <selectionEntries>
+                    <selectionEntry name="Melta bombs" id="f03a-df1c-c4e7-cd78" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="ca6d-20d2-0d22-2fe2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Melta Bomb" id="0b72-cdeb-0729-621f" hidden="false" targetId="62b3-f972-0f32-e8d8" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Teleport Homer" id="98b2-4e8e-0049-e649" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="c7cd-9eb9-88f2-39cc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Teleport Homer" id="97a9-5fc9-40ab-85d7" hidden="false" targetId="fc92-a2a9-16c0-5a2f" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Uprgrade to Apothecary" id="938b-05c1-4c92-2972" hidden="false" import="true" type="upgrade">
+                      <categoryLinks>
+                        <categoryLink name="Troops" id="56bd-9e51-9265-2810" hidden="false" primary="false" targetId="default-category"/>
+                      </categoryLinks>
+                      <constraints>
+                        <constraint id="96db-8336-5c39-9820" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Apothecary" id="048a-f013-7f80-065b" hidden="false" targetId="064f-eab3-051f-7885" type="selectionEntry"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry name="Marine Gunner" id="0fe9-e6a3-ff34-c839" hidden="true" import="true" type="model">
+              <constraints>
+                <constraint id="2d0c-d76c-b230-057e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="4755-604f-0d7b-0737" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Space Marine" id="3510-6884-cd12-4fd6" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">8</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Loadout" id="ed61-e7d6-934f-2c91" defaultSelectionEntryId="e4d3-d459-4073-e6ff" hidden="false">
+                  <constraints>
+                    <constraint id="6912-9312-f4dc-0e0b" field="selections" scope="self" shared="true" type="min" value="1"/>
+                    <constraint id="8290-21aa-afd2-45a1" field="selections" scope="self" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Flamer" id="6c73-9153-37b4-d94c" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="d5fb-0b9b-02e4-4ad9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Flamer" id="c018-c94e-7129-9106" hidden="false" targetId="8e25-e118-f3a3-6ac8" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Meltagun" id="ae79-4b1a-3db9-93c2" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="5542-8292-c207-68d1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Meltagun" id="8446-34b1-c898-774b" hidden="false" targetId="a9bc-3c46-8c3e-c07a" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Plasma Gun" id="c9dc-7065-94b1-73a0" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="e319-2dfe-7dd4-a7fe" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Plasma Gun" id="b7b2-bba7-9a8e-701b" hidden="false" targetId="29c3-2b26-b62c-779c" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry name="Marine Heavy Gunner" id="0656-e852-7700-4e25" hidden="true" import="true" type="model">
+              <constraints>
+                <constraint id="63dd-a47e-5334-68d2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Bolt Pistol" id="8b27-2c44-e4cc-6328" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Space Marine" id="8c0e-85e5-6ce9-20f5" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">8</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Loadout" id="2fbb-0970-3e19-e554" defaultSelectionEntryId="c146-2d58-3d6a-b05e" hidden="false">
+                  <constraints>
+                    <constraint id="cd88-af5b-06ee-3cf2" field="selections" scope="self" shared="true" type="min" value="1"/>
+                    <constraint id="b4bb-a14a-74ac-4cb7" field="selections" scope="self" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Heavy Bolter" id="5f71-2d6a-3926-94c8" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="c88a-9c4d-32f4-839e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Heavy Bolter" id="cd48-c270-1b2a-f6ce" hidden="false" targetId="a9ff-3d1e-c9e1-c169" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Multi-melta" id="e6fe-fcfd-87fd-8059" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="196e-6572-597e-3144" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Multi-melta" id="1802-bb3a-cb8c-7720" hidden="false" targetId="0b59-dfc6-9696-0b99" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Missile Launcher" id="5ec9-7f44-18ce-b176" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="3ed7-74d6-e75c-6ad1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Missile Launcher (Frag)" id="fde6-c885-f409-a338" hidden="false" targetId="5c9b-64b6-6546-fc94" type="profile"/>
+                        <infoLink name="Missile Launcher (Krak)" id="1468-e5b8-d444-31b0" hidden="false" targetId="c290-fc2b-c332-8290" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Plasma Cannon" id="4075-ed6a-24cf-1524" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="ff2b-3570-feb4-b913" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Plasma Cannon" id="7067-f297-f738-a860" hidden="false" targetId="fe57-d289-2133-fdb2" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Lascannon" id="a5e6-a872-5cff-252e" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="662f-0716-5b8f-705f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Lascannon" id="4f7f-0ee8-5cda-1586" hidden="false" targetId="2965-8d8c-d5b0-8aa1" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Dedicated Transport" id="6aa6-b5f5-211f-68cb" hidden="false">
+          <constraints>
+            <constraint id="a524-27d4-1c21-e208" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Rhino" id="40f6-90bc-eb66-dee2" hidden="false" import="true" targetId="0761-9e60-dce9-7b3d" type="selectionEntry">
+              <constraints>
+                <constraint id="5672-da1b-f30c-a1a9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Razorback" id="84f5-879e-1c16-adc3" hidden="false" import="true" targetId="5abf-2c54-24ab-27ec" type="selectionEntry">
+              <constraints>
+                <constraint id="826e-cea8-4497-d455" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Drop Pod" id="9f5d-30b0-ae9f-c7ea" hidden="false" import="true" targetId="57d0-d692-2492-52c0" type="selectionEntry">
+              <constraints>
+                <constraint id="ad5a-0c03-64e8-0ea5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Impulsor" id="1293-1350-9dfc-eb0f" hidden="false" import="true" targetId="029f-8e03-0080-1cf7" type="selectionEntry"/>
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Chaplain Dreadnought" id="47a8-1958-de87-194b" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="175"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Drop Pod" id="61b0-e95f-a80f-b9f9" hidden="false" import="true" targetId="57d0-d692-2492-52c0" type="selectionEntry">
+          <constraints>
+            <constraint id="8730-8a86-67fa-5974" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Venerable" id="051a-dbd8-3016-3915" hidden="false" targetId="1c76-e843-30ef-4040" type="profile"/>
+        <infoLink name="Venerable Dreadnought" id="ca8f-a114-85f1-4b70" hidden="false" targetId="e517-6fb2-82e7-7ea8" type="profile"/>
+        <infoLink name="Smoke Launchers" id="dc43-4d81-bbc7-e830" hidden="false" targetId="180e-ad4b-4df0-81ae" type="profile"/>
+        <infoLink name="Searchlight" id="0d99-4d11-9f39-8e8d" hidden="false" targetId="589c-c16c-2ed7-61f9" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Litany of Hate" id="7699-dfad-f32d-edf0" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">On a player turn in which he assaults, a Chaplain Dreadnought can re-roll failed rolls to hit.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Walker" id="ae16-da48-9de8-0816" hidden="false">
+          <description>While other vehicles can only move in the Movement phase, walkers can also run in the Shooting phase and assault in the Assault phase, just as infantry can. 
+
+
+Walkers move in exactly the same way as infantry, so they can move up to 6&quot; in the Movement phase and assault up to 6&quot; in the Assault phase.
+
+
+Difficult terrain affects walkers just as it does infantry. Difficult terrain only counts as dangerous terrain for walkers if it would do so for infantry. If walkers fail a dangerous terrain test, they are immobilised. 
+
+
+Unlike infantry, a walker has a facing, which influences where it can fire (see below) and its Armour Value when fired at.
+
+
+Walkers can move and fire all of their weapons, just like a stationary vehicle. 
+
+
+Alternatively, they can choose to run like infantry, and this prevents them from firing and assaulting that turn, as normal (though they can still trigger their smoke launchers, if they have any). Obviously they cannot run if they are stunned or immobilised.
+
+
+When firing a walker’s weapons, pivot the walker on the spot so that its guns are aimed at the target (assume that all weapons mounted on a walker can swivel 45º, like hull-mounted weapons) and then measure the range from the weapon itself and line of sight from the mounting point of the weapon and along its barrel, as normal for vehicles. This pivoting in the Shooting phase does not count as moving and represents the vastly superior agility of walkers in comparison with other vehicles. Keep in mind however that the walker will probably remain facing in this direction until its next Movement phase, so its facing will determine where its rear armour is going to be when the enemy returns fire!
+
+
+Walkers that are locked in combat cannot be shot at.
+
+
+Walkers assault like infantry models, meaning that they make assault moves and can be locked in combat with enemy units. Walkers can make an assault even if they fired heavy or rapid fire weapons. However, like normal infantry, they can still only assault the unit they fired at.
+
+
+In close combat, walkers fight like infantry models. However, any hits scored against them must roll for armour penetration and damage as for a vehicle. Models hitting a walker in close combat always roll for penetration against its front armour. This is because the walker is not a static target like other vehicles and rampages through the melee, turning to face its enemies. Consequently a walker is quite capable of tearing apart its foe in close combat, while only the specially armed (or monstrously powerful) will have any hope of destroying a walker up close.
+
+
+Grenades and melta bombs can be used against a walker. A model will only manage to score a hit with a grenade against a walker on the roll of 6. However, if a walker is already stunned or immobilised at the start of the Assault phase, the attackers roll to hit based on the normal comparison of WS. Remember that models using grenades against vehicles only make one attack.
+
+
+Immobilised and/or stunned walkers fight in close combat with one less attack than usual (to a minimum of 1), but otherwise attack normally, no matter how many immobilised and stunned results they suffered. 
+
+
+Shaken damage results do not affect the way a walker fights in close combat.
+
+
+Each roll made on the Vehicle Damage table against a walker counts as a single wound for the purposes of working out who won the combat.
+
+
+Defeated walkers do not take Morale checks and are not affected by the No Retreat! rule.
+
+
+Walkers make sweeping advances, pile-in moves and consolidations unless they are stunned or immobilised.</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Extra Armour" id="5106-40bf-5f0a-b80d" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="62a8-faa9-66d5-7ba1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Extra Armour" id="bd72-6662-a40d-2e1e" hidden="false" targetId="ec58-94f7-12e5-a9b9" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="First Arm" id="1ea0-dd91-33e4-c982" defaultSelectionEntryId="9378-0f8d-6800-7f19" hidden="false">
+          <constraints>
+            <constraint id="9f16-1fc5-8b86-b97d" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="528b-f642-0c09-1614" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Multi-melta" id="491a-bc24-2533-ea4c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3def-4acf-7118-6ce9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Multi-melta" id="0bde-bcca-7d76-7686" hidden="false" targetId="0b59-dfc6-9696-0b99" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Twin-linked Heavy Flamer" id="0566-2737-6d53-c9b7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c70a-9f4d-9563-fd0b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Twin-linked Heavy Flamer" id="aed6-ee15-e9b7-ec88" hidden="false" targetId="ac52-5bdd-8a29-3bb1" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Twin-linked Heavy Bolter" id="138d-c89e-0f26-ac57" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="86bf-a1e8-f30e-86ae" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Twin-linked Heavy Bolter" id="23ed-1ee6-1da6-4124" hidden="false" targetId="684d-431d-f854-d4fd" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Twin-linked Autocannon" id="8fa9-e315-f66a-b208" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="1018-27a2-230d-3490" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Twin-linked Autocannon" id="d34d-66c0-4e6c-4bef" hidden="false" targetId="11aa-86cf-4281-eae2" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Plasma Cannon" id="2c1d-eb3d-ebfd-b4c4" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="e6c4-d399-7b10-0de3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="01e6-5a5e-faaf-f3d8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Plasma Cannon" id="c965-2fa4-3673-3e6a" hidden="false" targetId="fe57-d289-2133-fdb2" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Assault Cannon" id="685b-8227-e182-edaf" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6e65-97ae-70ef-fa04" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <profiles>
+                <profile name="Assault Cannon" id="404c-1f33-f12a-6ca9" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">6</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Heavy 4, Rending</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Twin-linked Lascannon" id="5396-8622-beac-8934" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8274-f626-f6eb-7d22" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Twin-linked Lascannon" id="5781-1ec2-f2a8-4326" hidden="false" targetId="e50f-e49c-148c-4aee" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Second Arm" id="4456-48ac-9082-845c" defaultSelectionEntryId="9d5a-9c21-b95d-bb4d" hidden="false">
+          <constraints>
+            <constraint id="1076-d800-3d44-5772" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="44e2-f359-0a51-e0df" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Dreadnought Close Combat Weapon" id="22de-dccf-759d-aec1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="9187-573b-7b79-6e07" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Dreadnought Close Combat Weapon" id="aa08-ae32-1e16-849c" hidden="false" targetId="72a1-7ddd-b4ae-b945" type="profile"/>
+              </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Sidearm" id="1395-61a9-ef8c-e18c" defaultSelectionEntryId="a81e-3405-5c14-5193" hidden="false">
+                  <constraints>
+                    <constraint id="fe8e-85d8-aef5-cbf3" field="selections" scope="self" shared="true" type="min" value="1"/>
+                    <constraint id="5445-e700-fac6-0eb4" field="selections" scope="self" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Stormbolter" id="0808-cb41-fc6d-5389" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="4b04-fb8c-9ca0-bcde" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                        <constraint id="5399-dc4f-6be5-e9b7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <infoLinks>
+                        <infoLink name="Storm Bolter" id="7024-489a-94d0-24f5" hidden="false" targetId="a37b-6942-f8fb-4aee" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Heavy Flamer" id="1d1c-6a6c-882f-b3fd" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="aae0-f946-f6b6-a74e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Heavy Flamer" id="6144-bec8-ea62-f550" hidden="false" targetId="f83b-3e9d-4395-7a68" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Siege Dreadnought" id="cce5-c8c9-6e96-ab16" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="175"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Drop Pod" id="8b4c-98e2-b50d-e86d" hidden="false" import="true" targetId="57d0-d692-2492-52c0" type="selectionEntry">
+          <constraints>
+            <constraint id="0bef-c4c0-69cc-ddac" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Smoke Launchers" id="7d90-8b32-b194-4be4" hidden="false" targetId="180e-ad4b-4df0-81ae" type="profile"/>
+        <infoLink name="Searchlight" id="4d78-a18a-bf3d-5d35" hidden="false" targetId="589c-c16c-2ed7-61f9" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Siege Dreadnought" id="54da-2842-3af9-283a" hidden="false" typeId="acd3-2539-3641-1250" typeName="Walker Vehicle">
+          <characteristics>
+            <characteristic name="WS" typeId="3d9c-8977-9b95-824b">4</characteristic>
+            <characteristic name="BS" typeId="ea47-07be-ab4a-6569">4</characteristic>
+            <characteristic name="STR" typeId="a630-c404-957f-a49f">6 (10)</characteristic>
+            <characteristic name="F" typeId="3549-2d9e-3052-b396">12</characteristic>
+            <characteristic name="S" typeId="94fc-8af8-d4d4-7b1a">12</characteristic>
+            <characteristic name="R" typeId="4eca-6e3c-2053-e75a">10</characteristic>
+            <characteristic name="I" typeId="f706-f227-5d93-0fe3">4</characteristic>
+            <characteristic name="A" typeId="12be-9dd2-0dd7-b17a">2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Walker" id="d7d6-013f-e247-ba9d" hidden="false">
+          <description>While other vehicles can only move in the Movement phase, walkers can also run in the Shooting phase and assault in the Assault phase, just as infantry can. 
+
+
+Walkers move in exactly the same way as infantry, so they can move up to 6&quot; in the Movement phase and assault up to 6&quot; in the Assault phase.
+
+
+Difficult terrain affects walkers just as it does infantry. Difficult terrain only counts as dangerous terrain for walkers if it would do so for infantry. If walkers fail a dangerous terrain test, they are immobilised. 
+
+
+Unlike infantry, a walker has a facing, which influences where it can fire (see below) and its Armour Value when fired at.
+
+
+Walkers can move and fire all of their weapons, just like a stationary vehicle. 
+
+
+Alternatively, they can choose to run like infantry, and this prevents them from firing and assaulting that turn, as normal (though they can still trigger their smoke launchers, if they have any). Obviously they cannot run if they are stunned or immobilised.
+
+
+When firing a walker’s weapons, pivot the walker on the spot so that its guns are aimed at the target (assume that all weapons mounted on a walker can swivel 45º, like hull-mounted weapons) and then measure the range from the weapon itself and line of sight from the mounting point of the weapon and along its barrel, as normal for vehicles. This pivoting in the Shooting phase does not count as moving and represents the vastly superior agility of walkers in comparison with other vehicles. Keep in mind however that the walker will probably remain facing in this direction until its next Movement phase, so its facing will determine where its rear armour is going to be when the enemy returns fire!
+
+
+Walkers that are locked in combat cannot be shot at.
+
+
+Walkers assault like infantry models, meaning that they make assault moves and can be locked in combat with enemy units. Walkers can make an assault even if they fired heavy or rapid fire weapons. However, like normal infantry, they can still only assault the unit they fired at.
+
+
+In close combat, walkers fight like infantry models. However, any hits scored against them must roll for armour penetration and damage as for a vehicle. Models hitting a walker in close combat always roll for penetration against its front armour. This is because the walker is not a static target like other vehicles and rampages through the melee, turning to face its enemies. Consequently a walker is quite capable of tearing apart its foe in close combat, while only the specially armed (or monstrously powerful) will have any hope of destroying a walker up close.
+
+
+Grenades and melta bombs can be used against a walker. A model will only manage to score a hit with a grenade against a walker on the roll of 6. However, if a walker is already stunned or immobilised at the start of the Assault phase, the attackers roll to hit based on the normal comparison of WS. Remember that models using grenades against vehicles only make one attack.
+
+
+Immobilised and/or stunned walkers fight in close combat with one less attack than usual (to a minimum of 1), but otherwise attack normally, no matter how many immobilised and stunned results they suffered. 
+
+
+Shaken damage results do not affect the way a walker fights in close combat.
+
+
+Each roll made on the Vehicle Damage table against a walker counts as a single wound for the purposes of working out who won the combat.
+
+
+Defeated walkers do not take Morale checks and are not affected by the No Retreat! rule.
+
+
+Walkers make sweeping advances, pile-in moves and consolidations unless they are stunned or immobilised.</description>
+        </rule>
+        <rule name="Assault Drill w/ In-Built Heavy Flamer" id="2bca-59af-f768-185e" hidden="false">
+          <description>The Assault Drill acts like an normal dreadnought close combat weapon. if it is used to attack a bunker or building then roll 2D6 for penetration and add the dice together. If the dreadnought Penetrates a Bunker/Pillbox/Building, it may Immediately make a heavy flamer attack against anyone inside. (Models inside a bunker are hit automatically)</description>
+        </rule>
+        <rule name="Wrecker" id="f5b1-7338-775f-325e" hidden="false">
+          <description>In City Fight Games, The Siege Dreadnought Counts as Having the Wrecker Stratagem</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Extra Armour" id="4e97-60ec-c77d-6bd1" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="39d1-7f9d-9632-806c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Extra Armour" id="5772-b853-5cd3-ec4d" hidden="false" targetId="ec58-94f7-12e5-a9b9" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="First Arm" id="2791-5441-576f-9e34" defaultSelectionEntryId="9378-0f8d-6800-7f19" hidden="false">
+          <constraints>
+            <constraint id="1c86-7cf0-0387-2eb0" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="5819-8e43-afbf-faa5" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Flamestorm Cannon" id="db30-855f-e416-e6d4" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="0c89-4f24-9eed-77ff" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <infoLinks>
+                <infoLink name="Flamestorm Cannon" id="956d-1d2d-24ec-573a" hidden="false" targetId="7d1b-6f01-48bf-6807" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Second Arm" id="ae6a-355b-d093-0176" defaultSelectionEntryId="9d5a-9c21-b95d-bb4d" hidden="false">
+          <constraints>
+            <constraint id="894d-e05c-6e52-79c1" field="selections" scope="self" shared="true" type="min" value="1"/>
+            <constraint id="68d1-c100-ddc7-dbbb" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Assault Drill w/ In-Built Heavy Flamer" id="910f-740a-66a2-1d08" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="dd54-8619-2a8a-fea8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Sidearm" id="7a5c-db9d-8417-96ca" defaultSelectionEntryId="a81e-3405-5c14-5193" hidden="false">
+                  <constraints>
+                    <constraint id="a37d-eb4b-3a9b-1eee" field="selections" scope="self" shared="true" type="min" value="1"/>
+                    <constraint id="6496-d673-4a0d-fcd2" field="selections" scope="self" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry name="Heavy Flamer" id="84de-e178-d17a-aa0f" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="86ab-1b6d-6a53-feb1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Heavy Flamer" id="c165-aa62-51af-2d8a" hidden="false" targetId="f83b-3e9d-4395-7a68" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>

@@ -1,0 +1,2856 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Chaos Daemons" id="372d-cc35-485d-bd8c" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="2" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink name="Ku&apos;gath, The Plaguefather" id="0866-b822-b179-67a8" hidden="false" import="true" targetId="473f-098f-09ac-d246" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="1d8a-5cd1-5e2c-2e4a" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Fateweaver, Oracle of Tzeentch" id="513c-cddb-9f99-589b" hidden="false" import="true" targetId="efc9-6d6a-bfd2-0336" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="4a5f-db1d-dbc1-470d" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Skarbrand, The Exiled One" id="1b72-90cf-a245-c568" hidden="false" import="true" targetId="008d-c557-ade8-4acc" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="6f91-46f9-9850-ac26" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Keeper of Secrets" id="8a2a-fc43-7461-63a3" hidden="false" import="true" targetId="0fb4-23c3-dd5c-ece6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="8c57-6e4b-0ce9-ba09" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Great Unclean One" id="0698-5672-f548-6c4b" hidden="false" import="true" targetId="2af2-be4b-fe2f-e6b5" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="a30e-aa9f-a822-5004" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Bloodthirster" id="067b-263c-c23e-fd2e" hidden="false" import="true" targetId="3564-b4f1-0fb6-8e83" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="7c02-72b7-d829-359b" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Lord of Change" id="08fc-d9ba-7902-33c4" hidden="false" import="true" targetId="b7b0-8dd2-1bdc-f3b7" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="1106-3b5a-6e34-7e0a" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Daemonic Heralds" id="b16c-b8a3-0a62-7117" hidden="false" import="true" targetId="3529-4647-3cbf-d869" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="7d38-2de2-cd82-c786" primary="true" targetId="ac8d-efba-1884-d3ad"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Fiends of Slaanesh" id="2f36-aa75-0002-3335" hidden="false" import="true" targetId="f152-e958-6523-fd45" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="f5fb-89fd-62f8-24b5" primary="true" targetId="978c-e18f-8aeb-f4c1"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Flamers of Tzeentch" id="c934-31b1-0b10-25bc" hidden="false" import="true" targetId="9d56-9384-95f1-3ef7" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="16a9-2e1f-061f-d48e" primary="true" targetId="978c-e18f-8aeb-f4c1"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Bloodcrushers of Khorne" id="ac73-d652-52b9-a6e4" hidden="false" import="true" targetId="9ff3-6c78-69c9-20a8" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="8204-5970-0b73-0be8" primary="true" targetId="978c-e18f-8aeb-f4c1"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Beasts of Nurgle" id="d86e-3b27-f500-ff63" hidden="false" import="true" targetId="2c91-d8fd-ba93-e634" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="03f6-437d-6d99-ebad" primary="true" targetId="978c-e18f-8aeb-f4c1"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Bloodletters of Khorne" id="7dff-8dd8-84f6-3231" hidden="false" import="true" targetId="3c0e-73e3-7b32-1dea" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="c083-67f7-cc4f-7528" primary="true" targetId="default-category"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Daemonettes of Slaanesh" id="5146-c6f8-bbb4-3eca" hidden="false" import="true" targetId="d0b7-b134-9bad-a60d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="aeb2-3989-dcc8-42d5" primary="true" targetId="default-category"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Plaguebearers of Nurgle" id="bbe1-c799-4cf3-bfb8" hidden="false" import="true" targetId="3eef-7c8c-2627-2961" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="09bd-14a9-87f8-b543" primary="true" targetId="default-category"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Pink Horrors of Tzeentch" id="2d46-629f-4096-6029" hidden="false" import="true" targetId="d63f-550f-14d3-8d4d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="217d-0dfd-826f-c688" primary="true" targetId="default-category"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Nurglings" id="5342-6d7a-868d-ab4b" hidden="false" import="true" targetId="4435-8c54-602e-a018" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="bf4d-dd17-2498-57c1" primary="true" targetId="default-category"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Flesh Hounds of Khorne" id="f6c0-a495-c760-0566" hidden="false" import="true" targetId="051d-75cb-8720-0ac4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="c60e-3c21-8907-f1c8" primary="true" targetId="74fe-37c3-fbbf-849e"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Seekers of Slaanesh" id="c277-59b0-5faf-3752" hidden="false" import="true" targetId="1c6b-f649-9d1b-b82a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="c98c-b6cb-4184-7c1d" primary="true" targetId="74fe-37c3-fbbf-849e"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Screamers of Tzeentch" id="8e10-e5cf-f6fa-db69" hidden="false" import="true" targetId="c106-db98-302a-747b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="db3c-377a-74ce-11b6" primary="true" targetId="74fe-37c3-fbbf-849e"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Furies of Chaos" id="b42a-a76d-7d66-78af" hidden="false" import="true" targetId="eeb8-1bab-1973-8e15" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="e95b-706d-1fb2-db6d" primary="true" targetId="74fe-37c3-fbbf-849e"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Soul Grinder of Chaos" id="c89c-4d24-e713-75e7" hidden="false" import="true" targetId="387c-9b21-a095-3062" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="6325-da4a-cb79-43c5" primary="true" targetId="9260-7d57-be5c-bd52"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Daemon Prince of Chaos" id="fa11-4163-9956-c93e" hidden="false" import="true" targetId="5890-0cc9-1f81-961c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="f45b-1051-719a-7071" primary="true" targetId="9260-7d57-be5c-bd52"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Custom Content" id="49b3-217d-e48d-2fcc" hidden="false" import="true" targetId="f04b-cec3-c568-abd9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Configuration" id="60a8-9b7a-5615-7607" primary="true" targetId="525f-0a42-3f5c-5613"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+  <profileTypes>
+    <profileType name="Daemonic Gift" id="b192-b9f1-2f11-9858" hidden="false">
+      <characteristicTypes>
+        <characteristicType name="Gift" id="4d66-900b-56b0-2c29"/>
+      </characteristicTypes>
+    </profileType>
+    <profileType name="Daemonic Steed" id="4749-4760-1a44-ff2d" hidden="false">
+      <characteristicTypes>
+        <characteristicType name="Description" id="02f8-5b87-f623-9664"/>
+      </characteristicTypes>
+    </profileType>
+  </profileTypes>
+  <sharedProfiles>
+    <profile name="Beast of Nurgle" id="4df3-011c-360d-4be8" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">2</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">D6</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Bloodletter of Khorne" id="4f61-bc0e-9008-306e" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Bloodcrusher of Khorne" id="f226-565e-c7ca-85b2" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Bloodthirster" id="2309-46ce-2284-0421" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">10</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">7</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">5</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="The Blue Scribes" id="9068-1656-dcc0-59b8" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="The Changeling" id="4e20-e97a-a16b-5d8d" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemon Prince" id="c119-66af-3195-2bd4" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">7</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">5</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemonette of Slaanesh" id="0bb5-6050-fb2c-48bc" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">6</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Epidemius" id="e7aa-dbdf-d3b7-5f57" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">3</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Fateweaver" id="2087-f9c8-44e5-7a3b" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">5</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">3</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Fiend of Slaanesh" id="8276-1fc6-461f-923e" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">5</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Flamer of Tzeentch" id="e2e5-5850-01f7-70e5" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Flesh Hound of Khorne" id="a94f-1416-7e88-73e2" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Fury of Chaos" id="abe0-e81b-0e26-c82b" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Great Unclean One" id="0379-b928-b905-7d11" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">6</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">6</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">5</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">2</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Herald of Khorne" id="daf5-0027-6b1b-b4ff" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">6</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Herald of Nurgle" id="ded6-40b1-d668-4de4" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Herald of Slaanesh" id="afa8-6bbe-1fa9-5c54" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">7</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Herald of Tzeentch" id="2e85-ad7d-efd2-b472" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Karanak" id="419f-5b0d-5294-e7e9" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">5</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Keeper of Secrets" id="3739-b485-413d-fbb1" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">8</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">6</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">10</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">6</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Ku&apos;gath" id="35e0-3c9d-085b-43a5" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">6</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">6</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">6</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">2</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">5</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Lord of Change" id="5302-23ba-69f8-86c4" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">5</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">6</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="The Masque" id="e5d6-733c-fcae-52a2" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">5</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">7</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Nurglings" id="8a02-d4e4-527b-f707" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">3</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">2</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">3</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Pink Horror of Tzeentch" id="95d1-a9f2-e07d-e6bf" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">2</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Plaguebearer of Nurgle" id="36b7-8b53-cae1-cf7f" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">5</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">2</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Screamer of Tzeentch" id="959b-e6bd-0b35-5239" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">3</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">3</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">1</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Seeker of Slaanesh" id="0370-3644-6bb1-cde5" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">3</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">3</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">6</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Skarbrand" id="0d7e-efe7-4e26-541d" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">10</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">0</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">8</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">6</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">4</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">6</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">4+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Skulltaker" id="94d6-56ff-ef0e-d9d8" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+      <characteristics>
+        <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">7</characteristic>
+        <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">3</characteristic>
+        <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+        <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+        <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
+        <characteristic name="I" typeId="8517-a46c-d6df-9c75">5</characteristic>
+        <characteristic name="A" typeId="a535-0722-3bc1-4d3c">4</characteristic>
+        <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">10</characteristic>
+        <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">5+ Invulnerable</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Soul Grinder" id="025c-4591-78ec-76cd" hidden="false" typeId="acd3-2539-3641-1250" typeName="Walker Vehicle">
+      <characteristics>
+        <characteristic name="WS" typeId="3d9c-8977-9b95-824b">3</characteristic>
+        <characteristic name="BS" typeId="ea47-07be-ab4a-6569">3</characteristic>
+        <characteristic name="STR" typeId="a630-c404-957f-a49f">6</characteristic>
+        <characteristic name="F" typeId="3549-2d9e-3052-b396">13</characteristic>
+        <characteristic name="S" typeId="94fc-8af8-d4d4-7b1a">13</characteristic>
+        <characteristic name="R" typeId="4eca-6e3c-2053-e75a">11</characteristic>
+        <characteristic name="I" typeId="f706-f227-5d93-0fe3">3</characteristic>
+        <characteristic name="A" typeId="12be-9dd2-0dd7-b17a">4</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemonic Assault" id="68d6-f62a-d0ef-702a" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+      <characteristics>
+        <characteristic name="Description" typeId="e24a-6018-20cf-d76c">No model in this army is ever placed on the battlefield during deployment. Instead, all of the units in the army always start the game in reserve, even in missions that do not normally allow this rule to be used. You must declare if any independent characters are on their own, counting as a seperate unit in reserve, or if they are joining a unit, in which case they and their unit are a single unit in reserve. The enemy deploys as normal.
+
+
+At the beginning of your first turn, divide the army into two groups that must include, as much as possible, the same number of units. Then you must face the unfathomable judgement of the Gods of Chaos, and nominate which of the two groups you wish to make a &apos;Daemonic Assault&apos; at the beginning of the battle. Pick one of the two groups and pray to the Dark Gods by rolling a D6. On a 3-6 the Powers of Chaos agree with your choice, but on a 1-2 they choose the other group.
+
+
+The units in the group that has been chosen to make the Daemonic Assault arrive on your first turn, using the Deep Strike rules. The remaining units are held in reserve and their arrival is rolled for as normal. When a unit becomes available, it enters play by Deep Strike.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemon Rivalry" id="e7e1-e741-1d66-f70c" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+      <characteristics>
+        <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Independent characters in this army cannot join units of Daemons belonging to a different Chaos God or units of Furies of Chaos.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Boon of Mutation" id="e434-cb03-5e6d-2701" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Boon of Mutation is a ranged weapon, but the Daemon may be in close combat at the time it uses it, as may the target. Pick any one enemy model (no line of sight required) and roll to hit. If a hit is scored and the target is found to be within 6&quot; of the Daemon, the target must immediately take a Toughness test. If the test is failed, the target is transformed into a shapeless blob of flesh and is removed as a casualty. Note that, as no wounds are taken, no saves apply! Models without a Toughness characteristic cannot be affected.
+
+
+If the player using this Gift has a Chaos Spawn model available, he may replace the victim with a Spawn. If the model was in base contact with any models, move it so that it is 1&quot; away from them. The Spawn is not a Daemon, but is a normal unit under the control of the player that used the Gift. The new Spawn may do nothing for the rest of the turn when it is created. If killed, it is worth 40 Victory points.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Breath of Chaos" id="6852-1171-a8a5-4145" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Breath of Chaos is a template weapon. Any models fully or partially under the template suffer one wound on a D6 roll of 4+, with no Armour or Cover saves allowed! Vehicles touched by the template suffer a glancing hit on a D6 roll of 4+.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Chaos Icon" id="5b3f-9a8c-8210-491f" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">When a friendly unit Deep Strikes within 6&quot; of an Icon of Chaos it does not roll for scatter, provided that the icon was on the table from the beginning of the turn and has not arrived from Reserve in the same turn.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Iron Hide" id="08a8-6ead-e4d1-0726" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Models with Iron Hide receive a 3+ Armour save.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemonic Flight" id="3675-23c4-6f79-269e" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Models with Daemonic Flight move like Jump Infantry.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Daemonic Gaze" id="e21b-c4f1-b3ab-502c" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+      <characteristics>
+        <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+        <characteristic name="Str." typeId="1ebc-896c-43de-904a">5</characteristic>
+        <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+        <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 3</characteristic>
+        <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="Instrument of Chaos" id="57e5-c398-bff7-2da4" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">If the Daemon bearing this gift is involved in a fight which results in a draw, its side counts as having won by one wound. If both sides include an Instrument of Chaos, the result remains a draw.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Unholy Might" id="b943-c06c-ae53-a4db" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The model has +1 Strength on its profile.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Blessing of the Blood God" id="2540-afd4-7bc8-b0f4" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">A Daemon has a 2+ Invulnerable save against wounds caused by psychic powers or force weapons.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Fury of Khorne" id="28b5-7807-5845-3e58" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The close combat attacks of a model gifted with the Fury of Khorne gain the Rending special rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Death Strike" id="ce74-46d2-83f5-47e3" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+      <characteristics>
+        <characteristic name="Range" typeId="9b9e-0c24-e409-a801">12&quot;</characteristic>
+        <characteristic name="Str." typeId="1ebc-896c-43de-904a">7</characteristic>
+        <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">2</characteristic>
+        <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1</characteristic>
+        <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="Hellblade" id="4463-ae7a-768d-3fa0" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+      <characteristics>
+        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Hellblades are power weapons.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Bolt of Tzeentch" id="4da7-2910-02cd-f2cc" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+      <characteristics>
+        <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+        <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+        <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">1</characteristic>
+        <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1</characteristic>
+        <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="Master of Sorcery" id="e155-a1c9-9c1a-610b" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The model can use one extra ranged weapon in its Shooting phase (but not the same one twice, as normal)</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Soul Devourer" id="4e82-dfef-e335-aca0" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+      <characteristics>
+        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">The Daemon counts as armed with a power weapon. In addition, if a model suffers any unsaved wounds from the Daemon&apos;s close combat attack, it must immediately take a Leadership test for each wound suffered (on its own Leadership value, the model cannot use another model&apos;s Ld for this test). If any of these tests are failed, the victim suffers instant death.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Warpfire" id="9d60-d031-d9f4-23d8" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+      <characteristics>
+        <characteristic name="Range" typeId="9b9e-0c24-e409-a801">18&quot;</characteristic>
+        <characteristic name="Str." typeId="1ebc-896c-43de-904a">4</characteristic>
+        <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+        <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 3</characteristic>
+        <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+      </characteristics>
+    </profile>
+    <profile name="We are Legion" id="9166-594e-8054-18db" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">During the Shooting phase, the Daemon does not have to target all its ranged weapons against the same target. Instead, it may fire any of its weapons at a different target (declare all targets before rolling to hit). It can then choose to assault any of the enemies it has fired against.
+
+
+If the Daemon is an Independent Character and joins a unit, it can choose different targets from its unit&apos;s. Note that the unit is not affected by the shooting of the character in regards to which enemy they can assault in the ensuing Assault phase.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Aura of Acquiescence" id="b825-e78c-86af-dbd7" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Models with this gift count as equipped with both assault grenades and defensive grenades (but receive no strength bonus in close combat against vehicles).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Pavane of Slaanesh" id="c617-8872-6a25-029a" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The Pavane of Slaanesh is a ranged weapon with a range of 18&quot;. Roll to hit as normal. If the target unit is hit, it will immediately begin to dance to the tune of the Lord of Excess - the firer can immediately move the target unit up to D6&quot;. This movement follows the same rules as a normal move, except that it is not slowed by difficult terrain. So, for example, Dangerous Terrain tests are taken as normal, victims may not be moved off the table, out of conbat, into impassable terrain or to within 1&quot; of enemy models, and so on. An enemy unit may only be moved by this Gift once per turn, successive hits have no effect. The Pavane has no effect on vehicles other than walkers, which are effected as normal (as they can dance!).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Rending Claws" id="4a9a-12db-e17e-04f1" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+      <characteristics>
+        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Rending Claws are a pair of close combat rending weapons (the bonus attack is always included in the Daemon&apos;s profile).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Soporific Musk" id="7ce2-21aa-1e70-95e5" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The Daemon has the Hit and Run special rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Transfixing Gaze" id="377d-0c12-fa30-5533" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The player may force one model in base contact with the Daemon to lose an Attack in close combat.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Aura of Decay" id="8077-ddb8-ea45-aaf5" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Aura of Decay is a ranged weapon, but the Daemon may be in close combat at the time it uses it, as may the targets. When used, all enemy models within 6&quot; of the Daemon automatically suffer a Strength 2 hit with AP- (roll to wound as normal).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Cloud of Flies" id="3d37-8d1d-12b2-bd73" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Models with this gift count as being equipped with both assault grenades and defensive grenades (but receive no Strength bonus in close combat against enemies).</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Noxious Touch" id="b581-c7fc-5dad-d510" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">The Daemon&apos;s close combat attacks are poisoned, wounding on a 2+</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Plaguesword" id="c0b6-effa-11c6-dbbf" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+      <characteristics>
+        <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Plagueswords are poisoned close combat weapons that wound all opponents on a 4+.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Juggernaut of Khorne" id="6611-d6d6-9962-c7ef" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +1 Strength, +1 Toughness, +1 Wound, +1 Attack and the Iron Hide gift to the rider.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Chariot of Khorne" id="740a-79b4-8695-3f69" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +1 Strength, +1 Toughness, +2 Wounds, +1 Attack and the Iron Hide gift to the rider. In addition, the rider loses the Independent Character rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mount of Slaanesh" id="a0f2-1f52-606c-4d0a" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic steed confers +1 Attack and changes its unit type from Infantry to Cavalry</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Chariot of Slaanesh" id="c12e-2ca6-a08c-57fe" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +2 Attacks, +1 Toughness, +3 Wounds and a 4+ Armour save to the rider, and changes its unit type from Infantry to Cavalry. In addition, it loses the Independent character rules and gains the Furious Charge rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Disc of Tzeentch" id="a3f1-ca83-5342-0edf" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +1 Attack to the rider and changes its unit type from Infantry to Jump Infantry.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Charior of Tzeentch" id="6226-8a01-d61a-42b2" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +2 Attacks, +1 Toughness, +3 Wounds and changes its unit type from Infantry to Jetbike. In addition, the Herald replaces the Independent Character rule with the Furious Charge rule.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Palanquin of Nurgle" id="366b-638c-8e2d-1dc5" hidden="false" typeId="4749-4760-1a44-ff2d" typeName="Daemonic Steed">
+      <characteristics>
+        <characteristic name="Description" typeId="02f8-5b87-f623-9664">This Daemonic Steed confers +1 Attack and +1 Wound to the rider.</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mark of Khorne" id="225a-9ba7-663f-2226" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">+1 Attack</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mark of Slaanesh" id="b554-1a0d-107e-a1ec" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">+1 Initiative</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mark of Nurgle" id="10fb-6c73-291d-478b" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">+1 Toughness</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Mark of Tzeentch" id="d8c5-fbf4-b3a5-4a28" hidden="false" typeId="b192-b9f1-2f11-9858" typeName="Daemonic Gift">
+      <characteristics>
+        <characteristic name="Gift" typeId="4d66-900b-56b0-2c29">Increase invulnerable save value by one. (For example, a 5+ invulnerable save would become a 4+ Invulnerable save).</characteristic>
+      </characteristics>
+    </profile>
+  </sharedProfiles>
+  <sharedSelectionEntries>
+    <selectionEntry name="Ku&apos;gath, The Plaguefather" id="473f-098f-09ac-d246" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="645e-376b-38b5-3ea6" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="300"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="b172-9f98-1bc1-0ed5" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Ku&apos;gath" id="755b-ea88-a081-8dfe" hidden="false" targetId="35e0-3c9d-085b-43a5" type="profile"/>
+        <infoLink name="Monstrous Creature" id="7d99-0ac2-7d3b-0520" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+        <infoLink name="Cloud of Flies" id="fa36-468d-296e-54a0" hidden="false" targetId="3d37-8d1d-12b2-bd73" type="profile"/>
+        <infoLink name="Noxious Touch" id="1b6e-ad7b-87f2-5e4d" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+        <infoLink name="Breath of Chaos" id="ca52-c267-0cff-5a9e" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+        <infoLink name="Aura of Decay" id="95b9-1a04-3a48-8c85" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+        <infoLink name="Feel No Pain" id="3971-dcff-247a-ceba" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="aa2e-bc67-4707-587a" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Necrotic Missiles" id="9ea2-d748-312e-c4c2" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+            <characteristic name="Str." typeId="1ebc-896c-43de-904a">n/a</characteristic>
+            <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">2</characteristic>
+            <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Ordnance 1, Large Blast</characteristic>
+            <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c">Poison (4+)</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Nurgling Infestation" id="cfda-e186-2739-3d1b" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">At the beginning of any turn in which Ku&apos;gath is on the table (not including the one when he arrives from reserve), the player may roll a dice on behalf of the Plaguefather. On a roll of 4+, a new unit consisting of a single base of Nurglings enter the game by Deep Strike within 12&quot; of Ku&apos;gath.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Fateweaver, Oracle of Tzeentch" id="efc9-6d6a-bfd2-0336" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="a9cb-ed71-e87a-fa70" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="333"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="7f03-87d5-039b-789f" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Fateweaver" id="d9d7-1c3a-11d9-e81b" hidden="false" targetId="2087-f9c8-44e5-7a3b" type="profile"/>
+        <infoLink name="Monstrous Creature" id="7492-0607-719d-a700" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+        <infoLink name="Soul Devourer" id="e6b8-53da-23c3-fea1" hidden="false" targetId="4e82-dfef-e335-aca0" type="profile"/>
+        <infoLink name="Daemonic Flight" id="d687-9a14-46a0-2c15" hidden="false" targetId="3675-23c4-6f79-269e" type="profile"/>
+        <infoLink name="Jump Infantry" id="bccf-de05-f5d8-c00e" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule"/>
+        <infoLink name="Master of Sorcery" id="7801-51cc-f31e-3c5c" hidden="false" targetId="e155-a1c9-9c1a-610b" type="profile"/>
+        <infoLink name="We are Legion" id="4027-8195-7e6e-de26" hidden="false" targetId="9166-594e-8054-18db" type="profile"/>
+        <infoLink name="Breath of Chaos" id="464e-eb49-4e4b-75cd" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+        <infoLink name="Daemonic Gaze" id="305d-4f4a-73e1-4e31" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+        <infoLink name="Boon of Mutation" id="aff7-80d7-f66b-4398" hidden="false" targetId="e434-cb03-5e6d-2701" type="profile"/>
+        <infoLink name="Bolt of Tzeentch" id="3b53-fb97-76de-9e51" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Oracle of Eternity" id="e7ed-7a95-b33d-895e" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Fateweaver and all friendly units within 6&quot; may re-roll all failed Armour, Invulnerable and Cover saves. However, for every unsaved wound suffered by Fateweaver, take a Ld test. If the test is failed, he retreats in shock and is removed as a casualty.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Skarbrand, The Exiled One" id="008d-c557-ade8-4acc" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="1c19-d9db-7117-4e79" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="300"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="ba22-b34d-249b-8cbc" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Skarbrand" id="b25f-eeb5-3d5d-998a" hidden="false" targetId="0d7e-efe7-4e26-541d" type="profile"/>
+        <infoLink name="Iron Hide" id="5436-ad32-9db3-9dd1" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+        <infoLink name="Fleet" id="5b2e-b3ea-fa2e-e79f" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+        <infoLink name="Furious Charge" id="7f93-cb20-3135-9ebd" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+        <infoLink name="Breath of Chaos" id="7ada-fae6-22ca-ed3d" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+        <infoLink name="Instrument of Chaos" id="7f6f-3160-409c-a54b" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+        <infoLink name="Monstrous Creature" id="418c-10ad-9586-b4e2" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Rage Embodied" id="f807-4330-141d-e12c" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Skarbrand and every unit within 24&quot; of the Exiled one (friend and foe alike!) must re-roll failed rolls to hit in close combat.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Keeper of Secrets" id="0fb4-23c3-dd5c-ece6" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="87bf-d926-60bb-aa7e" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Keeper of Secrets" id="133d-cdde-4b59-2647" hidden="false" targetId="3739-b485-413d-fbb1" type="profile"/>
+        <infoLink name="Aura of Acquiescence" id="9811-7b7f-555d-6a83" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+        <infoLink name="Fleet" id="d613-5e23-4491-a1b7" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+        <infoLink name="Monstrous Creature" id="57fd-8589-2f49-f830" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have any of the following" id="af25-9738-c104-3c8b" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Transfixing Gaze" id="aa44-631b-e9d3-ec74" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="fcf1-9f55-e770-7de6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Transfixing Gaze" id="2f0e-d80b-5be6-a46c" hidden="false" targetId="377d-0c12-fa30-5533" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Soporific Musk" id="d756-0886-88f5-3bcc" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="e56a-58cf-c129-039e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Soporific Musk" id="ced5-6933-0b2a-b5fa" hidden="false" targetId="7ce2-21aa-1e70-95e5" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Pavane of Slaanesh" id="9bb6-c123-9e8c-2182" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="17cf-b132-f417-485f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Pavane of Slaanesh" id="09dc-06be-09e8-2364" hidden="false" targetId="c617-8872-6a25-029a" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Daemonic Gaze" id="603b-c3f4-318e-e7b7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="046c-1c50-2c57-d6e7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Daemonic Gaze" id="95fc-f472-fb5f-789e" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="135d-139a-46c4-694a" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a217-3c41-7748-cf2e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="d06d-751b-1388-0408" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="98da-d5a9-3d1b-ff54" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="7c99-7f01-115e-a550" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="b37d-495e-8513-6cd1" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Great Unclean One" id="2af2-be4b-fe2f-e6b5" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="160"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="d9a7-3d45-10fd-0e6e" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Great Unclean One" id="a4a7-18dd-f098-51fa" hidden="false" targetId="0379-b928-b905-7d11" type="profile"/>
+        <infoLink name="Monstrous Creature" id="a915-4391-f62d-bfe3" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+        <infoLink name="Noxious Touch" id="5e29-66f7-e49c-a1c8" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+        <infoLink name="Feel No Pain" id="1982-7492-27e2-9efd" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="8620-d61b-a4c6-be9c" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have any of the following" id="9ee1-01c6-4b6e-f606" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Cloud of Flies" id="8795-363b-e376-3f66" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="21ed-d2e1-794a-d931" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Cloud of Flies" id="fa8b-1f81-46b1-8710" hidden="false" targetId="3d37-8d1d-12b2-bd73" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Aura of Decay" id="36b0-b911-e0af-d7d9" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d20c-2db3-04b1-2815" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Aura of Decay" id="b059-be53-4996-ae8e" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Breath of Chaos" id="420b-4f9c-5955-749e" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="107d-3c24-eda9-cca0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Breath of Chaos" id="cd42-e561-46e9-1ac3" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="e3c6-6d7e-ae2a-7886" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="4455-565b-ab3a-4ff9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="ab19-5486-f771-0cd6" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="4c1b-9584-9cd1-ecf8" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d643-c2c1-700c-c407" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="8419-089f-5bfb-4609" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Bloodthirster" id="3564-b4f1-0fb6-8e83" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="250"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="09bc-3ef7-9cf9-4375" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Bloodthirster" id="e6c3-67d5-4ad8-a9c3" hidden="false" targetId="2309-46ce-2284-0421" type="profile"/>
+        <infoLink name="Monstrous Creature" id="f307-4efb-02ed-413b" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+        <infoLink name="Iron Hide" id="0662-b1a9-3c90-0282" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+        <infoLink name="Daemonic Flight" id="aaf8-5628-75c4-d951" hidden="false" targetId="3675-23c4-6f79-269e" type="profile"/>
+        <infoLink name="Furious Charge" id="b810-3098-9ca0-be5a" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have any of the following" id="4087-0e3a-043f-4279" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Death Strike" id="8631-5575-1d92-09d3" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a9d7-d785-99e0-1da3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Death Strike" id="e56a-fb42-d3e0-2979" hidden="false" targetId="ce74-46d2-83f5-47e3" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Blessing of the Blood God" id="8702-068a-192a-79a7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="df85-6ed7-a33c-8f60" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Blessing of the Blood God" id="dade-5342-8a2c-9df8" hidden="false" targetId="2540-afd4-7bc8-b0f4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="a286-e32b-a219-5726" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="790e-f262-5407-0b39" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="7664-6597-1d42-7244" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="a6f3-2788-2362-c717" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="0499-11ff-9c28-d1d9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="d326-09f7-06a6-14da" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Lord of Change" id="b7b0-8dd2-1bdc-f3b7" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="250"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="edd8-cf59-41df-6a2c" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Lord of Change" id="2bce-cf16-2416-c09d" hidden="false" targetId="5302-23ba-69f8-86c4" type="profile"/>
+        <infoLink name="Soul Devourer" id="a53e-c16e-c9c1-eaf8" hidden="false" targetId="4e82-dfef-e335-aca0" type="profile"/>
+        <infoLink name="Monstrous Creature" id="f701-738a-7257-6fe7" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+        <infoLink name="Daemonic Gaze" id="26c4-b368-9a66-839c" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+        <infoLink name="Bolt of Tzeentch" id="da36-586c-7f43-f03d" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+        <infoLink name="Daemonic Flight" id="9f31-d75e-fef7-05af" hidden="false" targetId="3675-23c4-6f79-269e" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have any of the following" id="aa45-5fe4-df0a-40bc" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="We are Legion" id="5bda-b3d3-5d3d-5c0f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d8ab-2fa1-b84f-4651" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="40"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="We are Legion" id="737b-8e37-f1f4-b629" hidden="false" targetId="9166-594e-8054-18db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Master of Sorcery" id="df7b-5434-e6a9-7012" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="7552-63d4-4d3a-385c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Master of Sorcery" id="cf41-b625-ff9b-adf4" hidden="false" targetId="e155-a1c9-9c1a-610b" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Breath of Chaos" id="03aa-27c4-02ef-2d58" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="15c9-f7c7-b6ba-73db" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Breath of Chaos" id="01cd-9a50-a072-7b23" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Boon of Mutation" id="9a0c-3715-1ed0-c818" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8342-790d-d48c-3c9b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Boon of Mutation" id="2c1a-e8a4-26ca-c615" hidden="false" targetId="e434-cb03-5e6d-2701" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="a24e-e478-8d1c-bbd5" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6f83-68ac-420b-8da0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="eb2f-fb99-a31c-8f62" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="The Masque" id="e02c-c263-1ffe-466e" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="9a45-c296-d953-66a8" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="100"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="2677-baa2-828a-1246" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="The Masque" id="161b-7a1a-0605-158f" hidden="false" targetId="e5d6-733c-fcae-52a2" type="profile"/>
+        <infoLink name="Aura of Acquiescence" id="2fc4-4fc4-4c40-91d8" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+        <infoLink name="Soporific Musk" id="cba3-34a7-ba2d-0ce0" hidden="false" targetId="7ce2-21aa-1e70-95e5" type="profile"/>
+        <infoLink name="Rending Claws" id="5a66-ae15-6e18-bfe7" hidden="false" targetId="4a9a-12db-e17e-04f1" type="profile"/>
+        <infoLink name="Instrument of Chaos" id="6d59-26be-cc6b-09df" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+        <infoLink name="Pavane of Slaanesh" id="e412-de9c-895c-121e" hidden="false" targetId="c617-8872-6a25-029a" type="profile"/>
+        <infoLink name="We are Legion" id="9ef3-7a02-b320-a511" hidden="false" targetId="9166-594e-8054-18db" type="profile"/>
+        <infoLink name="Fleet" id="b6d1-2cbc-c099-d6e8" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="The Eternal Dance" id="3b4a-3d05-dc9c-ff29" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The Masque may use her Pavane of Slaanesh three times in her Shooting phase.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Epidemius" id="7689-80cf-9db2-eca3" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="3784-bd8e-3f99-91e4" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="b39a-07f6-1e9b-8ea9" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Epidemius" id="7434-2285-f23e-6ba0" hidden="false" targetId="e7aa-dbdf-d3b7-5f57" type="profile"/>
+        <infoLink name="Cloud of Flies" id="017e-e47e-0221-6f67" hidden="false" targetId="3d37-8d1d-12b2-bd73" type="profile"/>
+        <infoLink name="Plaguesword" id="b2a1-4d53-d48d-9dc8" hidden="false" targetId="c0b6-effa-11c6-dbbf" type="profile"/>
+        <infoLink name="Aura of Decay" id="e47e-4f36-8f45-5f72" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+        <infoLink name="Feel No Pain" id="dc8d-2a4d-9a09-6d6f" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+        <infoLink name="Independent Character" id="a51e-77c0-6de3-1ecf" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="7469-cda9-8f25-e528" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="The Tally of Pestilence" id="c87c-0bb8-d2ca-3138" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Whilst Epidemius is on the table, keep a count of all models killed by followers of Nurgle (ie. any Daemon of Nurgle , or model with the Mark of Nurgle, both friends and enemies) anywhere on the table. At the start of each of your turns, consult the table below to determine the effect of the Tally of Pestilence. From the beginning of that turn, and as long as Epidemius is on the table, these cumulative bonuses affect all followers of Nurgle (friend and foe!).
+
+
+1-4 None
+
+
+5-9 All Plagueswords now wound on 3+
+
+
+10-14 All followers of Nurgle have Noxious Touch
+
+
+15-19 If a follower of Nurgle has Feel no Pain, it now saves on 3+
+
+
+20+ All attacks from followers of Nurgle ignore Armour saves.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="The Blue Scribes" id="c270-6b6c-f9b2-e072" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="f51a-6ae1-cdd9-8c25" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="130"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="4a90-2c75-01e6-47ca" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="The Blue Scribes" id="857d-6f93-b917-7c7d" hidden="false" targetId="9068-1656-dcc0-59b8" type="profile"/>
+        <infoLink name="Master of Sorcery" id="0018-8b24-ea37-c122" hidden="false" targetId="e155-a1c9-9c1a-610b" type="profile"/>
+        <infoLink name="We are Legion" id="7536-744d-ea98-e256" hidden="false" targetId="9166-594e-8054-18db" type="profile"/>
+        <infoLink name="Warpfire" id="ce41-67e9-f0de-e51e" hidden="false" targetId="9d60-d031-d9f4-23d8" type="profile"/>
+        <infoLink name="Bolt of Tzeentch" id="f952-844e-2542-1c6b" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+        <infoLink name="Boon of Mutation" id="ad5b-ef2a-44a4-35f1" hidden="false" targetId="e434-cb03-5e6d-2701" type="profile"/>
+        <infoLink name="Daemonic Gaze" id="3a68-b6d4-7771-f626" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+        <infoLink name="Breath of Chaos" id="26b9-770e-e5aa-000f" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+        <infoLink name="Pavane of Slaanesh" id="fa39-efe1-0900-01f5" hidden="false" targetId="c617-8872-6a25-029a" type="profile"/>
+        <infoLink name="Aura of Decay" id="f8e4-6928-67f0-dc83" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+        <infoLink name="Independent Character" id="ea50-3638-98c2-d736" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Watch This!" id="9b4f-1918-5914-f68d" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">The endless arguments of the Blue Scribes often result in petty squabbles about the best way to cast a spell, making them somehow unreliable... In their Shooting phase, before using their second ranged attack, roll a dice. On a 4-6 they proceed as normal. On a 1-3 they will use once again the same power they have just used.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Skulltaker" id="82d3-c778-d921-5a80" hidden="false" import="true" type="unit">
+      <constraints>
+        <constraint id="26e4-d1be-d1a4-c6b6" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="140"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="d47d-09af-8019-d81c" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Skulltaker" id="d450-0326-1720-15eb" hidden="false" targetId="94d6-56ff-ef0e-d9d8" type="profile"/>
+        <infoLink name="Hellblade" id="8078-5cc8-ff26-d7bc" hidden="false" targetId="4463-ae7a-768d-3fa0" type="profile"/>
+        <infoLink name="Iron Hide" id="f5dc-1db8-1575-f4d4" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+        <infoLink name="Fury of Khorne" id="35c2-a2f0-9d15-83c2" hidden="false" targetId="28b5-7807-5845-3e58" type="profile"/>
+        <infoLink name="Blessing of the Blood God" id="1748-084f-a0ed-81d8" hidden="false" targetId="2540-afd4-7bc8-b0f4" type="profile"/>
+        <infoLink name="Independent Character" id="95f4-6e69-69a2-c16e" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+        <infoLink name="Furious Charge" id="f8b9-4a89-cead-6b16" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Skulls for the Skull Throne!" id="8ce0-575c-5be1-37fd" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">Against non-vehicle models, Skulltaker&apos;s close combat attacks are Rending on rolls of 4+ instead of 6, and any of his Rending wounds also inflicts Instant Death</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have one of the following" id="5106-8793-f9a5-8adf" hidden="false">
+          <constraints>
+            <constraint id="d2f8-86fd-9ceb-3ffd" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Juggernaut" id="c628-f26d-144e-eebc" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Juggernaut of Khorne" id="8cf3-7c78-9790-5e64" hidden="false" targetId="6611-d6d6-9962-c7ef" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chariot of Khorne" id="ccaa-b81d-3b30-90f0" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chariot of Khorne" id="c5fe-1957-772f-7d40" hidden="false" targetId="740a-79b4-8695-3f69" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Herald of Khorne" id="576d-19c4-69f5-1f82" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="70"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="28c5-87b2-0e93-7d30" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Herald of Khorne" id="8834-5006-8209-9cc6" hidden="false" targetId="daf5-0027-6b1b-b4ff" type="profile"/>
+        <infoLink name="Hellblade" id="01de-6403-37d1-ad10" hidden="false" targetId="4463-ae7a-768d-3fa0" type="profile"/>
+        <infoLink name="Independent Character" id="b73b-4ed5-3fa1-f33c" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+        <infoLink name="Furious Charge" id="3631-cacf-74e2-042a" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have one of the following" id="1b2b-4687-c58c-54a9" hidden="false">
+          <constraints>
+            <constraint id="ffb6-8f88-dbdd-e36c" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Juggernaut" id="c02f-3107-ca32-5a86" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="fe78-ec20-d10b-80ed" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Juggernaut of Khorne" id="51d3-ea8d-1f50-cdd7" hidden="false" targetId="6611-d6d6-9962-c7ef" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chariot of Khorne" id="7fcf-1d7d-e9e5-f69c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="f80b-44e0-3ffb-e1f6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chariot of Khorne" id="e719-4f94-3d6e-bdd7" hidden="false" targetId="740a-79b4-8695-3f69" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="May have three of the following" id="6373-d609-5764-49e4" hidden="false">
+          <constraints>
+            <constraint id="44af-4113-49a5-a186" field="selections" scope="self" shared="true" type="max" value="3"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Fury of Khorne" id="6e33-06f5-16a4-5b92" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="0db5-0c22-f651-0271" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Fury of Khorne" id="827b-6933-6f4f-9d0b" hidden="false" targetId="28b5-7807-5845-3e58" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Death Strike" id="4b61-7a44-0e2c-ad5f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="60d5-184c-5e6a-5b06" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Death Strike" id="f212-8749-95c7-9c41" hidden="false" targetId="ce74-46d2-83f5-47e3" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Blessing of the Blood God" id="03c8-ecae-3a20-e816" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2600-3f5d-5469-04bb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Blessing of the Blood God" id="1adb-ae1a-9151-87ad" hidden="false" targetId="2540-afd4-7bc8-b0f4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Iron Hide" id="fa2f-6c0e-11f2-ae99" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="dec8-851c-5f9c-d4bf" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Iron Hide" id="b47e-a461-305a-3cdc" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="a9b8-5ea7-6e63-fdf5" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c725-9557-f990-b074" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="36a9-c5ca-0067-a0b6" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="73b1-edb0-bad1-2a4d" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3fda-876b-994f-95e8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="e13a-2e91-8b24-ab37" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Herald of Tzeentch" id="f217-dcf7-625c-d28f" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="420f-1165-72c2-42a6" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Herald of Tzeentch" id="c67e-eda5-1ea9-6643" hidden="false" targetId="2e85-ad7d-efd2-b472" type="profile"/>
+        <infoLink name="Daemonic Gaze" id="1f9b-ac8c-72ba-cf5d" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+        <infoLink name="Independent Character" id="8263-7b24-6c52-55f4" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have one of the following" id="aac6-2d47-bef8-6733" hidden="false">
+          <constraints>
+            <constraint id="1ad1-e188-1495-230f" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Disc of Tzeentch" id="806b-fc55-f6da-6ada" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="75d8-924f-6e0b-2ee5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Disc of Tzeentch" id="20bf-8c40-98b6-3524" hidden="false" targetId="a3f1-ca83-5342-0edf" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chariot of Tzeentch" id="09f3-40de-6b94-9d61" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="806a-2656-4b51-b71d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Charior of Tzeentch" id="82ac-7181-38db-ec76" hidden="false" targetId="6226-8a01-d61a-42b2" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="May have three of the following" id="2c8d-993d-f834-d6d5" hidden="false">
+          <constraints>
+            <constraint id="032e-eeaf-e2a8-6b71" field="selections" scope="self" shared="true" type="max" value="3"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="We are Legion" id="568e-dca6-e2de-a592" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d3ce-f80d-5d11-9246" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="We are Legion" id="644f-9115-0b66-6c76" hidden="false" targetId="9166-594e-8054-18db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Master of Sorcery" id="7506-e0c0-2128-9f94" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="5e24-1ebd-7fcd-28b8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Master of Sorcery" id="1f30-b597-8009-a5eb" hidden="false" targetId="e155-a1c9-9c1a-610b" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Soul Devourer" id="f9e0-98c6-5bd3-ce8c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="f6e7-6370-3cda-1a11" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Soul Devourer" id="8fdb-c8a3-f634-6582" hidden="false" targetId="4e82-dfef-e335-aca0" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Bolt of Tzeentch" id="cc59-1296-f122-c462" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="0f79-fe56-7f37-4b75" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Bolt of Tzeentch" id="eb76-c2b1-969f-ad60" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Breath of Chaos" id="05ca-6505-b557-995c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="4498-4d82-7be9-5229" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Breath of Chaos" id="d584-2a62-1932-712b" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="c015-0c87-def7-a4f0" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="7a30-dbbb-604c-db6f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="ec4d-2c34-2c1d-1eb3" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Boon of Mutation" id="a2f6-0de2-c26f-f4d1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8ecc-4b41-4272-55e0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Boon of Mutation" id="a9f7-03a8-7275-0c90" hidden="false" targetId="e434-cb03-5e6d-2701" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Herald of Nurgle" id="128f-fc97-cff7-8720" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="c70e-e129-2ec7-1774" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Herald of Nurgle" id="5416-fff1-8778-77a2" hidden="false" targetId="ded6-40b1-d668-4de4" type="profile"/>
+        <infoLink name="Plaguesword" id="ebb5-d009-1dac-b661" hidden="false" targetId="c0b6-effa-11c6-dbbf" type="profile"/>
+        <infoLink name="Feel No Pain" id="47cd-81eb-4d91-c5f4" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+        <infoLink name="Independent Character" id="afdf-6dc5-a595-4f6a" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="eeae-47e1-9b1e-f611" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="May ride a Palanquin of Nurgle" id="ee5c-ba9b-dbd2-b969" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2648-d69c-7d3a-2497" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Palanquin of Nurgle" id="0aa1-ba0b-b41a-79d5" hidden="false" targetId="366b-638c-8e2d-1dc5" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have three of the following" id="726f-16f8-a04f-b64c" hidden="false">
+          <constraints>
+            <constraint id="020c-9f7b-a2fd-98b9" field="selections" scope="self" shared="true" type="max" value="3"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Noxious Touch" id="b3b6-3df3-0dc7-2437" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="83ad-811f-b8d1-5780" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Noxious Touch" id="eafb-e272-1f8d-0cbc" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="bb9a-2241-5f84-58b6" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="58ec-19e4-6f30-d861" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="987a-64ae-32fd-67b9" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Cloud of Flies" id="8d53-4cef-1666-3644" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2580-97e3-53f8-31a1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Cloud of Flies" id="92c1-a54c-2de7-fc9a" hidden="false" targetId="3d37-8d1d-12b2-bd73" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Aura of Decay" id="91b3-9e6c-9136-7ce2" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="1d60-e2c9-bb16-eced" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Aura of Decay" id="b467-c55c-90c6-08d9" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Breath of Chaos" id="479d-6597-f1a4-f3ea" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="04e7-901e-7577-88e2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Breath of Chaos" id="a758-eee6-0c3a-4df7" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="5079-8d66-6a77-02ad" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="2312-115e-0096-0864" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="d70e-c07e-a0d9-e388" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Herald of Slaanesh" id="9b4d-eddb-e4a2-2ed8" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="79d5-5e00-ccc2-412e" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Herald of Slaanesh" id="e1be-7fb2-3bb0-d11d" hidden="false" targetId="afa8-6bbe-1fa9-5c54" type="profile"/>
+        <infoLink name="Rending Claws" id="6a2e-d8ca-de84-a103" hidden="false" targetId="4a9a-12db-e17e-04f1" type="profile"/>
+        <infoLink name="Aura of Acquiescence" id="810a-7055-f59a-10f2" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+        <infoLink name="Fleet" id="2e90-4eb9-81df-9a2e" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+        <infoLink name="Independent Character" id="0c62-91de-96f9-f3ce" hidden="false" targetId="db9c-91d8-5b8a-ee16" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have one of the following" id="bdca-448d-a477-1cb2" hidden="false">
+          <constraints>
+            <constraint id="c9ab-baf1-9a7d-8dbc" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Mount of Slaanesh" id="b76e-c602-4c84-3e94" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="80d8-16e5-599a-968d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Mount of Slaanesh" id="f243-a38d-489a-ba74" hidden="false" targetId="a0f2-1f52-606c-4d0a" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chariot of Slaanesh" id="052a-c9ab-089a-4bf1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="e96e-76b6-9c02-f38a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chariot of Slaanesh" id="aaba-2050-aaa3-b68f" hidden="false" targetId="c12e-2ca6-a08c-57fe" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="May have three of the following" id="b787-00c4-393e-68b3" hidden="false">
+          <constraints>
+            <constraint id="ee59-570a-698b-ddc2" field="selections" scope="self" shared="true" type="max" value="3"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Transfixing Gaze" id="ca36-325e-49cd-0dda" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="7f74-5072-f8de-0ea9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Transfixing Gaze" id="b9e8-f5c1-4b19-4b21" hidden="false" targetId="377d-0c12-fa30-5533" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Soporific Musk" id="a13f-a44c-ae15-a654" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6963-4fa6-7414-a9a0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Soporific Musk" id="232c-c815-d8e7-4997" hidden="false" targetId="7ce2-21aa-1e70-95e5" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="5a29-7b5f-8db7-6fcd" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="3c55-65b4-f621-f822" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="fb6a-d43e-daa9-31d9" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Pavane of Slaanesh" id="7caa-2987-a04b-605d" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="bf8f-7e6e-491a-ddba" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Pavane of Slaanesh" id="12f8-727c-90bb-5a48" hidden="false" targetId="c617-8872-6a25-029a" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Daemonic Gaze" id="3913-62c2-ad35-e78e" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="750c-66cb-d602-2174" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Daemonic Gaze" id="da48-d05b-631e-e5a9" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="1b9d-813b-1dba-333a" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="eb20-da5a-e549-be81" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="2e90-f8ff-b8e6-f4bd" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Daemonic Heralds" id="3529-4647-3cbf-d869" hidden="false" import="true" type="upgrade">
+      <constraints>
+        <constraint id="bf4f-a1c9-83ee-56e9" field="selections" scope="self" shared="true" type="max" value="2"/>
+        <constraint id="1dbc-934b-ae00-54ec" field="selections" scope="self" shared="true" type="min" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="The Masque" id="b992-bbc0-2f8b-2789" hidden="false" import="true" targetId="e02c-c263-1ffe-466e" type="selectionEntry"/>
+        <entryLink name="Epidemius" id="eb4d-0beb-0e67-2b07" hidden="false" import="true" targetId="7689-80cf-9db2-eca3" type="selectionEntry"/>
+        <entryLink name="The Blue Scribes" id="d5c6-b514-4c4c-fc97" hidden="false" import="true" targetId="c270-6b6c-f9b2-e072" type="selectionEntry"/>
+        <entryLink name="Skulltaker" id="6c9c-2513-9dac-281d" hidden="false" import="true" targetId="82d3-c778-d921-5a80" type="selectionEntry"/>
+        <entryLink name="Herald of Khorne" id="1446-66bc-7bcc-cd91" hidden="false" import="true" targetId="576d-19c4-69f5-1f82" type="selectionEntry"/>
+        <entryLink name="Herald of Tzeentch" id="a66e-5da8-f1a2-1d36" hidden="false" import="true" targetId="f217-dcf7-625c-d28f" type="selectionEntry"/>
+        <entryLink name="Herald of Nurgle" id="c8fd-53b4-3f52-3e1d" hidden="false" import="true" targetId="128f-fc97-cff7-8720" type="selectionEntry"/>
+        <entryLink name="Herald of Slaanesh" id="4ee2-4c46-6bff-6b73" hidden="false" import="true" targetId="9b4d-eddb-e4a2-2ed8" type="selectionEntry"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry name="Fiends of Slaanesh" id="f152-e958-6523-fd45" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="3f82-409f-9e90-4669" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Soporific Musk" id="ecb5-4432-a918-dbfe" hidden="false" targetId="7ce2-21aa-1e70-95e5" type="profile"/>
+        <infoLink name="Rending Claws" id="9607-8db3-740e-b4f6" hidden="false" targetId="4a9a-12db-e17e-04f1" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Fiend" id="7f96-78e9-950c-a1fd" hidden="false" import="true" type="unit">
+          <constraints>
+            <constraint id="5e3f-be20-4fcb-3179" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5c29-e565-eeb7-5e78" field="selections" scope="parent" shared="true" type="max" value="6"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Fiend of Slaanesh" id="9ce3-ad2f-985e-3c2a" hidden="false" targetId="8276-1fc6-461f-923e" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry name="Gift one model with Unholy Might" id="df2f-a13a-c98d-9c3b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="fb38-e3b5-66e5-3076" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Unholy Might" id="4396-2eed-4a0e-81a9" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Flamers of Tzeentch" id="9d56-9384-95f1-3ef7" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="5f12-15b3-5e05-47c7" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Warpfire" id="1c86-e54a-d487-6385" hidden="false" targetId="9d60-d031-d9f4-23d8" type="profile"/>
+        <infoLink name="Breath of Chaos" id="1ed1-c874-f07a-6209" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+        <infoLink name="Jump Infantry" id="3bf7-54de-4287-9862" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Flamer" id="60fa-bfd7-58f9-6112" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="6132-4df6-9d92-d539" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="ee6d-47d9-da08-44fb" field="selections" scope="parent" shared="true" type="max" value="12"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Flamer of Tzeentch" id="4d90-849d-cc87-e9cd" hidden="false" targetId="e2e5-5850-01f7-70e5" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry name="Gift one model with Bolt of Tzeentch" id="bb76-6238-6bcc-86c2" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="9080-33fc-756e-f2c4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bolt of Tzeentch" id="374f-acbb-b564-bcc4" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Bloodcrushers of Khorne" id="9ff3-6c78-69c9-20a8" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="ea54-08d5-6fa4-e2bd" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Hellblade" id="92bf-6264-4e57-9334" hidden="false" targetId="4463-ae7a-768d-3fa0" type="profile"/>
+        <infoLink name="Iron Hide" id="bfd0-c756-76a2-591f" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+        <infoLink name="Furious Charge" id="ed79-be01-1bf9-6859" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Bloodcrusher" id="a3d5-7ae6-afea-0f1b" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="7331-6540-aa07-fa3a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1a76-c1d1-da1e-b20d" field="selections" scope="parent" shared="true" type="max" value="8"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="40"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bloodcrusher of Khorne" id="f344-4553-b8db-4312" hidden="false" targetId="f226-565e-c7ca-85b2" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift a model with" id="19ad-7cb6-2ac8-6628" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Fury of Khorne" id="7877-6ed6-76ee-55f1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="cb18-c68e-07e0-7262" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Fury of Khorne" id="2c4b-2599-df69-eb90" hidden="false" targetId="28b5-7807-5845-3e58" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="c520-c5d2-ec4a-92e8" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="610f-7a94-49a0-ae11" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="9199-4940-5956-edb7" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="9b44-44ad-3627-af2a" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="dae4-2a11-74d2-0ffd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="4d4d-522a-20e4-61cc" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Beasts of Nurgle" id="2c91-d8fd-ba93-e634" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="b58d-5362-ae4e-271c" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Feel No Pain" id="a6ad-957c-9c7b-3823" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="5c74-a806-3bfa-8bda" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Random Poisoned Attacks" id="a35b-54aa-3efb-6feb" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="e24a-6018-20cf-d76c">In close combat each Beast has D6 Attacks - roll every time they are about to attack. These attacks are poisoned (4+)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Beast" id="246e-7be8-8a1b-69d9" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="0075-8408-2651-4498" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="cff1-4e74-0323-e9bb" field="selections" scope="parent" shared="true" type="max" value="7"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Beast of Nurgle" id="c672-d1f4-b2da-ec2e" hidden="false" targetId="4df3-011c-360d-4be8" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry name="Gift one model with Noxious Touch" id="7fa0-b553-d531-0d4b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="fbdb-cbe0-734d-d9ee" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Noxious Touch" id="3da7-1d95-5f19-1e62" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Bloodletters of Khorne" id="3c0e-73e3-7b32-1dea" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="c64e-c5a3-5ec7-d3b0" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Hellblade" id="5b9b-4dc5-23c5-2538" hidden="false" targetId="4463-ae7a-768d-3fa0" type="profile"/>
+        <infoLink name="Furious Charge" id="adbf-78a0-a087-3e52" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Bloodletters" id="b2ee-1e77-7c33-9b7e" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="da59-4c33-e206-3828" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="b70c-dd09-3e3e-2796" field="selections" scope="parent" shared="true" type="max" value="20"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bloodletter of Khorne" id="f3e5-fa14-8467-3980" hidden="false" targetId="4f61-bc0e-9008-306e" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift a model with (must be a different model per gift)" id="2d65-8377-dd06-04df" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Fury of Khorne" id="5274-d6c3-a31b-908d" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="1eb9-2447-2c1d-912d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Fury of Khorne" id="9a62-337f-2ff2-818a" hidden="false" targetId="28b5-7807-5845-3e58" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="8cf1-e0d3-e852-06a7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="88c9-2e59-30ad-545f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="d4a1-79f4-7cde-5b44" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="3592-0062-bbf5-1694" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="f3a3-2770-10ee-a0a0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="c716-b3d7-d4f0-7056" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Daemonettes of Slaanesh" id="d0b7-b134-9bad-a60d" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="bdb3-cf14-2a88-90a7" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Rending Claws" id="8cde-41d1-757d-66c3" hidden="false" targetId="4a9a-12db-e17e-04f1" type="profile"/>
+        <infoLink name="Aura of Acquiescence" id="d3c6-f2b1-7694-65ab" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+        <infoLink name="Fleet" id="5f73-d514-ae98-9d6a" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Daemonettes" id="b8d6-4b08-59b2-4465" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="ce3f-86ed-7b85-a60a" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="e583-6644-322b-8962" field="selections" scope="parent" shared="true" type="max" value="20"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="14"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Daemonette of Slaanesh" id="ea6f-a369-087d-8afc" hidden="false" targetId="0bb5-6050-fb2c-48bc" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift one model (must be a different model per gift)" id="d8a0-b9ce-077a-e4b0" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Transfixing Gaze" id="3f42-f2ef-9f64-a453" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d2f2-d69a-e974-afcb" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Transfixing Gaze" id="5f5b-c3e1-5252-9e5d" hidden="false" targetId="377d-0c12-fa30-5533" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="12ea-ef60-e4fd-1139" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="94f7-c808-d554-f79e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="a27f-2e9f-fb58-6c18" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="0b9d-60a7-26d7-07ca" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="c99e-238f-7d4e-7269" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Plaguebearers of Nurgle" id="3eef-7c8c-2627-2961" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="b63f-a2db-340e-5380" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Plaguesword" id="c72e-2ae9-d2e1-d49e" hidden="false" targetId="c0b6-effa-11c6-dbbf" type="profile"/>
+        <infoLink name="Slow and Purposeful" id="3916-f8fa-ebc1-dd2f" hidden="false" targetId="4e36-f773-3571-6ed4" type="profile"/>
+        <infoLink name="Feel No Pain" id="ff3d-ec08-d5aa-cf7d" hidden="false" targetId="d22d-ca74-1014-8212" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Plaguebearer" id="2200-7287-a3ee-d97a" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="2863-1814-ec05-3000" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="9aec-8da6-077f-f758" field="selections" scope="parent" shared="true" type="max" value="20"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Plaguebearer of Nurgle" id="06eb-7816-ca70-be55" hidden="false" targetId="36b7-8b53-cae1-cf7f" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift one model (must be a different model per gift)" id="2b64-7eb8-d8d0-cbcd" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Noxious Touch" id="3107-f9a2-68d3-76ec" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="9e89-d25d-4403-40d0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Noxious Touch" id="b873-198c-9943-28d5" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="e520-181c-c4a3-237e" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d4a9-1664-e917-4e07" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="9d34-a15e-13c9-45bf" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="7352-11ae-c4bb-80be" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="4ce4-e1c1-2f4e-f674" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Pink Horrors of Tzeentch" id="d63f-550f-14d3-8d4d" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="e163-7174-dd06-b4d4" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Warpfire" id="96df-2cd8-cb76-60c4" hidden="false" targetId="9d60-d031-d9f4-23d8" type="profile"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift one model (must be a different model per gift)" id="ef81-467f-48bf-1254" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Bolt of Tzeentch" id="0640-4e4b-b54e-d498" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d74d-0a84-d067-63b9" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Bolt of Tzeentch" id="945e-ef4e-4713-9860" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="066a-8bc0-b542-9fc6" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8726-9a76-c261-d146" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="8563-931a-6283-e3e2" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="9eab-73f5-e519-99c8" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="94bb-7941-c79c-3568" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Squad" id="949b-8fba-e85b-d388" hidden="false">
+          <constraints>
+            <constraint id="3794-2514-b956-61fa" field="selections" scope="self" shared="true" type="min" value="5"/>
+            <constraint id="c5b7-2748-b9eb-8746" field="selections" scope="self" shared="true" type="max" value="20"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Pink Horror" id="3866-7d3a-5eb1-1bf8" defaultAmount="5" hidden="false" import="true" type="model">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="17"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Pink Horror of Tzeentch" id="1c79-c27a-8a1f-2aea" hidden="false" targetId="95d1-a9f2-e07d-e6bf" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="The Changeling" id="4d36-f516-96d2-009a" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="100d-9fa7-c21e-5f7f" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="22"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="The Changeling" id="0c4b-65d4-8296-c82c" hidden="false" targetId="4e20-e97a-a16b-5d8d" type="profile"/>
+                <infoLink name="Warpfire" id="81cf-006a-cfc0-8419" hidden="false" targetId="9d60-d031-d9f4-23d8" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Glamour of Tzeentch" id="d52b-7a89-f3fb-3794" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="e24a-6018-20cf-d76c">This power can be used in the enemy Shooting phase. Pick any enemy unit visible to the Changeling and is about to fire. If the unit is found to be within 24&quot; of the Changeling, it is affected by his mind-altering mirage.
+
+
+The unit may choose to hold its fire, and just stand around confused in this Shooting phase without moving. It may instead choose to open fire anyway, trying to see through the Glamour. In this case, the unit must take a Leadership test (vehicles are affected too, but count as Ld 10). If the test is passed, the unit sees through the Glamour and may fire as normal. 
+
+
+If the test is failed, the unit must immediately fire all its weapons (no holding back!) against a friendly unit, chosen by the Changeling among any of the enemies he can see. If the Changeling cannot see a second enemy unit, the enemy which failed the test will simply stand around confused, as described above.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Nurglings" id="4435-8c54-602e-a018" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="1e95-c527-88be-adb0" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Swarm" id="d36a-328f-bd39-5ae4" hidden="false" targetId="d74e-1928-0d91-b80a" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Nurglings" id="81f9-4cda-0b22-4c97" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="ef4e-a32f-9f7f-f7e6" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="c239-ca39-c137-b18f" field="selections" scope="parent" shared="true" type="max" value="9"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="13"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Nurglings" id="ac25-fa30-f988-3956" hidden="false" targetId="8a02-d4e4-527b-f707" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Flesh Hounds of Khorne" id="051d-75cb-8720-0ac4" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="fbbc-0cbd-caf1-7012" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Blessing of the Blood God" id="49a3-100d-3a0e-d988" hidden="false" targetId="2540-afd4-7bc8-b0f4" type="profile"/>
+        <infoLink name="Furious Charge" id="5aec-9d5a-1d37-54c4" hidden="false" targetId="8f63-946f-5992-31e0" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Gift one model with Fury of Khorne" id="383d-0237-560a-2048" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6c59-7f13-d95f-1d65" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Fury of Khorne" id="45dd-f435-8dcb-eb1f" hidden="false" targetId="28b5-7807-5845-3e58" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Unit" id="e7e7-090c-551b-7d28" hidden="false">
+          <constraints>
+            <constraint id="f9ae-2154-8353-db2e" field="selections" scope="self" shared="true" type="min" value="5"/>
+            <constraint id="9938-13fc-e33e-12a5" field="selections" scope="self" shared="true" type="max" value="20"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Flesh Hound" id="a24d-ac4a-8575-4f3c" defaultAmount="5" hidden="false" import="true" type="model">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Flesh Hound of Khorne" id="dc21-db08-1188-dbd1" hidden="false" targetId="a94f-1416-7e88-73e2" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Karanak, Hound of Vengeance" id="98a1-0cc6-418c-8c64" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="a0fa-09b4-bb07-1b3d" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="50"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Karanak" id="63d1-776d-decc-1e0c" hidden="false" targetId="419f-5b0d-5294-e7e9" type="profile"/>
+                <infoLink name="Instrument of Chaos" id="3325-746c-4d80-7711" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Prey of the Blood God" id="6f2e-62b8-fb61-1f43" hidden="false" typeId="ccb3-7790-3139-7975" typeName="Abilities">
+                  <characteristics>
+                    <characteristic name="Description" typeId="e24a-6018-20cf-d76c">While Karanak is alive, the entire unit benefits from the Move Through Cover rule.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Seekers of Slaanesh" id="1c6b-f649-9d1b-b82a" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="7439-dc08-0464-1765" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cavalry" id="8921-5714-8edc-f181" hidden="false" targetId="924e-8c5b-f48b-a6da" type="rule"/>
+        <infoLink name="Rending Claws" id="7174-ec76-f68a-807b" hidden="false" targetId="4a9a-12db-e17e-04f1" type="profile"/>
+        <infoLink name="Aura of Acquiescence" id="fc69-dced-e9bf-68b3" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Seekers" id="e1ac-3b1d-007e-2e9d" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="5972-5b58-0bd7-1b5b" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="0e45-5715-d7a4-104a" field="selections" scope="parent" shared="true" type="max" value="20"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="17"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Seeker of Slaanesh" id="be50-de66-a769-151e" hidden="false" targetId="0370-3644-6bb1-cde5" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Gift one model (must be a different model per gift)" id="647a-8b1c-c781-f06b" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Transfixing Gaze" id="712b-c437-075f-60ad" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c83b-5cf8-dc6c-b541" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Transfixing Gaze" id="39a6-f4f6-1139-a3bd" hidden="false" targetId="377d-0c12-fa30-5533" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Chaos Icon" id="7608-7750-fb64-2fcc" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="1399-c973-c259-980e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Chaos Icon" id="3c79-5129-28e2-b52c" hidden="false" targetId="5b3f-9a8c-8210-491f" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="9a1c-9df1-8fc6-6cbe" hidden="false" import="true" type="upgrade">
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="7b66-c784-f087-78d0" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Screamers of Tzeentch" id="c106-db98-302a-747b" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="ba24-5d23-1314-cc1e" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Jetbike" id="cece-89d8-0757-f0b1" hidden="false" targetId="a523-0c5b-eb97-f0a0" type="rule"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Warp Jaws" id="71e0-499a-6200-f1bd" hidden="false" typeId="1d88-1369-f0ed-b39c" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Ability" typeId="2113-98a2-4376-a94c">Screamers count as equipped with Melta Bombs</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry name="Screamers" id="7d43-8471-b5c0-4533" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="575c-ffd5-ef47-6ad2" field="selections" scope="parent" shared="true" type="min" value="3"/>
+            <constraint id="dbdd-fc62-a5fb-5fc0" field="selections" scope="parent" shared="true" type="max" value="12"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Screamer of Tzeentch" id="df01-7dd8-f339-d002" hidden="false" targetId="959b-e6bd-0b35-5239" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry name="Gift one model with Unholy Might" id="ae08-cdca-495c-c428" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="0401-a362-3eae-82b3" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Unholy Might" id="a5ff-15bb-cb6a-198f" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Furies of Chaos" id="eeb8-1bab-1973-8e15" hidden="false" import="true" type="unit">
+      <entryLinks>
+        <entryLink name="Daemon" id="fc6b-2eae-07dd-fb49" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Jump Infantry" id="6961-7bf9-fef4-a1ad" hidden="false" targetId="4158-c955-9c2f-46f7" type="rule"/>
+      </infoLinks>
+      <selectionEntries>
+        <selectionEntry name="Fury" id="fd79-1c03-fd0c-665d" hidden="false" import="true" type="model">
+          <constraints>
+            <constraint id="2366-85e6-1685-2fb8" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="89bc-ffeb-7086-eba6" field="selections" scope="parent" shared="true" type="max" value="20"/>
+          </constraints>
+          <costs>
+            <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="16"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Fury of Chaos" id="ae30-6b11-4b87-a7e2" hidden="false" targetId="abe0-e81b-0e26-c82b" type="profile"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Soul Grinder of Chaos" id="387c-9b21-a095-3062" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="135"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="efe8-351a-e18c-3ddd" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Soul Grinder" id="3f34-f442-9fce-28d5" hidden="false" targetId="025c-4591-78ec-76cd" type="profile"/>
+        <infoLink name="Walker" id="0d42-aa7e-9761-0184" hidden="false" targetId="fea1-2c4a-c33c-5600" type="rule"/>
+        <infoLink name="Fleet" id="9f02-094e-d972-16f9" hidden="false" targetId="3748-79f1-e937-8650" type="profile"/>
+        <infoLink name="Dreadnought Close Combat Weapon" id="bf40-8a4c-a3e9-8056" hidden="false" targetId="72a1-7ddd-b4ae-b945" type="profile"/>
+        <infoLink name="Dreadnought Close Combat Weapon" id="e42c-5fe5-b7a3-43c1" hidden="false" targetId="72a1-7ddd-b4ae-b945" type="profile"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Mawcannon (Vomit)" id="7d54-bb67-9ccb-aea8" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9b9e-0c24-e409-a801">Template</characteristic>
+            <characteristic name="Str." typeId="1ebc-896c-43de-904a">6</characteristic>
+            <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">4</characteristic>
+            <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1</characteristic>
+            <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+          </characteristics>
+        </profile>
+        <profile name="Harvester" id="7440-683a-6045-0695" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+            <characteristic name="Str." typeId="1ebc-896c-43de-904a">4</characteristic>
+            <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">5</characteristic>
+            <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 6</characteristic>
+            <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Upgrade the Mawcannon to be able to use any of the following profiles" id="48b1-1f2a-64eb-d543" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Phlegm" id="7453-acaf-b3ca-f253" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="079d-b82f-3823-e2f6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <profiles>
+                <profile name="Mawcannon (Phlegm)" id="db4b-40c4-c7fe-cabe" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">36&quot;</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">8</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">3</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1, Large Blast</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Tongue" id="6f7e-d039-8779-3f6f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="c814-af89-be3b-6e86" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <profiles>
+                <profile name="Mawcannon (Tongue)" id="87c8-c341-1079-6494" hidden="false" typeId="8e6f-7553-28c5-95a0" typeName="Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="9b9e-0c24-e409-a801">24&quot;</characteristic>
+                    <characteristic name="Str." typeId="1ebc-896c-43de-904a">10</characteristic>
+                    <characteristic name="AP" typeId="730c-47dc-fdad-3c8b">1</characteristic>
+                    <characteristic name="Type" typeId="1524-30c8-5da7-66ff">Assault 1</characteristic>
+                    <characteristic name="Notes" typeId="45fd-0f50-e1d0-907c"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Daemon Prince of Chaos" id="5890-0cc9-1f81-961c" hidden="false" import="true" type="unit">
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="80"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Daemon" id="cdf8-2be9-0b7c-6e71" hidden="false" import="true" targetId="0adb-8c2e-bb6b-0b48" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Daemon Prince" id="cbe4-3365-c54f-eefa" hidden="false" targetId="c119-66af-3195-2bd4" type="profile"/>
+        <infoLink name="Monstrous Creature" id="fd60-0106-a24e-cb41" hidden="false" targetId="6b1b-944b-162c-6851" type="rule"/>
+      </infoLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="May have any of the following" id="01af-e7e6-f0ab-4540" hidden="false">
+          <selectionEntries>
+            <selectionEntry name="Daemonic Flight" id="7404-5404-3601-16b5" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="b67c-40ff-6918-7015" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="60"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Daemonic Flight" id="00c5-cad2-832c-0f9e" hidden="false" targetId="3675-23c4-6f79-269e" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Iron Hide" id="2818-0b4d-b6c2-ece0" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6f90-c00d-4440-1638" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Iron Hide" id="f727-7b61-032f-ee83" hidden="false" targetId="08a8-6ead-e4d1-0726" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Instrument of Chaos" id="470e-2110-32af-e82a" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="6fa8-8491-c556-93b2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Instrument of Chaos" id="5461-df2e-59d9-86d7" hidden="false" targetId="57e5-c398-bff7-2da4" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Unholy Might" id="cb3a-d623-6504-1301" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="ac1d-0a2e-850e-17d2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Unholy Might" id="24cb-3a7c-da9c-0658" hidden="false" targetId="b943-c06c-ae53-a4db" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="May have one of the following" id="2a59-f78b-f4b1-9abb" hidden="false">
+          <constraints>
+            <constraint id="175d-9c50-8df3-7a77" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Mark of Khorne" id="6847-9db8-5be6-8997" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="9e78-e69d-4476-d0a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="15"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Mark of Khorne" id="59e8-71ff-2c49-8a9d" hidden="false" targetId="225a-9ba7-663f-2226" type="profile"/>
+              </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="May take any of the following" id="985e-d604-75e6-684c" hidden="false">
+                  <selectionEntries>
+                    <selectionEntry name="Blessing of the Blood God" id="d2c6-0a87-10da-d276" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="441e-1ddb-bb47-e5d2" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Blessing of the Blood God" id="22aa-63b4-61e4-8315" hidden="false" targetId="2540-afd4-7bc8-b0f4" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Death Strike" id="b54e-ac23-1b41-ff88" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="e61e-c339-c0d4-642a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Death Strike" id="be83-a47f-13e7-7f4c" hidden="false" targetId="ce74-46d2-83f5-47e3" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry name="Mark of Slaanesh" id="a8df-46aa-6aea-2bb1" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8b94-f079-267d-cd3e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Mark of Slaanesh" id="305a-36e1-aa48-0fd0" hidden="false" targetId="b554-1a0d-107e-a1ec" type="profile"/>
+              </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="May take any of the following" id="60e0-3b1f-b714-2782" hidden="false">
+                  <selectionEntries>
+                    <selectionEntry name="Aura of Acquiescence" id="df0e-aaff-db8c-026b" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="2480-84f8-7d36-767b" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Aura of Acquiescence" id="832d-6702-c0fb-0136" hidden="false" targetId="b825-e78c-86af-dbd7" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Soporific Musk" id="116a-1bb0-da99-b8ac" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="555b-217f-6ed5-69c7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Soporific Musk" id="2fd6-8da0-96bc-8e58" hidden="false" targetId="7ce2-21aa-1e70-95e5" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Transfixing Gaze" id="fb8e-4718-d59f-e770" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="8e2f-531f-4269-863d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Transfixing Gaze" id="cf89-6507-fd19-26ac" hidden="false" targetId="377d-0c12-fa30-5533" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Pavane of Slaanesh" id="e25c-29c5-ccef-9b85" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="29a8-42ba-d063-553e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Pavane of Slaanesh" id="08f9-5faa-bd6f-5512" hidden="false" targetId="c617-8872-6a25-029a" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry name="Mark of Nurgle" id="7b66-23fd-f86e-b66f" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="a46a-cd8c-948f-2ada" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Mark of Nurgle" id="584b-4401-4f50-0b8f" hidden="false" targetId="10fb-6c73-291d-478b" type="profile"/>
+              </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="May take any of the following" id="59b8-2409-cc29-44b3" hidden="false">
+                  <selectionEntries>
+                    <selectionEntry name="Cloud of Flies" id="3968-85ff-e605-42a7" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="2c8e-402b-501f-427a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Cloud of Flies" id="affa-56a1-0ec1-f70f" hidden="false" targetId="3d37-8d1d-12b2-bd73" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Noxious Touch" id="63a4-76a2-cde9-e115" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="6cb0-3fd8-0af6-5894" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Noxious Touch" id="2dd2-a91f-314b-9043" hidden="false" targetId="b581-c7fc-5dad-d510" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Aura of Decay" id="3b09-0862-b92b-df94" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="c5bc-6f9b-7885-d0d4" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Aura of Decay" id="6e80-1764-8168-c886" hidden="false" targetId="8077-ddb8-ea45-aaf5" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+            <selectionEntry name="Mark of Tzeentch" id="3da7-811a-60c2-c2b7" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8968-0844-5358-e1b0" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Mark of Tzeentch" id="0532-b621-bd29-99a3" hidden="false" targetId="d8c5-fbf4-b3a5-4a28" type="profile"/>
+              </infoLinks>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="May take any of the following" id="3add-73ef-a076-04a4" hidden="false">
+                  <selectionEntries>
+                    <selectionEntry name="Master of Sorcery" id="8126-3281-c5bd-6430" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="1efd-7f5b-cb67-96e8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Master of Sorcery" id="36c4-548d-0b19-3f91" hidden="false" targetId="e155-a1c9-9c1a-610b" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Soul Devourer" id="fdff-b21e-7d44-9887" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="2a00-e6b2-ea65-2af6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Soul Devourer" id="be48-e6f7-f634-5164" hidden="false" targetId="4e82-dfef-e335-aca0" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry name="Bolt of Tzeentch" id="3a5a-3353-7ff8-4736" hidden="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint id="fabb-3ca4-ed13-c161" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="35"/>
+                      </costs>
+                      <infoLinks>
+                        <infoLink name="Bolt of Tzeentch" id="49ed-2452-8352-241a" hidden="false" targetId="4da7-2910-02cd-f2cc" type="profile"/>
+                      </infoLinks>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Models that do not have the Mark of Khorne may also have one of the following (models with the Mark of Tzeentch may have up to two)" id="0197-2e09-7a3c-4ee4" hidden="false">
+          <constraints>
+            <constraint id="9573-4420-6647-7092" field="selections" scope="self" shared="true" type="max" value="2"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Daemonic Gaze" id="bc3d-658a-c5f1-d5b2" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8768-3609-433f-56be" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="20"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Daemonic Gaze" id="8517-d390-a224-78cc" hidden="false" targetId="e21b-c4f1-b3ab-502c" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Breath of Chaos" id="ea7a-5caa-a564-df7c" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="8b43-b320-b3f4-abbd" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Breath of Chaos" id="b678-1e48-3005-82f3" hidden="false" targetId="6852-1171-a8a5-4145" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry name="Boon of Mutation" id="1b77-3e1e-7b6d-fd8a" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="0f4f-430c-ee32-cce1" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="30"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="Boon of Mutation" id="801e-4c1b-3897-7cf5" hidden="false" targetId="e434-cb03-5e6d-2701" type="profile"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Daemon" id="0adb-8c2e-bb6b-0b48" hidden="false">
+      <infoLinks>
+        <infoLink name="Daemon Rivalry" id="8c7d-2f14-814f-aa1d" hidden="false" targetId="e7e1-e741-1d66-f70c" type="profile"/>
+        <infoLink name="Daemonic Assault" id="7cf3-9a3f-f8b3-623a" hidden="false" targetId="68d6-f62a-d0ef-702a" type="profile"/>
+        <infoLink name="Fearless" id="7d12-ffbe-9e2f-7a91" hidden="false" targetId="1380-eda3-7a3b-055c" type="profile"/>
+        <infoLink name="Eternal Warrior" id="8141-d828-4836-dd3d" hidden="false" targetId="0fcb-3f5f-22f7-bffd" type="profile"/>
+      </infoLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>
