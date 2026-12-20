@@ -238,7 +238,7 @@
                     <constraint id="3e0e-310b-b7a7-7ad9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="51"/>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="25"/>
                   </costs>
                   <profiles>
                     <profile name="Space Marine Sergeant" id="512f-bbe6-e718-dbad" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
@@ -280,7 +280,7 @@
                     <constraint id="b931-2c05-9af8-5ad9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
-                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="26"/>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="0"/>
                   </costs>
                   <profiles>
                     <profile name="Space Marine Sergeant" id="14ac-5089-879b-a2f6" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
