@@ -6513,10 +6513,8 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="105"/>
               </costs>
               <infoLinks>
-                <infoLink name="The Blade of Vord (Relic Blade)" id="cb32-62e4-cf0a-1179" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
-                <infoLink name="Bolt Pistol" id="5847-6ebd-85af-0a3a" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
-                <infoLink name="Frag Grenades" id="f69e-9095-25cd-b710" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile"/>
-                <infoLink name="Krak Grenades" id="6f58-fc05-f1ce-23e2" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile"/>
+                <infoLink name="The Blade of Vord (Relic Blade)" id="77e4-1f06-6538-2522" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
+                <infoLink name="Bolt Pistol" id="e68d-c2d4-e91a-1c70" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
               </infoLinks>
               <profiles>
                 <profile name="Carab Culln" id="6869-f860-a9ec-9bdf" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
