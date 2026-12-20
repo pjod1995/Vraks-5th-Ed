@@ -235,7 +235,6 @@
               <selectionEntries>
                 <selectionEntry name="Red Scorpions Apothecary" id="716d-f6ee-ffc4-cb77" defaultAmount="1" hidden="false" import="true" type="model">
                   <constraints>
-                    <constraint id="8dc6-17b9-9d34-56e8" field="selections" scope="parent" shared="true" type="min" value="1"/>
                     <constraint id="3e0e-310b-b7a7-7ad9" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <costs>
@@ -263,9 +262,6 @@
                   </profiles>
                   <selectionEntryGroups>
                     <selectionEntryGroup name="Loadout" id="3ade-15a8-591a-2f4b" hidden="false">
-                      <constraints>
-                        <constraint id="6805-2524-8495-b4f7" field="selections" scope="self" shared="true" type="max" value="1"/>
-                      </constraints>
                       <selectionEntries>
                         <selectionEntry name="Bolt Pistol" id="ef1b-5ac0-cff3-b6c2" defaultAmount="1" hidden="false" import="true" type="upgrade">
                           <constraints>
