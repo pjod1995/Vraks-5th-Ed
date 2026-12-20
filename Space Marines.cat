@@ -6335,9 +6335,38 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="If the squad does not have jump packs, it may take a dedicated transport" id="2433-dd3b-499d-2688" hidden="false">
+          <constraints>
+            <constraint id="11c1-53ab-e8c3-d926" field="selections" scope="self" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Rhino" id="6a7d-9cad-f4cd-ba77" hidden="false" import="true" targetId="0761-9e60-dce9-7b3d" type="selectionEntry">
+              <constraints>
+                <constraint id="951f-22e2-d0f4-551f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Drop Pod" id="9d8f-4d5e-2ac2-67a2" hidden="false" import="true" targetId="57d0-d692-2492-52c0" type="selectionEntry">
+              <constraints>
+                <constraint id="95c8-7688-f19e-95fc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+            <entryLink name="Razorback" id="f065-b280-f7d1-5490" hidden="false" import="true" targetId="5abf-2c54-24ab-27ec" type="selectionEntry">
+              <constraints>
+                <constraint id="40b2-27c4-9037-5677" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+        </selectionEntryGroup>
+        <selectionEntryGroup name="Squad Sergeant" id="bc99-aa40-1b92-3d99" defaultSelectionEntryId="b5b6-714f-6fcf-e325" hidden="false">
+          <constraints>
+            <constraint id="0c90-6c32-a6e9-5579" field="selections" scope="parent" shared="false" type="min" value="1"/>
+            <constraint id="2632-9a91-7a66-ee1a" field="selections" scope="parent" shared="false" type="max" value="1"/>
+          </constraints>
+          <selectionEntries>
             <selectionEntry name="Space Marine Sergeant" id="b5b6-714f-6fcf-e325" defaultAmount="1" hidden="false" import="true" type="model">
               <constraints>
-                <constraint id="216e-327a-8d38-efd0-min" field="selections" scope="parent" shared="true" type="min" value="1"/>
                 <constraint id="216e-327a-8d38-efd0-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
@@ -6475,29 +6504,61 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
+            <selectionEntry name="Carab Culln" id="bd42-1724-1894-1f45" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="69b2-da97-ef55-033a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                <constraint id="f07d-9e8f-e429-7f62" field="selections" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+              </constraints>
+              <costs>
+                <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="105"/>
+              </costs>
+              <infoLinks>
+                <infoLink name="The Blade of Vord (Relic Blade)" id="cb32-62e4-cf0a-1179" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
+                <infoLink name="Bolt Pistol" id="5847-6ebd-85af-0a3a" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+                <infoLink name="Frag Grenades" id="f69e-9095-25cd-b710" hidden="false" targetId="6e7c-a63e-3bc6-5bc9" type="profile"/>
+                <infoLink name="Krak Grenades" id="6f58-fc05-f1ce-23e2" hidden="false" targetId="0a12-b99c-7d80-2ab6" type="profile"/>
+              </infoLinks>
+              <profiles>
+                <profile name="Carab Culln" id="6869-f860-a9ec-9bdf" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="WS" typeId="15b1-a34a-6e7c-332e">4</characteristic>
+                    <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
+                    <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
+                    <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
+                    <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
+                    <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
+                    <characteristic name="Sv" typeId="c1e7-f1bd-8acd-7595">3+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+              <selectionEntries>
+                <selectionEntry name="Jump Pack" id="c9f2-4020-bb7c-ee5e" collective="false" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="200f-884b-cbb4-ee45" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Jump Pack" id="9b7a-14e2-0ccc-89e2" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Melta Bomb" id="5c48-c338-9013-d674" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="063b-3b80-3a3f-7329" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
+                  </costs>
+                  <infoLinks>
+                    <infoLink name="Melta Bomb" id="8716-f0e8-6065-a0c6" hidden="false" targetId="62b3-f972-0f32-e8d8" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+              </selectionEntries>
+            </selectionEntry>
           </selectionEntries>
-        </selectionEntryGroup>
-        <selectionEntryGroup name="If the squad does not have jump packs, it may take a dedicated transport" id="2433-dd3b-499d-2688" hidden="false">
-          <constraints>
-            <constraint id="11c1-53ab-e8c3-d926" field="selections" scope="self" shared="true" type="max" value="1"/>
-          </constraints>
-          <entryLinks>
-            <entryLink name="Rhino" id="6a7d-9cad-f4cd-ba77" hidden="false" import="true" targetId="0761-9e60-dce9-7b3d" type="selectionEntry">
-              <constraints>
-                <constraint id="951f-22e2-d0f4-551f" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-            </entryLink>
-            <entryLink name="Drop Pod" id="9d8f-4d5e-2ac2-67a2" hidden="false" import="true" targetId="57d0-d692-2492-52c0" type="selectionEntry">
-              <constraints>
-                <constraint id="95c8-7688-f19e-95fc" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-            </entryLink>
-            <entryLink name="Razorback" id="f065-b280-f7d1-5490" hidden="false" import="true" targetId="5abf-2c54-24ab-27ec" type="selectionEntry">
-              <constraints>
-                <constraint id="40b2-27c4-9037-5677" field="selections" scope="parent" shared="true" type="max" value="1"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
