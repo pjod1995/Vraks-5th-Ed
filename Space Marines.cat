@@ -6512,10 +6512,6 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
               <costs>
                 <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="105"/>
               </costs>
-              <infoLinks>
-                <infoLink name="The Blade of Vord (Relic Blade)" id="77e4-1f06-6538-2522" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
-                <infoLink name="Bolt Pistol" id="e68d-c2d4-e91a-1c70" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
-              </infoLinks>
               <profiles>
                 <profile name="Carab Culln" id="6869-f860-a9ec-9bdf" hidden="false" typeId="0967-823d-dd82-4e47" typeName="Unit">
                   <characteristics>
@@ -6558,6 +6554,18 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                   </infoLinks>
                 </selectionEntry>
               </selectionEntries>
+              <selectionEntryGroups>
+                <selectionEntryGroup name="Loadout" id="422d-d898-d7c5-c0af" hidden="false">
+                  <constraints>
+                    <constraint id="91b7-c63b-d411-45e2-min" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="91b7-c63b-d411-45e2-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="e68d-c2d4-e91a-1c70" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
+                    <infoLink name="Relic Blade" id="77e4-1f06-6538-2522" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
+                  </infoLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
