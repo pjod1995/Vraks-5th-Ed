@@ -77,7 +77,7 @@
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Marine Gunner" id="0fe9-e6a3-ff34-c839" hidden="true" import="true" type="model">
+            <selectionEntry name="Marine Gunner" id="0fe9-e6a3-ff34-c839" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="2d0c-d76c-b230-057e" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
@@ -143,7 +143,7 @@
                 </selectionEntryGroup>
               </selectionEntryGroups>
             </selectionEntry>
-            <selectionEntry name="Marine Heavy Gunner" id="0656-e852-7700-4e25" hidden="true" import="true" type="model">
+            <selectionEntry name="Marine Heavy Gunner" id="0656-e852-7700-4e25" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="63dd-a47e-5334-68d2" field="selections" scope="parent" shared="true" type="max" value="1"/>
               </constraints>
