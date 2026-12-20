@@ -6195,8 +6195,8 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
       <selectionEntryGroups>
         <selectionEntryGroup name="Squad" id="de3c-7874-9425-4c6b" collective="false" hidden="false">
           <constraints>
-            <constraint id="7df0-0d7a-8782-44c8" field="selections" scope="self" shared="true" type="max" value="10"/>
-            <constraint id="4bdd-9a63-85b2-3da9" field="selections" scope="self" shared="true" type="min" value="5"/>
+            <constraint id="7df0-0d7a-8782-44c8" field="selections" scope="self" shared="true" type="max" value="9"/>
+            <constraint id="4bdd-9a63-85b2-3da9" field="selections" scope="self" shared="true" type="min" value="4"/>
           </constraints>
           <selectionEntries>
             <selectionEntry name="Veteran" id="3c61-b579-f396-b495" collective="false" defaultAmount="4" hidden="false" import="true" type="model">
@@ -6361,8 +6361,8 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
         </selectionEntryGroup>
         <selectionEntryGroup name="Squad Sergeant" id="bc99-aa40-1b92-3d99" defaultSelectionEntryId="b5b6-714f-6fcf-e325" hidden="false">
           <constraints>
-            <constraint id="0c90-6c32-a6e9-5579" field="selections" scope="parent" shared="false" type="min" value="1"/>
-            <constraint id="2632-9a91-7a66-ee1a" field="selections" scope="parent" shared="false" type="max" value="1"/>
+            <constraint id="0c90-6c32-a6e9-5579" field="selections" scope="self" shared="false" type="min" value="1"/>
+            <constraint id="2632-9a91-7a66-ee1a" field="selections" scope="self" shared="false" type="max" value="1"/>
           </constraints>
           <selectionEntries>
             <selectionEntry name="Space Marine Sergeant" id="b5b6-714f-6fcf-e325" defaultAmount="1" hidden="false" import="true" type="model">
@@ -6525,7 +6525,7 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                     <characteristic name="BS" typeId="63a5-4be2-9cc0-7723">4</characteristic>
                     <characteristic name="S" typeId="09af-e927-0c3c-9d88">4</characteristic>
                     <characteristic name="T" typeId="ff29-f8b2-5b20-b686">4</characteristic>
-                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">1</characteristic>
+                    <characteristic name="W" typeId="4a81-ac45-a71c-c71e">2</characteristic>
                     <characteristic name="I" typeId="8517-a46c-d6df-9c75">4</characteristic>
                     <characteristic name="A" typeId="a535-0722-3bc1-4d3c">2</characteristic>
                     <characteristic name="Ld" typeId="ddd5-77eb-4cc8-9eab">9</characteristic>
@@ -6533,14 +6533,17 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                   </characteristics>
                 </profile>
               </profiles>
+              <rules>
+                <rule name="Against All Odds" id="e31c-0348-e63c-475e" hidden="false">
+                  <description>Sergeant Culln and his squad may re-roll their close combat To Hit rolls when outnumbered in an assault. For as long as Culln survives, both he and his squad benefit from the Stubborn special rule</description>
+                </rule>
+              </rules>
               <selectionEntries>
                 <selectionEntry name="Jump Pack" id="c9f2-4020-bb7c-ee5e" collective="false" hidden="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint id="200f-884b-cbb4-ee45" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="200f-884b-cbb4-ee45-min" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="200f-884b-cbb4-ee45-max" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
-                  <costs>
-                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="10"/>
-                  </costs>
                   <infoLinks>
                     <infoLink name="Jump Pack" id="9b7a-14e2-0ccc-89e2" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile"/>
                   </infoLinks>
