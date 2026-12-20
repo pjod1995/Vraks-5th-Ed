@@ -276,9 +276,6 @@
                   </selectionEntryGroups>
                 </selectionEntry>
                 <selectionEntry name="Space Marine Sergeant" id="ae3b-2e06-3b12-6588" defaultAmount="1" hidden="false" import="true" type="model">
-                  <constraints>
-                    <constraint id="b843-3abe-a312-dfd2" field="selections" scope="self" shared="true" type="max" value="1"/>
-                  </constraints>
                   <costs>
                     <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="26"/>
                   </costs>
