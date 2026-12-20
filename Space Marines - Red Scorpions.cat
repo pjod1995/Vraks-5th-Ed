@@ -230,11 +230,8 @@
           <selectionEntryGroups>
             <selectionEntryGroup name="Squad Leader" id="29b3-ecd2-7fea-2736" hidden="false">
               <constraints>
-                <constraint id="ccf5-f663-b953-233c" field="selections" scope="self" shared="true" type="min" value="1"/>
+                <constraint id="e2f3-35d2-2a05-7c0a" field="selections" scope="self" shared="true" type="max" value="1"/>
               </constraints>
-              <modifiers>
-                <modifier field="ccf5-f663-b953-233c" type="set" value="1"/>
-              </modifiers>
               <selectionEntries>
                 <selectionEntry name="Red Scorpions Apothecary" id="716d-f6ee-ffc4-cb77" defaultAmount="1" hidden="false" import="true" type="model">
                   <constraints>
