@@ -229,9 +229,6 @@
           </selectionEntries>
           <selectionEntryGroups>
             <selectionEntryGroup name="Squad Leader" id="29b3-ecd2-7fea-2736" hidden="false">
-              <constraints>
-                <constraint id="e635-2cf3-a788-570c" field="selections" includeChildSelections="false" scope="self" shared="true" type="max" value="1"/>
-              </constraints>
               <selectionEntries>
                 <selectionEntry name="Red Scorpions Apothecary" id="716d-f6ee-ffc4-cb77" defaultAmount="1" hidden="false" import="true" type="model">
                   <constraints>
