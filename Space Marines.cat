@@ -6542,26 +6542,25 @@ Walkers make sweeping advances, pile-in moves and consolidations unless they ar
                     <infoLink name="Jump Pack" id="9b7a-14e2-0ccc-89e2" hidden="false" targetId="9fdf-bc3e-5c20-fe0c" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry name="Melta Bomb" id="5c48-c338-9013-d674" hidden="false" import="true" type="upgrade">
+                <selectionEntry name="The Blade of Vord (Relic Blade)" id="3c0f-f560-07c9-daff" defaultAmount="1" hidden="false" import="true" type="upgrade">
                   <constraints>
-                    <constraint id="063b-3b80-3a3f-7329" field="selections" scope="parent" shared="true" type="max" value="1"/>
+                    <constraint id="11e2-fc93-c19e-702c" field="selections" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="ca4d-51a2-6c39-695c" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
-                  <costs>
-                    <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="5"/>
-                  </costs>
                   <infoLinks>
-                    <infoLink name="Melta Bomb" id="8716-f0e8-6065-a0c6" hidden="false" targetId="62b3-f972-0f32-e8d8" type="profile"/>
+                    <infoLink name="Relic Blade" id="be20-74a7-0f28-1ab3" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
+                  </infoLinks>
+                </selectionEntry>
+                <selectionEntry name="Bolt Pistol" id="bbfa-9e82-5dce-586a" defaultAmount="1" hidden="false" import="true" type="upgrade">
+                  <constraints>
+                    <constraint id="0126-c7ea-8213-65a8" field="selections" includeChildSelections="false" scope="parent" shared="true" type="min" value="1"/>
+                    <constraint id="a967-7a56-8d9a-1e17" field="selections" includeChildSelections="false" scope="parent" shared="true" type="max" value="1"/>
+                  </constraints>
+                  <infoLinks>
+                    <infoLink name="Bolt Pistol" id="b027-54f9-2209-2b01" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
                   </infoLinks>
                 </selectionEntry>
               </selectionEntries>
-              <selectionEntryGroups>
-                <selectionEntryGroup name="Loadout" id="422d-d898-d7c5-c0af" hidden="false">
-                  <infoLinks>
-                    <infoLink name="Bolt Pistol" id="e68d-c2d4-e91a-1c70" hidden="false" targetId="d1b6-0b7d-7649-7b73" type="profile"/>
-                    <infoLink name="Relic Blade" id="77e4-1f06-6538-2522" hidden="false" targetId="08b3-cd4c-5d89-d874" type="profile"/>
-                  </infoLinks>
-                </selectionEntryGroup>
-              </selectionEntryGroups>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
