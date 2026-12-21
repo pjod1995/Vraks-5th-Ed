@@ -1,10 +1,1425 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Imperial Guard - Vraksian Militia (WIP)" id="b7a2-2026-0001-0009" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" library="true" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
-  <comment>Staging subfaction. Parent shared data only; root entries intentionally disabled pending eligibility audit.</comment>
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue name="Imperial Guard - Vraksian Militia" id="b7a2-2026-0001-0009" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
-    <catalogueLink name="Imperial Guard" id="b7a2-2026-0001-0005" importRootEntries="false" targetId="d670-40a1-2193-c2ce" type="catalogue"/>
-    <catalogueLink name="Renegades and Heretics - Vraksian Militia" id="b7a2-2026-0001-0006" importRootEntries="false" targetId="a6f2-2026-0003-0001" type="catalogue"/>
-    <catalogueLink name="Renegades and Heretics - Servants of Slaughter" id="b7a2-2026-0001-0007" importRootEntries="false" targetId="a6f1-2026-0001-0001" type="catalogue"/>
-    <catalogueLink name="Renegades and Heretics - Servants of Decay" id="b7a2-2026-0001-0008" importRootEntries="false" targetId="a6f2-2026-0004-0001" type="catalogue"/>
+    <catalogueLink name="Imperial Guard" id="b7a2-2026-0001-0005" importRootEntries="false" targetId="d670-40a1-2193-c2ce" type="catalogue" />
+    <catalogueLink name="Renegades and Heretics - Vraksian Militia" id="b7a2-2026-0001-0006" importRootEntries="false" targetId="a6f2-2026-0003-0001" type="catalogue" />
+    <catalogueLink name="Renegades and Heretics - Servants of Slaughter" id="b7a2-2026-0001-0007" importRootEntries="false" targetId="a6f1-2026-0001-0001" type="catalogue" />
+    <catalogueLink name="Renegades and Heretics - Servants of Decay" id="b7a2-2026-0001-0008" importRootEntries="false" targetId="a6f2-2026-0004-0001" type="catalogue" />
   </catalogueLinks>
+  <sharedSelectionEntries>
+    <selectionEntry type="upgrade" hidden="false" import="true" name="Renegades and Heretics army list" id="9ada-e62f-ef50-dc39">
+      <constraints>
+        <constraint type="min" scope="force" field="selections" value="1" shared="true" id="7a4c-6e28-a42d-fbe0" />
+        <constraint type="max" scope="force" field="selections" value="1" shared="true" id="830c-30b1-c045-ac23" />
+      </constraints>
+      <categoryLinks>
+        <categoryLink primary="true" targetId="525f-0a42-3f5c-5613" name="Configuration" id="9085-62f6-a580-e3da" />
+      </categoryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup hidden="false" name="Renegades and Heretics army list" id="30d0-d53c-189e-8cc5" defaultSelectionEntryId="137c-600a-8f6c-bddf">
+          <constraints>
+            <constraint type="min" scope="self" field="selections" value="1" shared="true" id="71ba-932b-16b1-bea2" />
+            <constraint type="max" scope="self" field="selections" value="1" shared="true" id="acc8-40b8-74dd-9bf0" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" hidden="false" import="true" name="Vraksian Militia" id="137c-600a-8f6c-bddf">
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="c897-2e22-1b00-ce3d" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="upgrade" hidden="false" import="true" name="Servants of Slaughter" id="d249-bed3-df04-f465">
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="f29f-0b02-3405-b083" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="upgrade" hidden="false" import="true" name="Servants of Decay" id="8f80-0997-2062-9df5">
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="fde4-5746-01fc-9f8b" />
+              </constraints>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <entryLinks>
+    <entryLink targetId="9ada-e62f-ef50-dc39" type="selectionEntry" hidden="false" import="true" name="Renegades and Heretics army list" id="8e73-2ad1-928d-8376" />
+    <entryLink targetId="6014-9db0-7332-d3bd" type="selectionEntry" hidden="false" import="true" name="Company Command Platoon" id="461d-8db8-cff2-dd86">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="aa3c-4893-1ff0-6e24" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="aa3c-4893-1ff0-6e24" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="51e3-0002-8d3f-014f" type="selectionEntry" hidden="false" import="true" name="Renegade Militia Platoon" id="d075-1ff5-c9c0-d77b">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="98e9-f64c-80dd-9d58" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="98e9-f64c-80dd-9d58" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="db11-739d-f911-045c" type="selectionEntry" hidden="false" import="true" name="Renegade Armoured Fist Squad" id="b6d9-c12f-9097-5ef4">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="67e6-902a-a57a-3103" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="67e6-902a-a57a-3103" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="dd8c-8cde-027f-5614" type="selectionEntry" hidden="false" import="true" name="Mutant Rabble" id="09d7-4ba9-b552-4437">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="f6f3-891f-094f-67f0" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="f6f3-891f-094f-67f0" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="a6f1-2026-0001-0003" type="selectionEntry" hidden="false" import="true" name="Exalted Champion of Khorne" id="c9b8-0d8f-62f6-c744">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="17dd-bfce-8b08-58f3" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="17dd-bfce-8b08-58f3" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="6ee6-4924-621d-7dff" type="selectionEntry" hidden="false" import="true" name="Renegade Ogryn Berserkers" id="0c8e-b877-c8a3-b7f6">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="ce12-fd05-4344-7027" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="ce12-fd05-4344-7027" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1c67-9965-73c7-4f34" type="selectionEntry" hidden="false" import="true" name="Hounds of Xaphan" id="99a1-1611-d377-cae8">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="386b-be4f-f57a-d5f4" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="386b-be4f-f57a-d5f4" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e755-d8b5-631e-064b" type="selectionEntry" hidden="false" import="true" name="Khorne Berserkers" id="61ab-c222-1a91-dff0">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="9395-548a-3910-70f0" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="9395-548a-3910-70f0" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e0e6-d872-a9a6-b95d" type="selectionEntry" hidden="false" import="true" name="Disciples of Xaphan" id="4bd8-fa59-7dc8-8292">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="1224-7306-e121-817a" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="1224-7306-e121-817a" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="fd8c-61ea-c9f3-6126" type="selectionEntry" hidden="false" import="true" name="Hellhound" id="b738-3b77-52f5-2c3c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="5343-2edc-8602-641e" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="5343-2edc-8602-641e" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1375-a71d-f5af-78fa" type="selectionEntry" hidden="false" import="true" name="Sentinel Squadron" id="e67b-5666-7ff9-9b0e">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="ab84-1eb5-98f4-7a4d" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="ab84-1eb5-98f4-7a4d" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ebac-44f3-828c-7000" type="selectionEntry" hidden="false" import="true" name="Salamander Scout" id="68e6-eceb-5821-1cfb">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="392f-9ecb-9d80-9628" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="392f-9ecb-9d80-9628" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="63ed-8216-5ccf-a70c" type="selectionEntry" hidden="false" import="true" name="Hell Blade" id="24e3-6219-6415-2372">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="08eb-0f00-77d5-6fce" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="08eb-0f00-77d5-6fce" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="71ac-bdf7-5efd-2d0c" type="selectionEntry" hidden="false" import="true" name="Hell Talon" id="ef87-75c5-853a-49a7">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="72b2-ebec-d2de-1941" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="72b2-ebec-d2de-1941" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="797f-7200-d15b-e415" type="selectionEntry" hidden="false" import="true" name="Company Command Platoon" id="65b7-9c06-3f4f-753f">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6eb8-f3ee-a153-2a25" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6eb8-f3ee-a153-2a25" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="02d7-b1aa-32d1-8f88" type="selectionEntry" hidden="false" import="true" name="Renegade Militia Platoon" id="c03e-c5ed-c917-7342">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="5478-224b-d598-0a46" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="5478-224b-d598-0a46" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="4444-6d0f-462b-ee08" type="selectionEntry" hidden="false" import="true" name="Renegade Armoured Fist Squad" id="868b-4674-5632-5bec">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="ff7b-8356-b914-6797" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="ff7b-8356-b914-6797" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ac35-ff06-d7eb-997e" type="selectionEntry" hidden="false" import="true" name="Mutant Rabble" id="7930-809f-59c1-f88b">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="e88b-9cec-fa61-8e82" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="e88b-9cec-fa61-8e82" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="a4ce-4904-9586-a3c8" type="selectionEntry" hidden="false" import="true" name="Plague Marine Exalted Champion" id="cff8-3253-8a67-c4ee">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="7346-9312-77db-c362" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="7346-9312-77db-c362" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="723b-208f-6d6b-6686" type="selectionEntry" hidden="false" import="true" name="Plague Zombie Horde" id="c6b9-6585-a043-ae35">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="30aa-5ceb-4519-4287" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="30aa-5ceb-4519-4287" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="6857-c67a-2e58-63bb" type="selectionEntry" hidden="false" import="true" name="Plague Ogryn" id="7740-1b3e-b28a-35f3">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="87d6-8ec5-6868-8c70" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="87d6-8ec5-6868-8c70" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="91bb-772f-c9e3-e232" type="selectionEntry" hidden="false" import="true" name="Chaos Spawn" id="bc3e-db53-5747-b179">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="fe8b-cf52-b310-9538" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="fe8b-cf52-b310-9538" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b0c8-8423-06a5-b097" type="selectionEntry" hidden="false" import="true" name="Plague Marines" id="b1e9-332f-d525-112e">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="5e35-6891-b9b4-c5a3" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="5e35-6891-b9b4-c5a3" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ee2b-8a32-30e1-65e5" type="selectionEntry" hidden="false" import="true" name="Disciples of Xaphan" id="3400-04f4-4c60-8a0e">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="d707-2473-afa4-7e88" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="d707-2473-afa4-7e88" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="437f-7779-b1c1-a5d5" type="selectionEntry" hidden="false" import="true" name="Hellhound" id="a370-6a96-830d-c398">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="569c-090b-cd4b-fbf3" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="569c-090b-cd4b-fbf3" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="d482-f653-64f3-ba00" type="selectionEntry" hidden="false" import="true" name="Scout Sentinel Squadron" id="cbc7-a804-c4ca-33d8">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="b76b-abb8-d697-946d" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="b76b-abb8-d697-946d" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b982-5617-7ae6-16e4" type="selectionEntry" hidden="false" import="true" name="Hell Blade" id="90ec-1345-d432-8d13">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="0034-8a8f-5c8f-5446" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="0034-8a8f-5c8f-5446" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="5129-b3a6-c159-7711" type="selectionEntry" hidden="false" import="true" name="Hell Talon" id="af3e-be38-e2ee-d064">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="eb51-96ec-933f-e34c" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="eb51-96ec-933f-e34c" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="f892-3dee-2b16-9bd8" type="selectionEntry" hidden="false" import="true" name="Artillery Strike" id="c608-c1c4-c9b6-159d">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="cb76-0341-8a71-3582" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="cb76-0341-8a71-3582" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e6fb-2e67-c290-4b21" type="selectionEntry" hidden="false" import="true" name="Turret Emplacement" id="da35-8e09-40f0-ba14">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="648a-6ea5-adba-9064" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="648a-6ea5-adba-9064" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="27de-ac19-2434-092f" type="selectionEntry" hidden="false" import="true" name="Enforcer" id="02c3-b6c0-c361-5909">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="f63b-3891-0bc2-b51f" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="f63b-3891-0bc2-b51f" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="4caa-4fe9-d671-8617" type="selectionEntry" hidden="false" import="true" name="Apostate Preacher of Khorne" id="b5f2-b785-3373-3901">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4f47-baa6-8325-56ea" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4f47-baa6-8325-56ea" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="4197-8e33-c297-b9f3" type="selectionEntry" hidden="false" import="true" name="Bloodgor Beastman Attack Squad" id="31b8-6c85-2569-215c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="d151-a469-bb7d-57ef" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="d151-a469-bb7d-57ef" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b692-8f42-aa9d-43f2" type="selectionEntry" hidden="false" import="true" name="Artillery Strike" id="75ec-ce37-62be-55df">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="5f96-8ff2-5658-5bd5" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="5f96-8ff2-5658-5bd5" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="f181-386d-3489-815e" type="selectionEntry" hidden="false" import="true" name="Turret Emplacement" id="5750-a995-eb12-846e">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="8bed-5caa-8a85-9a83" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="8bed-5caa-8a85-9a83" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="c16f-f8a2-f1ce-3f10" type="selectionEntry" hidden="false" import="true" name="Enforcer" id="1818-194b-1c32-b600">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="7989-3173-17e3-9ff2" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="7989-3173-17e3-9ff2" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="afad-415d-6ad0-d8e2" type="selectionEntry" hidden="false" import="true" name="Apostate Preacher of Nurgle" id="0024-d54b-c665-dda2">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="cc6c-e959-c7f4-2f80" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="cc6c-e959-c7f4-2f80" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="7926-6cc6-f843-d5d7" type="selectionEntry" hidden="false" import="true" name="Rogue Psyker of Nurgle" id="488c-de09-19a4-5c47">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="011d-9a61-14be-46ff" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="011d-9a61-14be-46ff" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="8a45-71b9-cf70-3b1a" type="selectionEntry" hidden="false" import="true" name="Company Command Platoon" id="c4f7-678f-b17a-f2bf">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4c80-a0af-b2bf-47a1" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4c80-a0af-b2bf-47a1" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="d9a9-239a-226c-a012" type="selectionEntry" hidden="false" import="true" name="Renegade Militia Platoon" id="cc84-394a-cb5b-c872">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4639-6273-e9fd-9654" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4639-6273-e9fd-9654" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e493-a029-64af-58c4" type="selectionEntry" hidden="false" import="true" name="Heavy Weapons Platoon" id="f81c-7785-442d-d5a6">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="ba1a-47bd-0184-b15b" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="ba1a-47bd-0184-b15b" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="3210-b249-6e8f-2de4" type="selectionEntry" hidden="false" import="true" name="Renegade Armoured Fist Squad" id="6b42-600f-8846-162c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="0e6f-fe96-d395-5499" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="0e6f-fe96-d395-5499" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b979-f68c-f671-4a86" type="selectionEntry" hidden="false" import="true" name="Enforcer" id="029b-9bfb-7da2-ca30">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="ffc2-607c-e580-0f77" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="ffc2-607c-e580-0f77" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="a9b5-4d49-b3f3-5a42" type="selectionEntry" hidden="false" import="true" name="Apostate Preacher" id="aac6-6de0-0a4b-80f3">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="05c7-f59a-21bb-6b72" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="05c7-f59a-21bb-6b72" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="da1c-612f-2f9a-ae21" type="selectionEntry" hidden="false" import="true" name="Rogue Psyker" id="c1e5-2a99-8581-400b">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="9e9e-5a87-ac0a-b79e" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="9e9e-5a87-ac0a-b79e" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="a06c-c91c-8216-601b" type="selectionEntry" hidden="false" import="true" name="Disciples of Xaphan" id="3ffb-98e3-75c3-9c3e">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="0c26-6bd0-a90e-a154" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="0c26-6bd0-a90e-a154" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b03f-fa4d-141a-e86d" type="selectionEntry" hidden="false" import="true" name="Renegade Ogryn Berserkers" id="f0e9-5d55-f72b-84a4">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="3eff-969d-998f-4ae6" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="3eff-969d-998f-4ae6" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="f0d1-8e3f-d569-9d76" type="selectionEntry" hidden="false" import="true" name="Alpha Legion Squad" id="4f4c-5314-0149-ec34">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="e7fb-ea52-d484-4bcd" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="e7fb-ea52-d484-4bcd" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="8b88-c664-4ea1-1a79" type="selectionEntry" hidden="false" import="true" name="Workers Rabble" id="153f-1aab-a744-be2c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="fbe4-0ac9-9d28-c052" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="fbe4-0ac9-9d28-c052" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="d255-89d8-d7ce-a1de" type="selectionEntry" hidden="false" import="true" name="Hellhound" id="1899-0e10-4ef2-8b97">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="74f4-1ede-bd01-a13a" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="74f4-1ede-bd01-a13a" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="3ab5-9d2b-9c1b-87ea" type="selectionEntry" hidden="false" import="true" name="Scout Sentinel Squadron" id="17de-93e0-1dec-2ab8">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4bc7-8fa0-fcb8-2f55" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4bc7-8fa0-fcb8-2f55" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="7fbf-5779-a87d-4e58" type="selectionEntry" hidden="false" import="true" name="Armoured Sentinel Squadron" id="55f3-fd41-1de0-bfe3">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="59b0-e408-567c-3a83" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="59b0-e408-567c-3a83" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="c054-4b0e-4b40-eef9" type="selectionEntry" hidden="false" import="true" name="Salamander Scout Squadron" id="4d79-f88f-9a68-6ce0">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="f730-1d64-4f5d-c37e" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="f730-1d64-4f5d-c37e" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="2949-2252-3f2c-a835" type="selectionEntry" hidden="false" import="true" name="Sentry Gun Battery" id="f7c4-bf64-87d6-c2ad">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6d7e-f808-59a9-8a07" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6d7e-f808-59a9-8a07" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="d7c6-d9a0-1e86-1c49" type="selectionEntry" hidden="false" import="true" name="Turret Emplacement" id="186d-a2fc-d4db-706a">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="269a-956d-4345-ef8b" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="269a-956d-4345-ef8b" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1743-ecd0-890c-2138" type="selectionEntry" hidden="false" import="true" name="Minefield" id="5b11-0045-93ef-3e97">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="1efa-698f-569e-0f21" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="1efa-698f-569e-0f21" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ad2e-80c7-350a-94c5" type="selectionEntry" hidden="false" import="true" name="Artillery Strike" id="7cb9-f8c4-8913-b7c0">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="5823-b496-76cd-c355" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="5823-b496-76cd-c355" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="3e02-b73b-4747-4c41" type="selectionEntry" hidden="false" import="true" name="Renegade Tank" id="fdaa-875c-73ad-9a60">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6f21-149d-f485-af65" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6f21-149d-f485-af65" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="c1df-d308-25c3-3087" type="selectionEntry" hidden="false" import="true" name="Close Support Artillery" id="277b-0047-b8da-67c9">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6042-e6c9-8ffe-34a0" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6042-e6c9-8ffe-34a0" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="573d-ae3a-b401-ae75" type="selectionEntry" hidden="false" import="true" name="Hydra Flak Tank" id="a9b6-1fec-33f3-cc06">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="1fc8-0a94-db9d-0ae9" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="1fc8-0a94-db9d-0ae9" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="3009-a749-de3e-2d17" type="selectionEntry" hidden="false" import="true" name="Manticore Rocket Launcher" id="9f60-23c6-69e1-7e27">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="a3d9-6461-2269-8557" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="a3d9-6461-2269-8557" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ec7b-2e2e-fa01-46d7" type="selectionEntry" hidden="false" import="true" name="Earthshaker Platform" id="2757-a9a8-7633-f07f">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4a24-b7a6-2202-4877" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4a24-b7a6-2202-4877" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="9616-2c78-bef4-807d" type="selectionEntry" hidden="false" import="true" name="Thunderer Siege Tank" id="c1f1-0e9d-8b65-7566">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="049c-ce08-7af1-0b85" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="049c-ce08-7af1-0b85" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="48ef-2538-ef8b-07d2" type="selectionEntry" hidden="false" import="true" name="Destroyer Tank Hunter" id="a7f8-eb1b-3994-763c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="e60f-e491-8d9c-95e8" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="e60f-e491-8d9c-95e8" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1618-f11d-0e34-a9c8" type="selectionEntry" hidden="false" import="true" name="Bombard" id="a984-c66c-5124-5208">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="8c31-1303-92dd-ea7a" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="137c-600a-8f6c-bddf" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="8c31-1303-92dd-ea7a" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="a558-b00d-0dfd-c3b8" type="selectionEntry" hidden="false" import="true" name="Renegade Tank" id="6cd3-9151-f692-6362">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="2167-d5d3-397e-16cd" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="2167-d5d3-397e-16cd" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="35a7-e771-2fb5-bf5d" type="selectionEntry" hidden="false" import="true" name="Close Support Artillery" id="02f5-5b44-347d-8e71">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="9667-778a-005c-a24b" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="9667-778a-005c-a24b" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="c140-de30-88a5-3352" type="selectionEntry" hidden="false" import="true" name="Hydra Flak Tank" id="40a8-e659-dcfd-83a6">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="08b8-266c-af8d-f064" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="08b8-266c-af8d-f064" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="298b-0589-094a-f366" type="selectionEntry" hidden="false" import="true" name="Manticore Rocket Launcher" id="0825-ab9c-65b4-3e55">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="aa68-87c6-f28b-3f5e" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="aa68-87c6-f28b-3f5e" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="f6d3-0af7-22d9-18ca" type="selectionEntry" hidden="false" import="true" name="Earthshaker Platform" id="4346-6d73-26be-9ade">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6cc1-9d4a-a430-5ab2" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6cc1-9d4a-a430-5ab2" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1d1f-1a24-b788-7e4e" type="selectionEntry" hidden="false" import="true" name="Thunderer Siege Tank" id="bec3-d76e-c24f-2054">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="6182-9635-dd01-4ae6" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="6182-9635-dd01-4ae6" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="1c28-1b5a-e876-a776" type="selectionEntry" hidden="false" import="true" name="Destroyer Tank Hunter" id="6590-679e-d016-bb8d">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="412b-17f7-465b-6e4a" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="412b-17f7-465b-6e4a" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e273-8a83-180c-831b" type="selectionEntry" hidden="false" import="true" name="Bombard" id="934d-5181-3673-a618">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="909b-4b2b-203a-03ab" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="d249-bed3-df04-f465" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="909b-4b2b-203a-03ab" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="48ec-39a1-66d6-de0a" type="selectionEntry" hidden="false" import="true" name="Renegade Tank" id="280d-853d-87e9-dba4">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="a374-6245-65c9-d6e0" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="a374-6245-65c9-d6e0" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e647-88c7-efcd-46f1" type="selectionEntry" hidden="false" import="true" name="Close Support Artillery" id="7efa-7b96-3183-4154">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="c58e-5134-1eee-b230" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="c58e-5134-1eee-b230" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="ac8b-52f9-9547-dea4" type="selectionEntry" hidden="false" import="true" name="Hydra Flak Tank" id="206d-303e-4594-932c">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="a27a-690a-d83e-14bc" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="a27a-690a-d83e-14bc" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="5f91-6f95-816b-39b2" type="selectionEntry" hidden="false" import="true" name="Manticore Rocket Launcher" id="9695-4c53-155e-ee3d">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="9d1b-e478-3c06-358b" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="9d1b-e478-3c06-358b" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="37e9-bbe2-8959-7c74" type="selectionEntry" hidden="false" import="true" name="Earthshaker Platform" id="8129-9b7f-8f99-87c2">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="2e92-a326-7cd5-027a" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="2e92-a326-7cd5-027a" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="b792-e28f-5d3e-239f" type="selectionEntry" hidden="false" import="true" name="Thunderer Siege Tank" id="0bc2-cab1-ec7b-dd01">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="4f50-af83-7026-9b8f" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="4f50-af83-7026-9b8f" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="e2cc-3a57-a801-06e3" type="selectionEntry" hidden="false" import="true" name="Destroyer Tank Hunter" id="eeea-acfc-bfca-1802">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="a5f7-a046-c25b-bff8" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="a5f7-a046-c25b-bff8" />
+      </constraints>
+    </entryLink>
+    <entryLink targetId="da65-16de-4957-23a9" type="selectionEntry" hidden="false" import="true" name="Bombard" id="eb41-4488-1265-2c63">
+      <modifiers>
+        <modifier field="hidden" value="true" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+        <modifier field="f1d5-89a9-9a81-9213" value="0" type="set">
+          <conditions>
+            <condition field="selections" scope="force" type="lessThan" value="1" childId="8f80-0997-2062-9df5" includeChildSelections="true" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" scope="parent" field="selections" value="-1" shared="false" id="f1d5-89a9-9a81-9213" />
+      </constraints>
+    </entryLink>
+  </entryLinks>
 </catalogue>

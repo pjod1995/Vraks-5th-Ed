@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue name="Space Marines - Grey Knights (Vraks)" id="0206-7d12-8756-c30b" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink type="catalogue" targetId="1d92-05fa-b42e-029a" importRootEntries="false" name="Grey Knights" id="a01a-4b6b-dc80-699c" />
+  </catalogueLinks>
+  <entryLinks>
+    <entryLink name="Grey Knight Grand Master" id="8013-951a-1014-6f2d" hidden="false" import="true" targetId="6a9c-d1e1-3fd9-a39e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="dba3-7c00-5ec8-eb58" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Grey Knight Brother-Captain" id="5e12-8492-e497-b3b2" hidden="false" import="true" targetId="ac15-2114-5f18-5acb" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="d5d8-e3bc-b0ff-867b" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Brother Champion" id="7fb3-0788-d184-8a43" hidden="false" import="true" targetId="c19e-2f88-7e80-a904" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="b265-0b2d-5e5e-2f3a" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+      <costs>
+        <cost name="Points" typeId="6f18-a8fc-2c5b-9517" value="100" />
+      </costs>
+    </entryLink>
+    <entryLink name="Librarian" id="6c7f-3773-3bde-5c1f" hidden="false" import="true" targetId="95a8-fe00-e8e2-bc3b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="e0d0-fe94-a138-b488" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Ordo Malleus Inquisitor" id="c3ad-da77-d26a-0c3d" hidden="false" import="true" targetId="3e88-524b-e3b2-9067" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="7473-7378-3634-84c6" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Ordo Malleus Inquisitor in Terminator Armour" id="e373-4016-0ec1-ffb7" hidden="false" import="true" targetId="d500-51ce-7e73-8949" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="HQ" id="f542-b718-8fa6-24a0" primary="true" targetId="ac8d-efba-1884-d3ad" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Techmarine" id="41b4-9cf3-5816-f5df" hidden="false" import="true" targetId="13fa-ba93-e315-4c77" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="98f9-c73c-bc43-af87" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Purifier Squad" id="a53a-e91a-8e82-cd44" hidden="false" import="true" targetId="22e5-fe42-46ba-dc7a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="3360-5ad1-3738-3747" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Venerable Dreadnought" id="2958-5e09-8fdd-9e6f" hidden="false" import="true" targetId="dc28-b8c5-5b90-da9e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="4573-2b1c-55a7-b5f0" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Paladin Squad" id="3887-f4cf-9766-40ab" hidden="false" import="true" targetId="e502-aae7-44f1-7263" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="11ec-e61a-d8ff-6a42" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Callidus Assassin" id="b0b3-8935-9717-2cb4" hidden="false" import="true" targetId="c613-1305-8702-7598" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="2d96-0ff8-f40c-ee49" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+      <constraints>
+        <constraint id="842d-6f4a-f690-ea52" field="selections" scope="parent" shared="true" type="max" value="1" />
+      </constraints>
+    </entryLink>
+    <entryLink name="Culexus Assassin" id="f148-d9b5-4559-de3d" hidden="false" import="true" targetId="5bc6-51e7-0eea-1823" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="babd-4560-725f-1f94" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+      <constraints>
+        <constraint id="e31e-d980-35dd-19cd" field="selections" scope="parent" shared="true" type="max" value="1" />
+      </constraints>
+    </entryLink>
+    <entryLink name="Eversor Assassin" id="613e-9c77-5c92-b65d" hidden="false" import="true" targetId="abb5-7287-da71-e83d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="a848-a6d9-30bd-9c93" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+      <constraints>
+        <constraint id="cb15-5709-a39f-ab6e" field="selections" scope="parent" shared="true" type="max" value="1" />
+      </constraints>
+    </entryLink>
+    <entryLink name="Vindicare Assassin" id="7053-4149-668c-d878" hidden="false" import="true" targetId="7dac-7bd0-52cb-8c6d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Elites" id="a1f6-0ded-d32e-be11" primary="true" targetId="978c-e18f-8aeb-f4c1" />
+      </categoryLinks>
+      <constraints>
+        <constraint id="cd4d-6815-35e1-a078" field="selections" scope="parent" shared="true" type="max" value="1" />
+      </constraints>
+    </entryLink>
+    <entryLink name="Grey Knight Terminator Squad" id="6e3d-2eb4-45f8-f592" hidden="false" import="true" targetId="4799-f5ac-8188-ca5d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="d8d7-37ee-1dbe-b22e" primary="true" targetId="default-category" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Grey Knight Strike Squad" id="a721-7324-93e8-9c74" hidden="false" import="true" targetId="fc99-b6f2-1ffe-8a1f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="fd07-6d13-211f-1269" primary="true" targetId="default-category" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Stormraven Gunship" id="df11-bcaf-bad4-0243" hidden="false" import="true" targetId="46c4-8c1f-23bf-2db2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="ac1b-47f6-ca16-a0dc" primary="true" targetId="74fe-37c3-fbbf-849e" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Grey Knight Interceptor Squad" id="bd1e-15a1-1c99-ebc4" hidden="false" import="true" targetId="6c55-6d0f-5fdf-78d8" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Fast Attack" id="3bd0-771d-cadc-e467" primary="true" targetId="74fe-37c3-fbbf-849e" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Purgation Squad" id="f61a-9290-b8ba-8bca" hidden="false" import="true" targetId="7444-70e3-05cb-b748" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="1e74-2f5c-d03f-62f0" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Nemesis Dreadknight" id="653e-4f4c-87a6-89cf" hidden="false" import="true" targetId="54bd-3f31-a24e-c692" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="962b-09bf-81f2-7a80" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Land Raider" id="1e1d-3621-ef09-c9e1" hidden="false" import="true" targetId="78a7-be9b-cf46-e062" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="a6ce-d514-ab20-cfa8" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Land Raider Crusader" id="f054-57e0-11ed-f4eb" hidden="false" import="true" targetId="63cf-736a-07df-ff8c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="6cdb-4a89-34a0-4ceb" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Land Raider Redeemer" id="2f42-8305-5fd9-8543" hidden="false" import="true" targetId="f1d4-c36b-ad18-b27d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="76d4-fa37-0ed5-29fb" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Inquisitorial Henchmen Warband" id="3eb4-8cf5-6a09-4968" hidden="true" import="true" targetId="bea2-0489-74dc-3d9e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Troops" id="4c5e-98e6-bf87-52e7" primary="true" targetId="default-category" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Dreadnought" id="9dba-7010-ce4f-20c3" hidden="false" import="true" targetId="c44f-fba3-d3fb-0d7f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Heavy Support" id="8253-7e1f-2d67-a423" hidden="false" primary="true" targetId="9260-7d57-be5c-bd52" />
+      </categoryLinks>
+    </entryLink>
+    <entryLink targetId="b73f-7085-42d8-8f4a" type="selectionEntry" hidden="false" import="true" name="Inquisitor Lord Hector Rex" id="6aec-bdf1-8cff-050c" />
+  </entryLinks>
+  <sharedSelectionEntries>
+    <selectionEntry type="unit" hidden="false" import="true" name="Inquisitor Lord Hector Rex" id="b73f-7085-42d8-8f4a" publicationId="57ba-a39b-86b0-e817" page="124">
+      <costs>
+        <cost typeId="6f18-a8fc-2c5b-9517" value="285" name="Points" />
+      </costs>
+      <categoryLinks>
+        <categoryLink primary="true" targetId="ac8d-efba-1884-d3ad" name="HQ" id="2774-a1aa-5aa0-33e9" />
+      </categoryLinks>
+      <constraints>
+        <constraint type="roster" scope="parent" field="selections" value="1" shared="false" id="5e81-394d-bd3d-cfe7" />
+      </constraints>
+      <selectionEntries>
+        <selectionEntry type="model" hidden="false" import="true" name="Hector Rex" id="2f2d-7b0b-c90c-0cfc">
+          <constraints>
+            <constraint type="min" scope="parent" field="selections" value="1" shared="false" id="6887-4342-effc-e396" />
+            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="e724-3a2c-23d7-6b3c" />
+          </constraints>
+          <profiles>
+            <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Hector Rex" id="db7e-7347-230c-58e9">
+              <characteristics>
+                <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">4</characteristic>
+                <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">4</characteristic>
+                <characteristic typeId="09af-e927-0c3c-9d88" name="S">4</characteristic>
+                <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                <characteristic typeId="4a81-ac45-a71c-c71e" name="W">3</characteristic>
+                <characteristic typeId="8517-a46c-d6df-9c75" name="I">4(5)</characteristic>
+                <characteristic typeId="a535-0722-3bc1-4d3c" name="A">3</characteristic>
+                <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">10</characteristic>
+                <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">2+/3+</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Bolt pistol with psycannon bolts" id="853f-8139-fcbd-ecf7">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Bolt pistol with psycannon bolts</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Artificer armour" id="8b27-b579-b160-f69c">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Artificer armour</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Arias, anointed force sword" id="ece2-8f91-685c-e34c">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Arias, anointed force sword</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Destroy Daemon" id="553d-e4b0-547b-9179">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Destroy Daemon</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Sanctuary" id="a06b-83b9-7f16-de53">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Sanctuary</characteristic>
+              </characteristics>
+            </profile>
+            <profile typeName="Wargear" typeId="456a-26d9-cb27-bd5c" name="Scourging" id="8096-6f93-b018-9282">
+              <characteristics>
+                <characteristic typeId="9e5e-2cfd-7c93-749a" name="Description">Scourging</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink type="profile" targetId="5567-540d-ea70-31b2" name="Storm Shield" id="285f-df5b-d3a8-bdc3" />
+            <infoLink type="profile" targetId="db9c-91d8-5b8a-ee16" name="Independent Character" id="9abe-4353-9629-8576" />
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="model" hidden="false" import="true" name="Astropath (Mystic) with Emperor’s Tarot" id="68fd-cfca-d962-35ef">
+          <constraints>
+            <constraint type="min" scope="parent" field="selections" value="1" shared="false" id="457e-493a-38c9-dffe" />
+            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="1c89-3877-0750-028b" />
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="model" hidden="false" import="true" name="Exorcist (Hierophant) with Grimoire and Sacred Incense" id="2d17-480b-3887-ab7b">
+          <constraints>
+            <constraint type="min" scope="parent" field="selections" value="1" shared="false" id="b01b-01c8-3296-1193" />
+            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="323c-3a6b-709b-7904" />
+          </constraints>
+        </selectionEntry>
+        <selectionEntry type="model" hidden="false" import="true" name="Sword Bearer (Acolyte)" id="e4c7-c854-a1cc-a5c3">
+          <constraints>
+            <constraint type="min" scope="parent" field="selections" value="1" shared="false" id="5466-52ed-76c0-d5f1" />
+            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="af7c-3196-a2a7-ac46" />
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup hidden="false" name="Additional henchmen" id="48a4-3fda-f24c-8882">
+          <constraints>
+            <constraint type="max" scope="self" field="selections" value="9" shared="true" id="af41-c44a-a012-2a46" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="model" hidden="false" import="true" name="Familiar" id="9237-9c2e-23eb-ba06">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="6" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="e277-d37d-f3b7-c4fc" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="model" hidden="false" import="true" name="Hierophant" id="6708-a033-0f4d-f81b">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="8" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="48ce-5b6c-a79f-8028" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="model" hidden="false" import="true" name="Acolyte" id="76b9-9a2f-5e07-4aec">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="8" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="46fb-e982-5f5f-59a5" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="model" hidden="false" import="true" name="Warrior" id="26bf-1993-696a-b0e9">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="10" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="c8f4-161c-9482-579f" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="model" hidden="false" import="true" name="Sage" id="c8dc-bd37-c7c3-8d92">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="10" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="4c59-d442-6147-9e29" />
+              </constraints>
+            </selectionEntry>
+            <selectionEntry type="model" hidden="false" import="true" name="Mystic" id="7c34-b282-4fbc-f4d7">
+              <costs>
+                <cost typeId="6f18-a8fc-2c5b-9517" value="6" name="Points" />
+              </costs>
+              <constraints>
+                <constraint type="max" scope="parent" field="selections" value="9" shared="false" id="e3b5-4732-be76-1bc7" />
+              </constraints>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+      <rules>
+        <rule name="Potent Psyker and Massive Physique" id="f74e-342f-6d2b-39dd">
+          <description>Use up to two psychic powers per turn. Strength includes the bonus. Apply the Daemonhunters retinue rules.</description>
+        </rule>
+        <rule name="Scourge of Daemons" id="b04e-073d-375a-60b4">
+          <description>Add one to the first turn roll. In combat with Rex daemons halve WS and lose one Initiative. Arias wounds them on 4+ or better. Activate the force weapon with a psychic test to slay a wounded foe or deal D3 wounds to a gargantuan creature. Acolytes may take wounds first.</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <publications>
+    <publication name="Imperial Armour Volume 7 - The Siege of Vraks" id="57ba-a39b-86b0-e817" />
+  </publications>
+</catalogue>
