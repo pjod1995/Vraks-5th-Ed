@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue name="Renegades and Heretics - Vraksian Militia" id="a6f2-2026-0003-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Renegades and Heretics - Vraksian Militia" id="a6f2-2026-0003-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <publications>
     <publication name="Imperial Armour Volume 5 - The Siege of Vraks" id="a6f2-2026-0003-0002" />
     <publication name="Forge World - Renegades and Heretics, The Defenders of Vraks (2010 update)" id="c004-8f00-7c22-23e4" />
@@ -3511,7 +3511,7 @@
         <cost typeId="6f18-a8fc-2c5b-9517" value="40" name="Points" />
       </costs>
       <constraints>
-        <constraint type="roster" scope="parent" field="selections" value="5" shared="false" id="93da-dd55-1193-04d2" />
+        <constraint type="max" scope="roster" field="selections" value="5" shared="true" id="93da-dd55-1193-04d2" />
       </constraints>
       <selectionEntries>
         <selectionEntry type="model" hidden="false" import="true" name="Enforcer" id="08f1-c793-96c7-2480">
@@ -3734,7 +3734,7 @@
         <cost typeId="6f18-a8fc-2c5b-9517" value="40" name="Points" />
       </costs>
       <constraints>
-        <constraint type="roster" scope="parent" field="selections" value="5" shared="false" id="f48c-d5a3-3bdc-8c84" />
+        <constraint type="max" scope="roster" field="selections" value="5" shared="true" id="f48c-d5a3-3bdc-8c84" />
       </constraints>
       <selectionEntries>
         <selectionEntry type="model" hidden="false" import="true" name="Apostate Preacher" id="d8a2-d9ca-5e8b-1fa3">

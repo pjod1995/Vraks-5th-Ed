@@ -33,6 +33,12 @@ for k,r in changed.items():
         if e.get('id'):
             assert ids[e.get('id')] == 1, (k,e.attrib)
             assert len(set(a.tag for a in e)) == len(e), (k,e.attrib)
+        if e.tag == 'constraint':
+            assert e.get('type') in ('min', 'max'), (k, e.attrib)
+            assert e.get('scope'), (k, e.attrib)
+        if e.tag == 'condition':
+            assert e.get('type') in ('lessThan', 'greaterThan', 'atLeast', 'atMost',
+                                     'equalTo', 'notEqualTo', 'instanceOf', 'notInstanceOf'), (k, e.attrib)
         if e.tag in ('condition','repeat'):
             assert e.get('childId') in known or e.get('childId') in ('any','model','unit','upgrade'), (k,e.attrib)
         if e.get('defaultSelectionEntryId'):

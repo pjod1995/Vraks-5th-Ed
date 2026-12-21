@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue name="Renegades and Heretics - Servants of Slaughter" id="a6f1-2026-0001-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Renegades and Heretics - Servants of Slaughter" id="a6f1-2026-0001-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <publications>
     <publication name="Imperial Armour Volume 6 - The Siege of Vraks" id="a6f1-2026-0001-0002" />
   </publications>
@@ -2862,7 +2862,7 @@
         <categoryLink primary="true" targetId="ac8d-efba-1884-d3ad" name="HQ" id="15e2-2f59-64ce-4715" />
       </categoryLinks>
       <constraints>
-        <constraint type="roster" scope="parent" field="selections" value="1" shared="false" id="f03d-b8db-49f6-afb6" />
+        <constraint type="max" scope="roster" field="selections" value="1" shared="true" id="f03d-b8db-49f6-afb6" />
       </constraints>
       <selectionEntries>
         <selectionEntry type="model" hidden="false" import="true" name="Exalted Champion" id="baa5-6276-cb2b-dd7b">
@@ -5068,7 +5068,7 @@
         <categoryLink primary="true" targetId="525f-0a42-3f5c-5613" name="Configuration" id="1a68-d125-d936-2de3" />
       </categoryLinks>
       <constraints>
-        <constraint type="roster" scope="parent" field="selections" value="5" shared="false" id="0479-3e63-ef47-1f19" />
+        <constraint type="max" scope="roster" field="selections" value="5" shared="true" id="0479-3e63-ef47-1f19" />
       </constraints>
       <selectionEntries>
         <selectionEntry type="model" hidden="false" import="true" name="Enforcer" id="211c-c472-78a7-f248">
@@ -5315,7 +5315,7 @@
         <categoryLink primary="true" targetId="525f-0a42-3f5c-5613" name="Configuration" id="88ca-1a05-23ca-fc7d" />
       </categoryLinks>
       <constraints>
-        <constraint type="roster" scope="parent" field="selections" value="5" shared="false" id="f3d4-868f-7582-e899" />
+        <constraint type="max" scope="roster" field="selections" value="5" shared="true" id="f3d4-868f-7582-e899" />
       </constraints>
       <selectionEntries>
         <selectionEntry type="model" hidden="false" import="true" name="Apostate Preacher of Khorne" id="ce1a-5236-06fa-f9ec">
