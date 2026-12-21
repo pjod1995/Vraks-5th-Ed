@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Imperial Guard - Death Korps of Krieg (WIP)" id="b7a2-2026-0001-0004" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" library="true" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <comment>Staging subfaction. Parent shared data only; root entries intentionally disabled pending eligibility audit.</comment>
+  <catalogueLinks>
+    <catalogueLink name="Imperial Guard" id="b7a2-2026-0001-0001" importRootEntries="false" targetId="d670-40a1-2193-c2ce" type="catalogue"/>
+    <catalogueLink name="Death Korps of Krieg - Siege Regiment" id="b7a2-2026-0001-0002" importRootEntries="false" targetId="a6f2-2026-0001-0001" type="catalogue"/>
+    <catalogueLink name="Death Korps of Krieg - Armoured Battlegroup" id="b7a2-2026-0001-0003" importRootEntries="false" targetId="a6f2-2026-0002-0001" type="catalogue"/>
+  </catalogueLinks>
+</catalogue>
