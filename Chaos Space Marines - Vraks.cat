@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Chaos Space Marines - Vraks (WIP)" id="b7a2-2026-0001-000b" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" library="true" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <comment>Staging subfaction. Parent shared data only; root entries intentionally disabled pending eligibility audit.</comment>
+  <catalogueLinks>
+    <catalogueLink name="Chaos Space Marines" id="b7a2-2026-0001-000a" importRootEntries="false" targetId="302a-dd20-f8bc-1035" type="catalogue"/>
+  </catalogueLinks>
+</catalogue>
