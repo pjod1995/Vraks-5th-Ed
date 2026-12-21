@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Imperial Guard - Vraksian Militia (WIP)" id="b7a2-2026-0001-0009" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="3" library="true" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <comment>Staging subfaction. Parent shared data only; root entries intentionally disabled pending eligibility audit.</comment>
+  <catalogueLinks>
+    <catalogueLink name="Imperial Guard" id="b7a2-2026-0001-0005" importRootEntries="false" targetId="d670-40a1-2193-c2ce" type="catalogue"/>
+    <catalogueLink name="Renegades and Heretics - Vraksian Militia" id="b7a2-2026-0001-0006" importRootEntries="false" targetId="a6f2-2026-0003-0001" type="catalogue"/>
+    <catalogueLink name="Renegades and Heretics - Servants of Slaughter" id="b7a2-2026-0001-0007" importRootEntries="false" targetId="a6f1-2026-0001-0001" type="catalogue"/>
+    <catalogueLink name="Renegades and Heretics - Servants of Decay" id="b7a2-2026-0001-0008" importRootEntries="false" targetId="a6f2-2026-0004-0001" type="catalogue"/>
+  </catalogueLinks>
+</catalogue>
