@@ -1,9 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
-<catalogue name="Renegades and Heretics - Vraksian Militia" id="a6f2-2026-0003-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Renegades and Heretics - Vraksian Militia" id="a6f2-2026-0003-0001" battleScribeVersion="2.03" gameSystemId="sys-9c90-407d-0876-14fb" gameSystemRevision="4" library="true" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <publications>
     <publication name="Imperial Armour Volume 5 - The Siege of Vraks" id="a6f2-2026-0003-0002" />
     <publication name="Forge World - Renegades and Heretics, The Defenders of Vraks (2010 update)" id="c004-8f00-7c22-23e4" />
     <publication name="Imperial Armour Volume 7 - The Siege of Vraks" id="6cb4-4bf9-5dc5-7c09" />
+    <publication id="3e2e-877a-7914-40c0" name="Imperial Armour 5 - Renegades and Heretics Army List Update FAQ (2 August 2010)" />
   </publications>
   <sharedSelectionEntries>
     <selectionEntry type="unit" hidden="false" import="true" name="Company Command Platoon" id="8a45-71b9-cf70-3b1a" publicationId="c004-8f00-7c22-23e4" page="158">
@@ -16,6 +17,9 @@
         </rule>
         <rule name="Renegades" id="f9ed-83f7-a9f4-e032">
           <description>At the first Leadership test roll D6+4 for this unit and retain the result throughout the battle. Apply normal modifiers. With a vox-caster you may reroll once and must keep the second result.</description>
+        </rule>
+        <rule name="Platoon reserves" id="2f14-cc2f-2b27-4999">
+          <description>Roll once for the entire platoon when checking reserves.</description>
         </rule>
       </rules>
       <selectionEntries>
@@ -41,7 +45,7 @@
                   <profiles>
                     <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Champion" id="c312-e69c-e2b8-4503">
                       <characteristics>
-                        <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                        <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">4</characteristic>
                         <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">3</characteristic>
                         <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
                         <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
@@ -187,6 +191,17 @@
                       </constraints>
                       <infoLinks>
                         <infoLink targetId="5e1e-a718-cafb-512c" type="profile" name="Refractor Field" id="04b1-78e1-cea7-682b" />
+                      </infoLinks>
+                    </selectionEntry>
+                    <selectionEntry type="upgrade" hidden="false" import="true" name="Carapace armour" id="2804-2f68-4d79-4003" publicationId="3e2e-877a-7914-40c0" page="1">
+                      <costs>
+                        <cost typeId="6f18-a8fc-2c5b-9517" value="5" name="Points" />
+                      </costs>
+                      <constraints>
+                        <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="4c86-90c9-4d07-41a2" />
+                      </constraints>
+                      <infoLinks>
+                        <infoLink targetId="39a4-9761-14b0-f80f" type="profile" name="Carapace Armour" id="e889-c7e0-9434-4c90" />
                       </infoLinks>
                     </selectionEntry>
                   </selectionEntries>
@@ -349,6 +364,17 @@
                         <infoLink targetId="5e1e-a718-cafb-512c" type="profile" name="Refractor Field" id="56be-8241-4758-8b13" />
                       </infoLinks>
                     </selectionEntry>
+                    <selectionEntry type="upgrade" hidden="false" import="true" name="Carapace armour" id="3fbd-d583-8612-4d2b" publicationId="3e2e-877a-7914-40c0" page="1">
+                      <costs>
+                        <cost typeId="6f18-a8fc-2c5b-9517" value="5" name="Points" />
+                      </costs>
+                      <constraints>
+                        <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="205e-398a-4bb0-4b64" />
+                      </constraints>
+                      <infoLinks>
+                        <infoLink targetId="39a4-9761-14b0-f80f" type="profile" name="Carapace Armour" id="3747-5795-e427-4754" />
+                      </infoLinks>
+                    </selectionEntry>
                   </selectionEntries>
                 </selectionEntry>
               </selectionEntries>
@@ -416,6 +442,72 @@
                           <infoLinks>
                             <infoLink type="profile" targetId="e061-dada-0483-3fff" name="Laspistol" id="d327-9872-e199-5b3a" />
                             <infoLink type="profile" targetId="662b-09f1-bd5b-b334" name="Close-Combat Weapon" id="f66b-8a17-2bf9-5b3e" />
+                          </infoLinks>
+                        </selectionEntry>
+                      </selectionEntries>
+                    </selectionEntryGroup>
+                  </selectionEntryGroups>
+                </selectionEntry>
+                <selectionEntry type="model" hidden="false" import="true" name="Veteran" id="e038-4a53-129c-4e18" publicationId="3e2e-877a-7914-40c0" page="2">
+                  <costs>
+                    <cost typeId="6f18-a8fc-2c5b-9517" value="6" name="Points" />
+                  </costs>
+                  <constraints>
+                    <constraint type="max" scope="parent" field="selections" value="4" shared="false" id="ada9-fdd9-25b9-4390" />
+                  </constraints>
+                  <profiles>
+                    <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Veteran" id="c8f6-8b5e-b1ac-4e73">
+                      <characteristics>
+                        <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                        <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">3</characteristic>
+                        <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
+                        <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                        <characteristic typeId="4a81-ac45-a71c-c71e" name="W">1</characteristic>
+                        <characteristic typeId="8517-a46c-d6df-9c75" name="I">3</characteristic>
+                        <characteristic typeId="a535-0722-3bc1-4d3c" name="A">2</characteristic>
+                        <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">D6+4</characteristic>
+                        <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">5+</characteristic>
+                      </characteristics>
+                    </profile>
+                  </profiles>
+                  <selectionEntryGroups>
+                    <selectionEntryGroup hidden="false" name="Armament" id="b61e-0f17-6c34-41da" defaultSelectionEntryId="b0fd-028e-c34a-48ec">
+                      <constraints>
+                        <constraint type="min" scope="self" field="selections" value="1" shared="true" id="a528-3b01-ebb7-458e" />
+                        <constraint type="max" scope="self" field="selections" value="1" shared="true" id="2fc7-2372-7a97-48ad" />
+                      </constraints>
+                      <selectionEntries>
+                        <selectionEntry type="upgrade" hidden="false" import="true" name="Lasgun" id="b0fd-028e-c34a-48ec">
+                          <constraints>
+                            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="1786-2702-55cf-4aa8" />
+                          </constraints>
+                          <infoLinks>
+                            <infoLink type="profile" targetId="3d2e-5448-edbf-a00a" name="Lasgun" id="001f-4b8e-76a5-4aef" />
+                          </infoLinks>
+                        </selectionEntry>
+                        <selectionEntry type="upgrade" hidden="false" import="true" name="Autogun" id="b3aa-131c-20ec-44dc">
+                          <constraints>
+                            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="252f-5217-9cf4-4350" />
+                          </constraints>
+                          <profiles>
+                            <profile typeName="Weapons" typeId="8e6f-7553-28c5-95a0" name="Autogun" id="a10c-323f-325a-433c">
+                              <characteristics>
+                                <characteristic typeId="9b9e-0c24-e409-a801" name="Range">24"</characteristic>
+                                <characteristic typeId="1ebc-896c-43de-904a" name="Str.">3</characteristic>
+                                <characteristic typeId="730c-47dc-fdad-3c8b" name="AP">-</characteristic>
+                                <characteristic typeId="1524-30c8-5da7-66ff" name="Type">Rapid Fire</characteristic>
+                                <characteristic typeId="45fd-0f50-e1d0-907c" name="Notes" />
+                              </characteristics>
+                            </profile>
+                          </profiles>
+                        </selectionEntry>
+                        <selectionEntry type="upgrade" hidden="false" import="true" name="Laspistol and close combat weapon" id="00f5-cd69-717e-468b">
+                          <constraints>
+                            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="a2ca-6eac-cb4f-4a9d" />
+                          </constraints>
+                          <infoLinks>
+                            <infoLink type="profile" targetId="e061-dada-0483-3fff" name="Laspistol" id="8539-6663-e16b-4298" />
+                            <infoLink type="profile" targetId="662b-09f1-bd5b-b334" name="Close-Combat Weapon" id="8bd4-88e2-94fd-4cc5" />
                           </infoLinks>
                         </selectionEntry>
                       </selectionEntries>
@@ -631,6 +723,15 @@
                   </profiles>
                 </selectionEntry>
               </selectionEntries>
+              <modifiers>
+                <modifier field="620b-e06f-cc08-b0eb" type="set" value="0">
+                  <conditions>
+                    <condition type="atLeast" scope="parent" field="selections" childId="826f-4c4b-95a5-1648" value="1" includeChildSelections="true" />
+                    <condition type="atLeast" scope="parent" field="selections" childId="81a8-a682-e57c-fd36" value="1" includeChildSelections="true" />
+                    <condition type="atLeast" scope="parent" field="selections" childId="5776-4113-aaf8-c9e7" value="1" includeChildSelections="true" />
+                  </conditions>
+                </modifier>
+              </modifiers>
             </selectionEntryGroup>
           </selectionEntryGroups>
           <selectionEntries>
@@ -674,11 +775,11 @@
                     <characteristic typeId="10a0-8c50-f9d5-466b" name="R">10</characteristic>
                   </characteristics>
                 </profile>
-                <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="526c-1c0b-c1a2-bd20">
+                <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="526c-1c0b-c1a2-bd20" publicationId="3e2e-877a-7914-40c0" page="3">
                   <characteristics>
                     <characteristic typeId="7cdf-4c80-a83d-200c" name="Capacity">12</characteristic>
                     <characteristic typeId="6e42-3bd5-70a6-724f" name="Access Points">Rear hatch</characteristic>
-                    <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">-</characteristic>
+                    <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">Top hatch: up to five models</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -858,8 +959,8 @@
             <rule name="Weapon assignments" id="b487-3255-6d7e-e3ea">
               <description>Allocate separate models for vox, banner, special weapon and the two crew of a heavy weapon. Use the team profile where provided.</description>
             </rule>
-            <rule name="Combined Squad" id="fadd-cc4b-a859-2875">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="fadd-cc4b-a859-2875" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
           <profiles>
@@ -998,8 +1099,8 @@
             </selectionEntry>
           </selectionEntries>
           <rules>
-            <rule name="Combined Squad" id="394d-67ed-88ee-3fe3">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="394d-67ed-88ee-3fe3" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
         </selectionEntry>
@@ -1015,6 +1116,9 @@
         </rule>
         <rule name="Renegades" id="d853-a41c-0ac8-ef6a">
           <description>At the first Leadership test roll D6+4 for this unit and retain the result throughout the battle. Apply normal modifiers. With a vox-caster you may reroll once and must keep the second result.</description>
+        </rule>
+        <rule name="Platoon reserves" id="49fb-0b60-c776-4e20">
+          <description>Roll once for the entire platoon when checking reserves.</description>
         </rule>
       </rules>
       <selectionEntries>
@@ -1569,8 +1673,8 @@
             <rule name="Weapon assignments" id="2d74-c0a2-9ec1-7385">
               <description>Allocate separate models for vox, banner, special weapon and the two crew of a heavy weapon. Use the team profile where provided.</description>
             </rule>
-            <rule name="Combined Squad" id="805d-8cdd-bf82-9a34">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="805d-8cdd-bf82-9a34" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
           <profiles>
@@ -1759,17 +1863,6 @@
                           </constraints>
                           <infoLinks>
                             <infoLink type="profile" targetId="d1b6-0b7d-7649-7b73" name="Bolt Pistol" id="73ed-ffe2-a758-dcf1" />
-                          </infoLinks>
-                        </selectionEntry>
-                        <selectionEntry type="upgrade" hidden="false" import="true" name="Plasma Pistol" id="a557-61e1-8b92-7749">
-                          <costs>
-                            <cost typeId="6f18-a8fc-2c5b-9517" value="10" name="Points" />
-                          </costs>
-                          <constraints>
-                            <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="81a9-7bd1-6e9c-0dfb" />
-                          </constraints>
-                          <infoLinks>
-                            <infoLink type="profile" targetId="b62f-861c-897a-2966" name="Plasma Pistol" id="5515-ec7b-28e9-6b1b" />
                           </infoLinks>
                         </selectionEntry>
                       </selectionEntries>
@@ -2020,8 +2113,8 @@
             <rule name="Weapon assignments" id="0810-8ed7-a2f7-77f7">
               <description>Allocate separate models for vox, banner, special weapon and the two crew of a heavy weapon. Use the team profile where provided.</description>
             </rule>
-            <rule name="Combined Squad" id="07d5-2634-83aa-6fed">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="07d5-2634-83aa-6fed" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
           <profiles>
@@ -2044,6 +2137,9 @@
         </rule>
         <rule name="Renegades" id="0f45-b172-6e64-fb9e">
           <description>At the first Leadership test roll D6+4 for this unit and retain the result throughout the battle. Apply normal modifiers. With a vox-caster you may reroll once and must keep the second result.</description>
+        </rule>
+        <rule name="Platoon reserves" id="6adf-e460-2442-4b43">
+          <description>Roll once for the entire platoon when checking reserves.</description>
         </rule>
       </rules>
       <selectionEntries>
@@ -2598,8 +2694,8 @@
             <rule name="Weapon assignments" id="ecd7-9be7-221b-ba7f">
               <description>Allocate separate models for vox, banner, special weapon and the two crew of a heavy weapon. Use the team profile where provided.</description>
             </rule>
-            <rule name="Combined Squad" id="9aa6-32d8-c225-1fdd">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="9aa6-32d8-c225-1fdd" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
           <profiles>
@@ -2739,8 +2835,8 @@
             </selectionEntry>
           </selectionEntries>
           <rules>
-            <rule name="Combined Squad" id="6633-f6fc-535b-6aa7">
-              <description>May combine with eligible squads from the same platoon before deployment.</description>
+            <rule name="Combined Squad" id="6633-f6fc-535b-6aa7" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Before deployment, eligible squads from this platoon may combine, including its command squad. Keep Sabre platforms separate from infantry. Determine one shared Leadership on the first test, rolling D6+4 for the combined unit.</description>
             </rule>
           </rules>
         </selectionEntry>
@@ -2864,6 +2960,11 @@
               </selectionEntryGroups>
             </selectionEntry>
           </selectionEntries>
+          <rules>
+            <rule name="Sabre platforms" id="ae22-d66b-f4e5-40c9" publicationId="3e2e-877a-7914-40c0" page="1">
+              <description>Immobile artillery. Combine only with compatible elements of this selection, never with a command squad.</description>
+            </rule>
+          </rules>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
@@ -3325,11 +3426,11 @@
                 <characteristic typeId="10a0-8c50-f9d5-466b" name="R">10</characteristic>
               </characteristics>
             </profile>
-            <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="73f8-2d31-6a1d-cecf">
+            <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="73f8-2d31-6a1d-cecf" publicationId="3e2e-877a-7914-40c0" page="3">
               <characteristics>
                 <characteristic typeId="7cdf-4c80-a83d-200c" name="Capacity">12</characteristic>
                 <characteristic typeId="6e42-3bd5-70a6-724f" name="Access Points">Rear hatch</characteristic>
-                <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">-</characteristic>
+                <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">Top hatch: up to five models</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -3719,7 +3820,7 @@
       </selectionEntries>
       <rules>
         <rule name="Assignment" id="a1f7-30f7-1700-bdbf">
-          <description>Uses no HQ slot. Assign to a separate eligible squad before play. Unassigned advisors cannot participate.</description>
+          <description>No HQ slot. At game start attach to any Command Squad (including platoon commands), Militia Squad, Disciples of Xaphan, Armoured Fist or Workers Rabble. Unattached advisors cannot participate.</description>
         </rule>
         <rule name="Summary Execution" id="0687-b4b6-a2e8-3da9">
           <description>The leader gains +1 Ld for tests affecting this unit. After a failed Morale test remove the leader. The unit passes instead and uses the advisor as leader.</description>
@@ -3908,7 +4009,7 @@
       </selectionEntries>
       <rules>
         <rule name="Assignment" id="1cd9-c1b8-eb9a-c207">
-          <description>Uses no HQ slot. Assign to a separate eligible squad before play. Unassigned advisors cannot participate.</description>
+          <description>No HQ slot. At game start attach to any Command Squad (including platoon commands), Militia Squad, Disciples of Xaphan, Armoured Fist or Workers Rabble. Unattached advisors cannot participate.</description>
         </rule>
         <rule name="Fanatical and Battle Fury" id="1706-ea3c-d6cb-a5d1">
           <description>The squad must charge when in reach and counts as moving for heavy weapons. Reroll failed hits when charging while the preacher lives.</description>
@@ -3978,11 +4079,11 @@
             <rule name="Daemonic possession" id="3c77-8062-b8ee-c608">
               <description>Perils replaces equipment and powers with the possessed profile, invulnerable save and talons. Talons have Rending.</description>
             </rule>
-            <rule name="Psychic powers (D6)" id="5959-242f-a9b1-bb5a">
-              <description>1 No power. 2 Give a nearby squad without an invulnerable save a 6+ during enemy shooting (12 inches). 5 Give a friendly non-vehicle squad within 12 inches +1 WS this Assault phase or −1 on a failed test. 3 Warp Fist grants a power fist for this Assault phase. 4 Psychic Lash replaces melee attacks with D3 S3 attacks ignoring armour until next friendly Assault. 6 Lightning Arc replaces shooting (24 inches S3 AP6 Heavy D6).</description>
+            <rule name="Psychic powers (D6)" id="5959-242f-a9b1-bb5a" publicationId="3e2e-877a-7914-40c0" page="2">
+              <description>At game start roll once per Psyker, plus the purchased extra roll if taken. Keep the results all game. Powers require a Psychic test. 1 No power. 2 At the start of enemy shooting give a non-vehicle squad within 12 inches a 6+ invulnerable save for the phase unless it already has one. 3 Gain a power fist for your Assault phase. 4 At the start of your Assault phase replace normal attacks until your next Assault phase with D3 S3 attacks ignoring armour, without bonuses or a base contact requirement. 5 In your Assault phase a friendly non-vehicle squad within 12 inches gains +1 WS for the phase, or suffers -1 WS on failure. 6 Instead of shooting use Lightning Arc (24 inches, S3 AP6 Heavy D6).</description>
             </rule>
-            <rule name="Advisor" id="32f7-8ca8-6d55-5577">
-              <description>Attach to a permitted squad before the battle. Unattached advisors cannot be used.</description>
+            <rule name="Advisor" id="32f7-8ca8-6d55-5577" publicationId="3e2e-877a-7914-40c0" page="2">
+              <description>No HQ slot. At game start attach to any Command Squad (including platoon commands), Militia Squad, Disciples of Xaphan, Armoured Fist or Workers Rabble. Unattached advisors cannot participate.</description>
             </rule>
           </rules>
           <selectionEntryGroups>
@@ -4026,7 +4127,7 @@
                 </selectionEntry>
                 <selectionEntry type="upgrade" hidden="false" import="true" name="Power Weapon" id="6125-39ac-751c-d780">
                   <costs>
-                    <cost typeId="6f18-a8fc-2c5b-9517" value="15" name="Points" />
+                    <cost typeId="6f18-a8fc-2c5b-9517" value="10" name="Points" />
                   </costs>
                   <constraints>
                     <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="9714-2430-21da-16a9" />
@@ -4337,11 +4438,11 @@
                 <characteristic typeId="10a0-8c50-f9d5-466b" name="R">10</characteristic>
               </characteristics>
             </profile>
-            <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="cf82-5901-f091-1841">
+            <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Chimera" id="cf82-5901-f091-1841" publicationId="3e2e-877a-7914-40c0" page="3">
               <characteristics>
                 <characteristic typeId="7cdf-4c80-a83d-200c" name="Capacity">12</characteristic>
                 <characteristic typeId="6e42-3bd5-70a6-724f" name="Access Points">Rear hatch</characteristic>
-                <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">-</characteristic>
+                <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">Top hatch: up to five models</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -4378,7 +4479,7 @@
                 </selectionEntry>
                 <selectionEntry type="upgrade" hidden="false" import="true" name="Autocannon" id="1a49-4357-78a8-65b6">
                   <costs>
-                    <cost typeId="6f18-a8fc-2c5b-9517" value="10" name="Points" />
+                    <cost typeId="6f18-a8fc-2c5b-9517" value="5" name="Points" />
                   </costs>
                   <constraints>
                     <constraint type="max" scope="parent" field="selections" value="1" shared="false" id="d347-b5da-26fd-12ae" />
@@ -4585,6 +4686,21 @@
               <infoLinks>
                 <infoLink type="profile" targetId="a9ff-3d1e-c9e1-c169" name="Heavy Bolter" id="651e-cabc-d3c7-396b" />
               </infoLinks>
+              <profiles>
+                <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Heavy Weapons Team" id="bb12-785b-d525-4ad1">
+                  <characteristics>
+                    <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                    <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">4</characteristic>
+                    <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
+                    <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                    <characteristic typeId="4a81-ac45-a71c-c71e" name="W">2</characteristic>
+                    <characteristic typeId="8517-a46c-d6df-9c75" name="I">3</characteristic>
+                    <characteristic typeId="a535-0722-3bc1-4d3c" name="A">2</characteristic>
+                    <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">D6+4</characteristic>
+                    <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">5+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry type="upgrade" hidden="false" import="true" name="Autocannon" id="1fa4-b639-d8d4-afe5">
               <costs>
@@ -4596,6 +4712,21 @@
               <infoLinks>
                 <infoLink type="profile" targetId="0439-7ae4-6bcf-50ac" name="Autocannon" id="07ed-b10e-8fe4-00c0" />
               </infoLinks>
+              <profiles>
+                <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Heavy Weapons Team" id="9064-7dd9-4736-4f5e">
+                  <characteristics>
+                    <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                    <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">4</characteristic>
+                    <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
+                    <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                    <characteristic typeId="4a81-ac45-a71c-c71e" name="W">2</characteristic>
+                    <characteristic typeId="8517-a46c-d6df-9c75" name="I">3</characteristic>
+                    <characteristic typeId="a535-0722-3bc1-4d3c" name="A">2</characteristic>
+                    <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">D6+4</characteristic>
+                    <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">5+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry type="upgrade" hidden="false" import="true" name="Missile Launcher" id="4dcf-dc98-e12d-38e8">
               <costs>
@@ -4608,6 +4739,21 @@
                 <infoLink type="profile" targetId="5c9b-64b6-6546-fc94" name="Missile Launcher (Frag)" id="78ad-e405-fc61-2a98" />
                 <infoLink type="profile" targetId="c290-fc2b-c332-8290" name="Missile Launcher (Krak)" id="b154-a11c-b0c9-79cd" />
               </infoLinks>
+              <profiles>
+                <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Heavy Weapons Team" id="d596-b885-9d30-4f46">
+                  <characteristics>
+                    <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                    <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">4</characteristic>
+                    <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
+                    <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                    <characteristic typeId="4a81-ac45-a71c-c71e" name="W">2</characteristic>
+                    <characteristic typeId="8517-a46c-d6df-9c75" name="I">3</characteristic>
+                    <characteristic typeId="a535-0722-3bc1-4d3c" name="A">2</characteristic>
+                    <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">D6+4</characteristic>
+                    <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">5+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
             <selectionEntry type="upgrade" hidden="false" import="true" name="Lascannon" id="d79e-1f36-0d53-7fca">
               <costs>
@@ -4619,13 +4765,36 @@
               <infoLinks>
                 <infoLink type="profile" targetId="2965-8d8c-d5b0-8aa1" name="Lascannon" id="bbf8-a950-a20b-153b" />
               </infoLinks>
+              <profiles>
+                <profile typeName="Unit" typeId="0967-823d-dd82-4e47" name="Heavy Weapons Team" id="3a62-db6c-56b1-4308">
+                  <characteristics>
+                    <characteristic typeId="15b1-a34a-6e7c-332e" name="WS">3</characteristic>
+                    <characteristic typeId="63a5-4be2-9cc0-7723" name="BS">4</characteristic>
+                    <characteristic typeId="09af-e927-0c3c-9d88" name="S">3</characteristic>
+                    <characteristic typeId="ff29-f8b2-5b20-b686" name="T">3</characteristic>
+                    <characteristic typeId="4a81-ac45-a71c-c71e" name="W">2</characteristic>
+                    <characteristic typeId="8517-a46c-d6df-9c75" name="I">3</characteristic>
+                    <characteristic typeId="a535-0722-3bc1-4d3c" name="A">2</characteristic>
+                    <characteristic typeId="ddd5-77eb-4cc8-9eab" name="Ld">D6+4</characteristic>
+                    <characteristic typeId="c1e7-f1bd-8acd-7595" name="Sv">5+</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
             </selectionEntry>
           </selectionEntries>
+          <modifiers>
+            <modifier field="90f6-882e-c37c-1eeb" type="set" value="0">
+              <conditions>
+                <condition type="equalTo" scope="parent" field="selections" childId="36f9-ce37-c970-fb88" value="4" includeChildSelections="true" />
+                <condition type="atLeast" scope="parent" field="selections" childId="f9f2-4a58-cd14-a5f0" value="3" includeChildSelections="true" />
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <rules>
         <rule name="Infiltrate" id="3f4b-c248-b490-4d10">
-          <description>May infiltrate without a Chimera. Special weapons, heavy crew and vox require different models.</description>
+          <description>May infiltrate only without a Chimera. Assign special weapons and heavy team duties to different Disciples.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -4666,6 +4835,11 @@
             <infoLink type="profile" targetId="1380-eda3-7a3b-055c" name="Fearless" id="b98c-7e0e-85af-645b" />
             <infoLink type="profile" targetId="d22d-ca74-1014-8212" name="Feel No Pain" id="480d-3302-004f-673c" />
           </infoLinks>
+          <rules>
+            <rule name="Wargear" id="5c81-7e82-9729-4dff">
+              <description>Large improvised close combat weapon. One model in the squad may carry a power weapon.</description>
+            </rule>
+          </rules>
         </selectionEntry>
         <selectionEntry type="upgrade" hidden="false" import="true" name="Power Weapon" id="897e-27e1-baba-1436">
           <costs>
@@ -4680,8 +4854,8 @@
         </selectionEntry>
       </selectionEntries>
       <rules>
-        <rule name="Berserker Attack and Onslaught" id="b7e3-84cb-1d33-5b6f">
-          <description>Roll D6 attacks each combat, plus one on the charge. After attacking roll another D6. Suffer wounds equal to any shortfall against the attack roll.</description>
+        <rule name="Berserker Attack and Onslaught" id="b7e3-84cb-1d33-5b6f" publicationId="3e2e-877a-7914-40c0" page="2">
+          <description>Each fighting Ogryn rolls its own D6 for attacks before bonuses. Add one on the charge. After attacking roll again for that Ogryn. If lower than its original unmodified roll, it suffers the difference in wounds. Skip both rolls when out of combat.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -4986,11 +5160,11 @@
                     <characteristic name="Description" typeId="e24a-6018-20cf-d76c">If a Chaos Rhino is immobilised, the crew may attempt a repair in their Shooting phase (this stops the vehicle from shooting). To do so, roll a D6 - on a 6 the immobilised damage result is repaired and the Chaos Rhino is free to move again in later turns.</characteristic>
                   </characteristics>
                 </profile>
-                <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Rhino" id="f288-19ce-f8ad-36de">
+                <profile typeName="Transport" typeId="9a37-e4d2-11fe-9e81" name="Rhino" id="f288-19ce-f8ad-36de" publicationId="3e2e-877a-7914-40c0" page="3">
                   <characteristics>
                     <characteristic typeId="7cdf-4c80-a83d-200c" name="Capacity">10</characteristic>
                     <characteristic typeId="6e42-3bd5-70a6-724f" name="Access Points">Sides and rear</characteristic>
-                    <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">-</characteristic>
+                    <characteristic typeId="aa94-ae0c-98e7-5923" name="Fire Points">One top hatch: up to two models</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -5125,6 +5299,11 @@
               <categoryLinks>
                 <categoryLink primary="true" targetId="168b-a772-94f7-83f5" name="Dedicated Transport" id="ac73-f297-b5a5-19f9" />
               </categoryLinks>
+              <rules>
+                <rule name="Repair" id="973e-d25e-8b9d-4b15">
+                  <description>On a turn after immobilisation, forgo shooting and roll a D6 in the Shooting phase. A 6 restores mobility.</description>
+                </rule>
+              </rules>
             </selectionEntry>
             <selectionEntry type="unit" hidden="false" import="true" name="Dreadclaw Assault Pod" id="3d36-37e0-b4f0-5210" publicationId="c004-8f00-7c22-23e4" page="163">
               <costs>
@@ -5152,7 +5331,7 @@
               </profiles>
               <rules>
                 <rule name="Deployment" id="36d9-e7f4-c069-4852">
-                  <description>Carries ten. Arrive from reserve as a flyer using the Dreadclaw landing rules. Difficult ground immobilises it.</description>
+                  <description>The pod and passengers always start in reserve together. Use Drop Pod deployment when available. Landing in difficult terrain immobilises it.</description>
                 </rule>
                 <rule name="Landing" id="97a2-dfb7-b30a-8270">
                   <description>Enter from reserve as an aircraft. Next turn move at least 36 inches. Land on target on a hit, otherwise scatter D6 inches. Disembark as from a moving open-topped vehicle.</description>
@@ -6009,7 +6188,7 @@
       </selectionEntries>
       <rules>
         <rule name="Target priority" id="17cf-e9f8-7859-cc3b">
-          <description>Select mode before play. Target nearest eligible enemy, preferring non-vehicles for bolters and vehicles or large monsters for lascannons. Any glancing or penetrating hit destroys the gun.</description>
+          <description>Immobile artillery. Fix the firing mode before the game. Engage the nearest visible target in the selected arc and range, prioritising non-vehicles for heavy bolters or vehicles and large monsters for lascannons. With no preferred target use the nearest other enemy. Ignore destroyed vehicles but include immobilised ones.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -6208,6 +6387,11 @@
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
+      <rules>
+        <rule name="Immobile" id="e70a-93b8-a3e1-4f4c">
+          <description>The emplacement cannot move.</description>
+        </rule>
+      </rules>
     </selectionEntry>
     <selectionEntry type="unit" hidden="false" import="true" name="Minefield" id="1743-ecd0-890c-2138" publicationId="c004-8f00-7c22-23e4" page="167">
       <categoryLinks>
@@ -6217,8 +6401,11 @@
         <cost typeId="6f18-a8fc-2c5b-9517" value="50" name="Points" />
       </costs>
       <rules>
-        <rule name="Deployment" id="b362-da1a-324d-323b">
-          <description>Deploy six markers outside enemy deployment, never in reserve. In your first Shooting phase retain each on 4+. Centre an 8 by 4 inch field on each survivor. Crossing enemies including jump troops and skimmers take S6 AP– on 4+. Resolve against rear armour and downgrade penetrations to glances.</description>
+        <rule name="Deployment" id="b362-da1a-324d-323b" publicationId="3e2e-877a-7914-40c0" page="2">
+          <description>Deploy six 40 mm markers with your force outside enemy deployment, never in reserve. When either side first moves within 2 inches of a marker, roll D6 immediately. On 1 it is a dud. On 2+ the area under a 5-inch template centred on the marker becomes dangerous terrain for the rest of the game. Apply dangerous terrain tests to moving units only, including the triggering move.</description>
+        </rule>
+        <rule name="Apocalypse limit" id="5ef6-de24-7505-46f8">
+          <description>In Apocalypse take at most one minefield per 1,000 army points.</description>
         </rule>
       </rules>
     </selectionEntry>
@@ -6332,8 +6519,11 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <rules>
-        <rule name="Artillery observer" id="885e-8d6d-263d-8353">
-          <description>Roll reserves. Designate a point visible to a vox observer. Once started repeat each Shooting phase. Scatter double the D6 on a miss, or D6 in the arrow direction on a hit. Causes pinning.</description>
+        <rule name="Artillery observer" id="885e-8d6d-263d-8353" publicationId="3e2e-877a-7914-40c0" page="3">
+          <description>At the start of each friendly turn you may roll for availability with reserves, even when the mission excludes reserves. Improved Comms permits a reroll. On success a vox-caster observer designates a visible point or enemy. Strike that same point every friendly Shooting phase from then on. Scatter twice the result of one D6 on an arrow, or D6 along the small arrow on a hit. Apply normal pinning tests.</description>
+        </rule>
+        <rule name="Apocalypse limit" id="c614-d195-7104-4bba">
+          <description>In Apocalypse take at most one artillery strike per 1,000 army points.</description>
         </rule>
       </rules>
     </selectionEntry>

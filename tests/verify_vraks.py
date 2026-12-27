@@ -120,6 +120,35 @@ for n,minimum,maximum,hq in [('Vraksian Militia',130,280,30),('Servants of Slaug
     assert amount(item(r,'Company Command Squad'))==hq
     for count,total in [(2,minimum),(5,maximum)]:
         assert bill(p,('Militia Command Squad',1),('Militia Squad',count))==total
+# IA5_RH pp158-167 and IA5_RHFAQ (2 August 2010).
+defenders = cats['Renegades and Heretics - Vraksian Militia']
+command = item(defenders, 'Company Command Squad')
+check_size(item(command, 'Squad members'), 4, 4)
+assert item(command, 'Champion').find('.//characteristic[@name="WS"]').text == '4'
+for leader, total in [('Champion', 59), ('Exalted Champion', 74)]:
+    officer = item(command, leader)
+    assert amount(command) + amount(officer) + amount(item(officer, 'Carapace armour')) + 4 * amount(item(command, 'Veteran')) == total
+assert item(command, 'Veteran').find('constraints/constraint[@type="max"]').get('value') == '4'
+workers = item(defenders, 'Worker')
+check_size(workers, 20, 40)
+assert workers.find('.//characteristic[@name="Ld"]').text == '6'
+assert amount(workers) * 40 == 160
+assert not item(defenders, 'Militia Squad').findall('.//selectionEntry[@name="Plasma Pistol"]')
+assert amount(item(item(defenders, 'Renegade Armoured Fist Squad'), 'Plasma Pistol')) == 10
+psyker = item(defenders, 'Rogue Psyker')
+assert amount(psyker.find('selectionEntries/selectionEntry')) + amount(item(psyker, 'Power Weapon')) == 25
+disciples = item(defenders, 'Disciples of Xaphan')
+assert bill(disciples, ('Champion', 1), ('Disciple', 4), ('Chimera', 1)) + amount(item(item(disciples, 'Chimera'), 'Autocannon')) == 100
+for squad, count in [(disciples, 2), (command, 3)]:
+    group = item(squad, 'Heavy weapons team')
+    assert len(group.findall('modifiers/modifier/conditions/condition')) == count
+for transport in defenders.findall('.//profile[@typeName="Transport"]'):
+    if transport.get('name') in ('Chimera', 'Rhino'):
+        assert 'hatch' in transport.find('characteristics/characteristic[@name="Fire Points"]').text
+mine = item(defenders, 'Minefield')
+assert amount(mine) == 50 and 'dangerous terrain' in mine.find('rules/rule/description').text
+assert not any(e.get('name') in ('Quad Launcher', 'Heavy Mortar', 'Bloodgor Beastman Attack Squad', 'Mutant Rabble')
+               for e in defenders.iter('selectionEntry'))
 print('XML, Vraks identifiers, references, list gates and selected cost/size checks passed.')
 
 # Build a small selection tree from the real catalogue for the external importer.

@@ -17,9 +17,16 @@ Page numbers are printed pages, not scan indices. Only the original IA5–7 scan
 | Catalogue | Source | Scope |
 |---|---|---|
 | Imperial Guard – Death Korps of Krieg | IA5 pp130–144, IA6 pp95,99, IA7 pp125–136 | Siege Regiment (18 choices) or Armoured Battlegroup (19). Siege uses the [fifth-edition replacement](https://www.scribd.com/document/552779931/kreig) pp131–143 and [12 August 2010 FAQ](https://www.yumpu.com/en/document/view/42937125/death-korps-of-krieg-update-faq-forge-world). |
-| Imperial Guard – Vraksian Militia | IA5 pp156–167, IA6 pp134–145, IA7 pp175–188 | 27 choices each for Defenders, Slaughter and Decay. The base list uses the [Defenders replacement](https://www.scribd.com/doc/101887983/Renegades-Update) pp156–167. The cult lists retain their own prices and transports. |
+| Imperial Guard – Vraksian Militia | IA5 pp156–167, IA6 pp134–145, IA7 pp175–188 | 27 choices each for Defenders, Slaughter and Decay. The base list uses the supplied IA5_RH.pdf pp156–167 and IA5_RHFAQ.pdf (2 August 2010). The cult lists retain their own prices and transports. |
 | Space Marines | IA5 pp145–154, IA6 pp123–132, IA7 pp98–124 | Dark Angels, Angels of Absolution, Red Hunters, Red Scorpions and Grey Knights. Filtered parent units, local transport variants, Tactical Squad, both Dreadnoughts and Hector Rex. |
 | Chaos Space Marines – Vraks | IA7 pp138–143,153,156,172,174 | Eleven warband identities, parent codex units, Necrosius, Zhufor with Skulltakers retinue, Blight Drones and Blood Slaughterers. Warband identity does not confer an invented faction bonus. |
+
+### Defenders of Vraks update
+
+- FAQ Q1–7 covers combined infantry and shared Leadership, Workers (20–40, Ld6), WS4 Champion, both carapace options and up to four company Veterans. A 30-point command with four Veterans and carapace costs 59 points, or 74 with the Exalted upgrade.
+- Q8–14 covers Psyker timing and attachments, excluded siege weapons, individual Ogryn rolls, movement-triggered minefields and fixed strike locations. The minefield replacement supersedes printed p167. Q17 directs players to the fifth-edition transport codices.
+- Q15–16 keeps standard lists separate. Apocalypse list mixing, super-heavy awareness and per-1,000-point limits remain table agreements or manual checks. These PDFs give no new super-heavy profiles or prices.
+- [ ] Live-test the two crew limits, four Veteran replacements, fire points and list switching in New Recruit. Check individual weapon allocations and transport eligibility when combining squads. The offline Campaign Muster fixture covers the existing Krieg example only.
 
 The published replacement Siege list supersedes the original IA5 prices and Engineer upgrades. In particular the Engineer gas upgrade is 20 points for the squad. FAQ corrections include combining heavy squads, mandatory uniform weapons, free Watchmaster lasgun, no force slot for drills, blocked tunnels, towing, Centaur weapon protection, Cyclops detonation and artillery netting. The separate Armoured list retains its own values. Slot-free advisors and drills appear under Configuration. The game system supplies standard HQ 1–2, Troops 2–6, and 0–3 each for Elites, Fast Attack and Heavy Support.
 
